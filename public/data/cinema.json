@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:19:17.826Z",
+  "updated_at": "2026-11-29T07:52:02.833Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -76,7 +76,7 @@
           "title": "Điểm Mù",
           "release_date": "2026-11-27",
           "poster_path": "/fbN5s2RnsPbUVOol8XbPuAeClc3.jpg",
-          "rating": 8.6,
+          "rating": 8.5,
           "trailer": "IEx8D1Wb__U"
         },
         {
@@ -84,7 +84,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 5.9,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -108,7 +108,7 @@
           "title": "Những Thảm Hoạ Phiêu Lưu Mới Của Cliff Booth",
           "release_date": "2026-11-25",
           "poster_path": "/eHP06lF63seXl5hQhk8DCuoaL2m.jpg",
-          "rating": 8.2,
+          "rating": 7.8,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -120,20 +120,20 @@
           "trailer": "-izT0MKkvZY"
         },
         {
-          "id": 1318864,
-          "title": "Người Gặp Thời",
-          "release_date": "2026-11-21",
-          "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
-          "rating": 6.5,
-          "trailer": null
-        },
-        {
           "id": 11489,
           "title": "Rosetta",
           "release_date": "2026-11-21",
           "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
           "rating": 7.1,
           "trailer": "woN2P4r65oA"
+        },
+        {
+          "id": 1318864,
+          "title": "Người Gặp Thời",
+          "release_date": "2026-11-21",
+          "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
+          "rating": 6.5,
+          "trailer": null
         },
         {
           "id": 1300968,
@@ -166,18 +166,10 @@
           "trailer": "FmM2giDwLAE"
         },
         {
-          "id": 1165369,
-          "title": "De Gaulle: Liberté",
-          "release_date": "2026-12-04",
-          "poster_path": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-          "rating": 7.9,
-          "trailer": "J6MRNchmZkY"
-        },
-        {
           "id": 1452168,
           "title": "Behemoth!",
           "release_date": "2026-12-04",
-          "poster_path": "/tlP9FKIJV4goEKH5160Hz8Gc32i.jpg",
+          "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
           "rating": null,
           "trailer": "I6tMFYT9s7E"
         },
@@ -190,12 +182,28 @@
           "trailer": "oAmCTknTA6I"
         },
         {
+          "id": 1165369,
+          "title": "De Gaulle: Liberté",
+          "release_date": "2026-12-04",
+          "poster_path": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+          "rating": 7.9,
+          "trailer": "J6MRNchmZkY"
+        },
+        {
           "id": 1045968,
           "title": "The Fox",
           "release_date": "2026-12-04",
           "poster_path": "/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg",
           "rating": 6,
           "trailer": "_XEZHlWlZ_o"
+        },
+        {
+          "id": 1129104,
+          "title": "Flavia",
+          "release_date": "2026-12-04",
+          "poster_path": "/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
+          "rating": 6.5,
+          "trailer": "wFfvJtE4uBg"
         },
         {
           "id": 1391239,
@@ -220,14 +228,6 @@
           "poster_path": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
           "rating": 7.6,
           "trailer": "KrmkNoxS6t4"
-        },
-        {
-          "id": 1473784,
-          "title": "Bunker",
-          "release_date": "2026-12-11",
-          "poster_path": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-          "rating": null,
-          "trailer": "6Z-78xNh2KI"
         },
         {
           "id": 1003596,
@@ -260,7 +260,7 @@
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 5.9,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -268,7 +268,7 @@
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
           "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-          "rating": 7.2,
+          "rating": 6.9,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -300,7 +300,7 @@
           "title": "Ebenezer",
           "release_date": "2026-11-13",
           "poster_path": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-          "rating": 7.6,
+          "rating": 7.5,
           "trailer": "D-n-lqKVr78"
         },
         {
@@ -308,7 +308,7 @@
           "title": "Ghost Soldier",
           "release_date": "2026-11-11",
           "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.9,
+          "rating": 8.7,
           "trailer": "UKaWzMf9Ybc"
         },
         {
