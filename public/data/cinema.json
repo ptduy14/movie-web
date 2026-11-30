@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:52:02.833Z",
+  "updated_at": "2026-11-30T08:53:43.219Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -84,7 +84,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -108,7 +108,7 @@
           "title": "Những Thảm Hoạ Phiêu Lưu Mới Của Cliff Booth",
           "release_date": "2026-11-25",
           "poster_path": "/eHP06lF63seXl5hQhk8DCuoaL2m.jpg",
-          "rating": 7.8,
+          "rating": 7.7,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -120,20 +120,20 @@
           "trailer": "-izT0MKkvZY"
         },
         {
-          "id": 11489,
-          "title": "Rosetta",
-          "release_date": "2026-11-21",
-          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
-          "rating": 7.1,
-          "trailer": "woN2P4r65oA"
-        },
-        {
           "id": 1318864,
           "title": "Người Gặp Thời",
           "release_date": "2026-11-21",
           "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
           "rating": 6.5,
           "trailer": null
+        },
+        {
+          "id": 11489,
+          "title": "Rosetta",
+          "release_date": "2026-11-21",
+          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
+          "rating": 7.1,
+          "trailer": "woN2P4r65oA"
         },
         {
           "id": 1300968,
@@ -144,12 +144,12 @@
           "trailer": "Dr060OLTodE"
         },
         {
-          "id": 1662293,
-          "title": "Ma Mút Con Vượt Kỷ Băng Hà",
+          "id": 1365598,
+          "title": "Kiến Lé Phiêu Lưu Ké",
           "release_date": "2026-11-20",
-          "poster_path": "/g5T7HJm5EB6TM0z5buh8ELecBM2.jpg",
-          "rating": null,
-          "trailer": null
+          "poster_path": "/cINQlAL3zqlq9n69fnBbS1zTuWb.jpg",
+          "rating": 6.7,
+          "trailer": "vbhTyM5E9QE"
         }
       ]
     },
@@ -260,7 +260,7 @@
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -268,7 +268,7 @@
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
           "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-          "rating": 6.9,
+          "rating": 7.1,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -284,7 +284,7 @@
           "title": "Steps",
           "release_date": "2026-11-20",
           "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-          "rating": 7.1,
+          "rating": 7.2,
           "trailer": "tNV4i3BqUGY"
         },
         {
@@ -315,7 +315,7 @@
           "id": 1286656,
           "title": "I Play Rocky",
           "release_date": "2026-11-06",
-          "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
           "rating": 8.3,
           "trailer": "jq5oCjhQtIc"
         },
@@ -324,7 +324,7 @@
           "title": "The Cat in the Hat",
           "release_date": "2026-11-06",
           "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-          "rating": 7.3,
+          "rating": 7.4,
           "trailer": "tkZpcypT8Z4"
         },
         {
