@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:53:43.219Z",
+  "updated_at": "2026-12-01T16:31:06.195Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -18,8 +18,16 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 5.8,
+          "rating": 7.1,
           "trailer": "FmM2giDwLAE"
+        },
+        {
+          "id": 1591675,
+          "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+          "release_date": "2026-12-04",
+          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
+          "rating": 8.2,
+          "trailer": "DeIUm7m_4q4"
         },
         {
           "id": 1804242,
@@ -31,7 +39,7 @@
         },
         {
           "id": 1408207,
-          "title": "Khởi Nguồn Giáng Sinh",
+          "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
           "rating": 10,
@@ -76,7 +84,7 @@
           "title": "Điểm Mù",
           "release_date": "2026-11-27",
           "poster_path": "/fbN5s2RnsPbUVOol8XbPuAeClc3.jpg",
-          "rating": 8.5,
+          "rating": 8.4,
           "trailer": "IEx8D1Wb__U"
         },
         {
@@ -92,7 +100,7 @@
           "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
           "release_date": "2026-11-27",
           "poster_path": "/rOvmiVH0PtqHv0YGUKRnrTZIlY0.jpg",
-          "rating": 7.1,
+          "rating": 7.3,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -108,7 +116,7 @@
           "title": "Những Thảm Hoạ Phiêu Lưu Mới Của Cliff Booth",
           "release_date": "2026-11-25",
           "poster_path": "/eHP06lF63seXl5hQhk8DCuoaL2m.jpg",
-          "rating": 7.7,
+          "rating": 7.9,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -120,20 +128,20 @@
           "trailer": "-izT0MKkvZY"
         },
         {
-          "id": 1318864,
-          "title": "Người Gặp Thời",
-          "release_date": "2026-11-21",
-          "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
-          "rating": 6.5,
-          "trailer": null
-        },
-        {
           "id": 11489,
           "title": "Rosetta",
           "release_date": "2026-11-21",
           "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
           "rating": 7.1,
           "trailer": "woN2P4r65oA"
+        },
+        {
+          "id": 1318864,
+          "title": "Người Gặp Thời",
+          "release_date": "2026-11-21",
+          "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
+          "rating": 6.5,
+          "trailer": null
         },
         {
           "id": 1300968,
@@ -144,12 +152,12 @@
           "trailer": "Dr060OLTodE"
         },
         {
-          "id": 1365598,
-          "title": "Kiến Lé Phiêu Lưu Ké",
+          "id": 1662293,
+          "title": "Ma Mút Con Vượt Kỷ Băng Hà",
           "release_date": "2026-11-20",
-          "poster_path": "/cINQlAL3zqlq9n69fnBbS1zTuWb.jpg",
-          "rating": 6.7,
-          "trailer": "vbhTyM5E9QE"
+          "poster_path": "/g5T7HJm5EB6TM0z5buh8ELecBM2.jpg",
+          "rating": null,
+          "trailer": null
         }
       ]
     },
@@ -162,7 +170,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 5.8,
+          "rating": 7.1,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -170,7 +178,7 @@
           "title": "Behemoth!",
           "release_date": "2026-12-04",
           "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-          "rating": null,
+          "rating": 7,
           "trailer": "I6tMFYT9s7E"
         },
         {
@@ -178,7 +186,7 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 9,
+          "rating": 9.5,
           "trailer": "oAmCTknTA6I"
         },
         {
@@ -198,12 +206,12 @@
           "trailer": "_XEZHlWlZ_o"
         },
         {
-          "id": 1129104,
-          "title": "Flavia",
+          "id": 1379537,
+          "title": "The Gallerist",
           "release_date": "2026-12-04",
-          "poster_path": "/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
-          "rating": 6.5,
-          "trailer": "wFfvJtE4uBg"
+          "poster_path": "/mEi0c3wUrjnekhv02RM1kEAC3Qc.jpg",
+          "rating": null,
+          "trailer": "2ZW9QDB_PHA"
         },
         {
           "id": 1391239,
@@ -226,14 +234,14 @@
           "title": "Rose",
           "release_date": "2026-12-11",
           "poster_path": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "KrmkNoxS6t4"
         },
         {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
           "rating": null,
           "trailer": "Wb8Tq_HD4E8"
         },
@@ -268,8 +276,16 @@
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
           "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-          "rating": 7.1,
+          "rating": 7.3,
           "trailer": "9CKu3WoMYCg"
+        },
+        {
+          "id": 1457866,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "release_date": "2026-11-25",
+          "poster_path": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+          "rating": 7.9,
+          "trailer": "fJH-wfSXnWg"
         },
         {
           "id": 1300968,
@@ -288,14 +304,6 @@
           "trailer": "tNV4i3BqUGY"
         },
         {
-          "id": 1131943,
-          "title": "Madden",
-          "release_date": "2026-11-18",
-          "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-          "rating": 6.5,
-          "trailer": "xzh7HzLXXpk"
-        },
-        {
           "id": 1567605,
           "title": "Ebenezer",
           "release_date": "2026-11-13",
@@ -308,16 +316,8 @@
           "title": "Ghost Soldier",
           "release_date": "2026-11-11",
           "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.7,
+          "rating": 8.6,
           "trailer": "UKaWzMf9Ybc"
-        },
-        {
-          "id": 1286656,
-          "title": "I Play Rocky",
-          "release_date": "2026-11-06",
-          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
-          "rating": 8.3,
-          "trailer": "jq5oCjhQtIc"
         },
         {
           "id": 1117898,
@@ -334,6 +334,14 @@
           "poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
           "rating": 7.4,
           "trailer": "AYkPRN874m8"
+        },
+        {
+          "id": 1402181,
+          "title": "Scene",
+          "release_date": "2026-11-05",
+          "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "rating": 8.1,
+          "trailer": null
         }
       ]
     }
