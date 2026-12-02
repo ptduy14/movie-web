@@ -1,42 +1,10 @@
 {
-  "updated_at": "2026-12-01T16:31:06.195Z",
+  "updated_at": "2026-12-02T21:56:07.132Z",
   "regions": {
     "VN": {
       "region": "VN",
       "language": "vi-VN",
       "upcoming": [
-        {
-          "id": 791523,
-          "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-          "release_date": "2026-12-04",
-          "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
-          "rating": 8.5,
-          "trailer": "bJQGtSeLPII"
-        },
-        {
-          "id": 1078446,
-          "title": "Đêm Hung Tàn 2",
-          "release_date": "2026-12-04",
-          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 7.1,
-          "trailer": "FmM2giDwLAE"
-        },
-        {
-          "id": 1591675,
-          "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
-          "release_date": "2026-12-04",
-          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.2,
-          "trailer": "DeIUm7m_4q4"
-        },
-        {
-          "id": 1804242,
-          "title": "Bắt Cá Ba Tay",
-          "release_date": "2026-12-04",
-          "poster_path": "/7hg6U8oLXRtWpWjJfKSRqKKzLOz.jpg",
-          "rating": null,
-          "trailer": "R5t_0rwVWKs"
-        },
         {
           "id": 1408207,
           "title": "Khởi Nguyên Giáng Sinh",
@@ -76,9 +44,49 @@
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
           "rating": null,
           "trailer": "mWjLTxrXsxk"
+        },
+        {
+          "id": 1260649,
+          "title": "Jumanji: Thế Giới Đảo Chiều",
+          "release_date": "2026-12-25",
+          "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
+          "rating": null,
+          "trailer": "nIw1O3zvOfE"
+        },
+        {
+          "id": 1773490,
+          "title": "Huyết Thống",
+          "release_date": "2026-12-25",
+          "poster_path": "/vLcjAkH2AfHpzt82x4dxjfqEtlW.jpg",
+          "rating": null,
+          "trailer": "WvqzUX5plYU"
         }
       ],
       "now_playing": [
+        {
+          "id": 791523,
+          "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+          "release_date": "2026-12-04",
+          "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
+          "rating": 8.5,
+          "trailer": "bJQGtSeLPII"
+        },
+        {
+          "id": 1078446,
+          "title": "Đêm Hung Tàn 2",
+          "release_date": "2026-12-04",
+          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
+          "rating": 6.6,
+          "trailer": "FmM2giDwLAE"
+        },
+        {
+          "id": 1591675,
+          "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
+          "release_date": "2026-12-04",
+          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
+          "rating": 8.2,
+          "trailer": "DeIUm7m_4q4"
+        },
         {
           "id": 1765072,
           "title": "Điểm Mù",
@@ -92,7 +100,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 6.5,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -100,7 +108,7 @@
           "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
           "release_date": "2026-11-27",
           "poster_path": "/rOvmiVH0PtqHv0YGUKRnrTZIlY0.jpg",
-          "rating": 7.3,
+          "rating": 7.2,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -110,14 +118,6 @@
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
           "rating": 8,
           "trailer": null
-        },
-        {
-          "id": 1457866,
-          "title": "Những Thảm Hoạ Phiêu Lưu Mới Của Cliff Booth",
-          "release_date": "2026-11-25",
-          "poster_path": "/eHP06lF63seXl5hQhk8DCuoaL2m.jpg",
-          "rating": 7.9,
-          "trailer": "fJH-wfSXnWg"
         },
         {
           "id": 1269644,
@@ -142,22 +142,6 @@
           "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
           "rating": 6.5,
           "trailer": null
-        },
-        {
-          "id": 1300968,
-          "title": "Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân",
-          "release_date": "2026-11-20",
-          "poster_path": "/sW8pW5AjNOLaRlhuJcyJ7ID6Mhq.jpg",
-          "rating": 7.7,
-          "trailer": "Dr060OLTodE"
-        },
-        {
-          "id": 1662293,
-          "title": "Ma Mút Con Vượt Kỷ Băng Hà",
-          "release_date": "2026-11-20",
-          "poster_path": "/g5T7HJm5EB6TM0z5buh8ELecBM2.jpg",
-          "rating": null,
-          "trailer": null
         }
       ]
     },
@@ -165,54 +149,6 @@
       "region": "US",
       "language": "en-US",
       "upcoming": [
-        {
-          "id": 1078446,
-          "title": "Violent Night 2",
-          "release_date": "2026-12-04",
-          "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 7.1,
-          "trailer": "FmM2giDwLAE"
-        },
-        {
-          "id": 1452168,
-          "title": "Behemoth!",
-          "release_date": "2026-12-04",
-          "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-          "rating": 7,
-          "trailer": "I6tMFYT9s7E"
-        },
-        {
-          "id": 940009,
-          "title": "Ray Gunn",
-          "release_date": "2026-12-04",
-          "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 9.5,
-          "trailer": "oAmCTknTA6I"
-        },
-        {
-          "id": 1165369,
-          "title": "De Gaulle: Liberté",
-          "release_date": "2026-12-04",
-          "poster_path": "/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-          "rating": 7.9,
-          "trailer": "J6MRNchmZkY"
-        },
-        {
-          "id": 1045968,
-          "title": "The Fox",
-          "release_date": "2026-12-04",
-          "poster_path": "/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg",
-          "rating": 6,
-          "trailer": "_XEZHlWlZ_o"
-        },
-        {
-          "id": 1379537,
-          "title": "The Gallerist",
-          "release_date": "2026-12-04",
-          "poster_path": "/mEi0c3wUrjnekhv02RM1kEAC3Qc.jpg",
-          "rating": null,
-          "trailer": "2ZW9QDB_PHA"
-        },
         {
           "id": 1391239,
           "title": "The Debut",
@@ -238,10 +174,34 @@
           "trailer": "KrmkNoxS6t4"
         },
         {
+          "id": 1532610,
+          "title": "Ink",
+          "release_date": "2026-12-11",
+          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+          "rating": null,
+          "trailer": "-IK_cCkRqfU"
+        },
+        {
+          "id": 1473784,
+          "title": "Bunker",
+          "release_date": "2026-12-11",
+          "poster_path": "/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
+          "rating": null,
+          "trailer": "6Z-78xNh2KI"
+        },
+        {
+          "id": 1370191,
+          "title": "Tender Loving Care",
+          "release_date": "2026-12-11",
+          "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+          "rating": null,
+          "trailer": "t-yPlxz2i3Y"
+        },
+        {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "poster_path": "/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
           "rating": null,
           "trailer": "Wb8Tq_HD4E8"
         },
@@ -260,15 +220,47 @@
           "poster_path": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
           "rating": 7.2,
           "trailer": "5yY6V9MbEoE"
+        },
+        {
+          "id": 1300926,
+          "title": "The Angry Birds Movie 3",
+          "release_date": "2026-12-23",
+          "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+          "rating": null,
+          "trailer": "FjYzudbOzlY"
+        },
+        {
+          "id": 1145110,
+          "title": "King",
+          "release_date": "2026-12-24",
+          "poster_path": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+          "rating": null,
+          "trailer": "Uu2QK9Z9X5E"
+        },
+        {
+          "id": 1260649,
+          "title": "Jumanji: Open World",
+          "release_date": "2026-12-25",
+          "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+          "rating": null,
+          "trailer": "nIw1O3zvOfE"
         }
       ],
       "now_playing": [
+        {
+          "id": 1078446,
+          "title": "Violent Night 2",
+          "release_date": "2026-12-04",
+          "poster_path": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+          "rating": 6.6,
+          "trailer": "FmM2giDwLAE"
+        },
         {
           "id": 1538497,
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.5,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -276,7 +268,7 @@
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
           "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-          "rating": 7.3,
+          "rating": 7.2,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -284,7 +276,7 @@
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
           "poster_path": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
-          "rating": 7.9,
+          "rating": 7.8,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -320,28 +312,20 @@
           "trailer": "UKaWzMf9Ybc"
         },
         {
+          "id": 1286656,
+          "title": "I Play Rocky",
+          "release_date": "2026-11-06",
+          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+          "rating": 8.4,
+          "trailer": "jq5oCjhQtIc"
+        },
+        {
           "id": 1117898,
           "title": "The Cat in the Hat",
           "release_date": "2026-11-06",
           "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
           "rating": 7.4,
           "trailer": "tkZpcypT8Z4"
-        },
-        {
-          "id": 656908,
-          "title": "Ramayana: Rise of a Legend",
-          "release_date": "2026-11-05",
-          "poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-          "rating": 7.4,
-          "trailer": "AYkPRN874m8"
-        },
-        {
-          "id": 1402181,
-          "title": "Scene",
-          "release_date": "2026-11-05",
-          "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-          "rating": 8.1,
-          "trailer": null
         }
       ]
     }
