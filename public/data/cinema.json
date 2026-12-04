@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:56:07.132Z",
+  "updated_at": "2026-12-04T01:22:52.936Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -64,20 +64,20 @@
       ],
       "now_playing": [
         {
+          "id": 1078446,
+          "title": "Đêm Hung Tàn 2",
+          "release_date": "2026-12-04",
+          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
+          "rating": 6.8,
+          "trailer": "FmM2giDwLAE"
+        },
+        {
           "id": 791523,
           "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
           "release_date": "2026-12-04",
           "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
           "rating": 8.5,
           "trailer": "bJQGtSeLPII"
-        },
-        {
-          "id": 1078446,
-          "title": "Đêm Hung Tàn 2",
-          "release_date": "2026-12-04",
-          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.6,
-          "trailer": "FmM2giDwLAE"
         },
         {
           "id": 1591675,
@@ -100,7 +100,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -128,20 +128,20 @@
           "trailer": "-izT0MKkvZY"
         },
         {
-          "id": 11489,
-          "title": "Rosetta",
-          "release_date": "2026-11-21",
-          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
-          "rating": 7.1,
-          "trailer": "woN2P4r65oA"
-        },
-        {
           "id": 1318864,
           "title": "Người Gặp Thời",
           "release_date": "2026-11-21",
           "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
           "rating": 6.5,
           "trailer": null
+        },
+        {
+          "id": 11489,
+          "title": "Rosetta",
+          "release_date": "2026-11-21",
+          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
+          "rating": 7.1,
+          "trailer": "woN2P4r65oA"
         }
       ]
     },
@@ -150,20 +150,20 @@
       "language": "en-US",
       "upcoming": [
         {
-          "id": 1391239,
-          "title": "The Debut",
-          "release_date": "2026-12-11",
-          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": null,
-          "trailer": "lF9n06SMDPU"
-        },
-        {
           "id": 1408207,
           "title": "Zero A.D.: The Birth of Christ",
           "release_date": "2026-12-11",
           "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
           "rating": 10,
           "trailer": "lRF1Etsd4wo"
+        },
+        {
+          "id": 1391239,
+          "title": "The Debut",
+          "release_date": "2026-12-11",
+          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+          "rating": null,
+          "trailer": "lF9n06SMDPU"
         },
         {
           "id": 1176962,
@@ -180,14 +180,6 @@
           "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
           "rating": null,
           "trailer": "-IK_cCkRqfU"
-        },
-        {
-          "id": 1473784,
-          "title": "Bunker",
-          "release_date": "2026-12-11",
-          "poster_path": "/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
-          "rating": null,
-          "trailer": "6Z-78xNh2KI"
         },
         {
           "id": 1370191,
@@ -244,6 +236,14 @@
           "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
           "rating": null,
           "trailer": "nIw1O3zvOfE"
+        },
+        {
+          "id": 1421903,
+          "title": "Werwulf",
+          "release_date": "2026-12-25",
+          "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+          "rating": null,
+          "trailer": "CL1EFACsWag"
         }
       ],
       "now_playing": [
@@ -251,8 +251,8 @@
           "id": 1078446,
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
-          "poster_path": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-          "rating": 6.6,
+          "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+          "rating": 6.7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -260,7 +260,7 @@
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -276,7 +276,7 @@
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
           "poster_path": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
-          "rating": 7.8,
+          "rating": 7.7,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -308,16 +308,8 @@
           "title": "Ghost Soldier",
           "release_date": "2026-11-11",
           "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.6,
+          "rating": 8.5,
           "trailer": "UKaWzMf9Ybc"
-        },
-        {
-          "id": 1286656,
-          "title": "I Play Rocky",
-          "release_date": "2026-11-06",
-          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
-          "rating": 8.4,
-          "trailer": "jq5oCjhQtIc"
         },
         {
           "id": 1117898,
@@ -326,6 +318,14 @@
           "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
           "rating": 7.4,
           "trailer": "tkZpcypT8Z4"
+        },
+        {
+          "id": 1286656,
+          "title": "I Play Rocky",
+          "release_date": "2026-11-06",
+          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+          "rating": 8.3,
+          "trailer": "jq5oCjhQtIc"
         }
       ]
     }
