@@ -1,5 +1,5 @@
 'use client';
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import {
   DISCLAIMER_COOKIE_MAX_AGE,
   DISCLAIMER_COOKIE_NAME,
@@ -14,14 +14,20 @@ const DisclaimerModalContext = createContext<DisclaimerModalContextValueType | u
   undefined
 );
 
-export default function DisclaimerModalProvider({
-  children,
-  initialAccepted,
-}: {
-  children: React.ReactNode;
-  initialAccepted: boolean;
-}) {
-  const [isDisclaimerOpen, setIsDisclaimerOpen] = useState<boolean>(!initialAccepted);
+const DISCLAIMER_ENABLED = process.env.NEXT_PUBLIC_DISCLAIMER_MODAL_ENABLED === 'true';
+
+function hasAcceptedCookie(): boolean {
+  return document.cookie.split('; ').some((pair) => pair === `${DISCLAIMER_COOKIE_NAME}=1`);
+}
+
+export default function DisclaimerModalProvider({ children }: { children: React.ReactNode }) {
+  // Closed in the server HTML so pages stay cacheable; the cookie is read after
+  // mount, while the brand intro still covers the screen.
+  const [isDisclaimerOpen, setIsDisclaimerOpen] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (DISCLAIMER_ENABLED && !hasAcceptedCookie()) setIsDisclaimerOpen(true);
+  }, []);
 
   const acceptDisclaimer = () => {
     if (typeof document !== 'undefined') {

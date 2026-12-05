@@ -13,6 +13,7 @@
 import { writeFileSync, mkdirSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
+import { publishSharedData } from './publish-shared-data.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
@@ -144,6 +145,7 @@ async function main() {
   writeFileSync(join(outDir, 'cinema.json'), JSON.stringify(payload, null, 2))
 
   console.log(`Saved ${Object.keys(regions).join(', ')} → public/data/cinema.json`)
+  await publishSharedData('cinema', payload)
 }
 
 main().catch((err) => { console.error(err.message); process.exit(1) })

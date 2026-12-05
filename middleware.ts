@@ -1,7 +1,9 @@
 import createIntlMiddleware from 'next-intl/middleware';
-import { NextRequest, NextResponse } from 'next/server';
+import { NextFetchEvent, NextRequest, NextResponse } from 'next/server';
 import { routing } from './i18n/routing';
 import { isMaintenanceMode } from './lib/maintenance';
+import { recordTraffic } from './lib/bot-stats';
+import { LEGACY_COUNTRY_REDIRECTS, LEGACY_GENRE_REDIRECTS } from './constants/catalog-taxonomy';
 
 const intlMiddleware = createIntlMiddleware(routing);
 
@@ -10,6 +12,11 @@ const LOCALE_PREFIX_REGEX = new RegExp(`^/(${routing.locales.join('|')})(?=/|$)`
 const LOCALE_COOKIE = 'NEXT_LOCALE';
 const LOCALE_COOKIE_MAX_AGE_SEC = 60 * 60 * 24 * 365;
 const MAINTENANCE_PREFIX = '/maintenance';
+const LEGACY_BROWSE_REGEX = /^\/movies\/(type|country)\/([^/]+)$/;
+const LEGACY_BROWSE_REDIRECTS: Record<string, Record<string, string>> = {
+  type: LEGACY_GENRE_REDIRECTS,
+  country: LEGACY_COUNTRY_REDIRECTS,
+};
 
 /**
  * Vercel-only geo signal. Returns null on local dev / non-Vercel hosts so the
@@ -38,9 +45,12 @@ function resolveMaintenanceLocale(request: NextRequest): string {
   return pickLocaleFromGeo(request) ?? routing.defaultLocale;
 }
 
-export default function middleware(request: NextRequest) {
+export default function middleware(request: NextRequest, event: NextFetchEvent) {
   const { pathname } = request.nextUrl;
   const pathWithoutLocale = pathname.replace(LOCALE_PREFIX_REGEX, '') || '/';
+
+  const tally = recordTraffic(request, pathWithoutLocale);
+  if (tally) event.waitUntil(tally);
   const isMaintenancePath = pathname.startsWith(MAINTENANCE_PREFIX);
 
   // ---- Maintenance gate ----
@@ -69,6 +79,16 @@ export default function middleware(request: NextRequest) {
     const match = pathname.match(LOCALE_PREFIX_REGEX);
     const locale = match?.[1] ?? routing.defaultLocale;
     return NextResponse.redirect(new URL(`/${locale}`, request.url));
+  }
+
+  // v2.0.0 browse slugs → their catalog equivalent, keeping any filters. Done
+  // here so the browse pages never read searchParams and stay cacheable.
+  const legacyMatch = pathWithoutLocale.match(LEGACY_BROWSE_REGEX);
+  const legacyTarget = legacyMatch && LEGACY_BROWSE_REDIRECTS[legacyMatch[1]][legacyMatch[2]];
+  if (legacyTarget) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.replace(/[^/]+$/, legacyTarget);
+    return NextResponse.redirect(url, 308);
   }
 
   // Geo auto-detect — only for first-time bare-URL visitors. Manual choice

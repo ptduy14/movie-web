@@ -11,6 +11,9 @@ const nextConfig = {
     // Image Optimization API — see docs/pagespeed-performance-audit.md C1.
     loader: 'custom',
     loaderFile: './image-loader.ts',
+    // Next's default list minus 3840: nothing here is wider than 2048 px.
+    // Keep in sync with ALLOWED_WIDTHS in app/api/image/route.ts.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
     remotePatterns: [
       { protocol: 'https', hostname: 'image.tmdb.org' },
       { protocol: 'https', hostname: 'phimimg.com' },

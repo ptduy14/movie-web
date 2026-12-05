@@ -1,8 +1,9 @@
 name: Update trending movies (cron)
 
 # Runs every Monday at 01:15 UTC (offset to avoid GitHub's heavy :00 load).
-# Queries PostHog HogQL with a normalized trending score formula and commits
-# the result to public/data/trending.json so the app can serve it statically.
+# Queries PostHog HogQL with a normalized trending score formula, publishes the
+# result to Redis (read by the home and search pages, no deploy needed) and
+# commits public/data/trending.json as the bundled fallback.
 #
 # Required repository secrets:
 #   POSTHOG_PROJECT_ID        — numeric project ID (PostHog URL: /project/<id>/...)
@@ -10,6 +11,8 @@ name: Update trending movies (cron)
 #                               (NOT the phc_... project ingestion key)
 #   TMDB_ACCESS_TOKEN         — TMDB v4 read access token (Bearer). Used to bake
 #                               poster_url + live tmdb_rating into trending.json.
+#   UPSTASH_REDIS_REST_URL    — Redis REST URL (same store as the Vercel project)
+#   UPSTASH_REDIS_REST_TOKEN  — Redis REST token
 
 on:
   schedule:
@@ -52,6 +55,8 @@ jobs:
           TMDB_ACCESS_TOKEN:        ${{ secrets.TMDB_ACCESS_TOKEN }}
           TRENDING_INTERVAL_DAYS:   ${{ github.event.inputs.interval_days || '7' }}
           TRENDING_LIMIT:           ${{ github.event.inputs.limit || '10' }}
+          UPSTASH_REDIS_REST_URL:   ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
         run: node scripts/fetch-trending.mjs
 
       - name: Commit & push trending.json

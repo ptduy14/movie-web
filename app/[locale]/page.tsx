@@ -1,6 +1,6 @@
 import HomePage from '@/components/home';
 import { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from 'i18n/routing';
 
 /**
@@ -46,6 +46,11 @@ export async function generateMetadata({
   };
 }
 
-export default function Home() {
+// Rails refresh on their own fetch windows (the newest feed every 5 min).
+export const revalidate = 600;
+
+export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return <HomePage />;
 }

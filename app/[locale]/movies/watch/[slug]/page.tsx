@@ -11,6 +11,14 @@ interface WatchPageParams {
   params: { locale: string; slug: string };
 }
 
+// Rendered on first visit, then cached. The title fetch's own 30 min window
+// (it carries stream links) is what actually sets the refresh rate.
+export const revalidate = 1800;
+
+export function generateStaticParams() {
+  return [];
+}
+
 /**
  * Watch-page metadata.
  *

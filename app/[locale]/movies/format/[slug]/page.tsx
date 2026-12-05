@@ -1,8 +1,18 @@
 import type { Metadata } from 'next';
 import { browseMetadata } from 'lib/browse-metadata';
-import MovieFormatPage from "@/components/movie-format"
+import { Suspense } from 'react';
+import { setRequestLocale } from 'next-intl/server';
+import MovieFormatPage from '@/components/movie-format';
+import MovieGridSkeleton from '@/components/commons/movie-grid-skeleton';
 import { notFound } from 'next/navigation';
 import { isKnownFormat } from 'constants/catalog-taxonomy';
+
+// The list loads in the browser; only this shell is cached.
+export const revalidate = 1800;
+
+export function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({
   params,
@@ -12,7 +22,12 @@ export async function generateMetadata({
   return browseMetadata('format', params.slug, params.locale);
 }
 
-export default function MovieFormat({ params }: { params: { slug: string } }) {
+export default function MovieFormat({ params }: { params: { locale: string; slug: string } }) {
+  setRequestLocale(params.locale);
   if (!isKnownFormat(params.slug)) notFound();
-  return <MovieFormatPage slug={params.slug} />;
+  return (
+    <Suspense fallback={<MovieGridSkeleton />}>
+      <MovieFormatPage slug={params.slug} />
+    </Suspense>
+  );
 }

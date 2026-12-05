@@ -1,9 +1,19 @@
 import type { Metadata } from 'next';
 import { browseMetadata } from 'lib/browse-metadata';
+import { Suspense } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import MovieCountryPage from '@/components/movie-country';
-import { notFound, permanentRedirect } from 'next/navigation';
-import { LEGACY_COUNTRY_REDIRECTS, isKnownCountry } from 'constants/catalog-taxonomy';
-import { queryString } from 'utils/query-string';
+import MovieGridSkeleton from '@/components/commons/movie-grid-skeleton';
+import { notFound } from 'next/navigation';
+import { isKnownCountry } from 'constants/catalog-taxonomy';
+
+// The list loads in the browser; only this shell is cached. Legacy slugs are
+// redirected in middleware.
+export const revalidate = 1800;
+
+export function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({
   params,
@@ -13,18 +23,13 @@ export async function generateMetadata({
   return browseMetadata('country', params.slug, params.locale);
 }
 
-export default function MovieCountry({
-  params,
-  searchParams,
-}: {
-  params: { locale: string; slug: string };
-  searchParams: Record<string, string | string[] | undefined>;
-}) {
-  const legacy = LEGACY_COUNTRY_REDIRECTS[params.slug];
-  if (legacy) {
-    permanentRedirect(`/${params.locale}/movies/country/${legacy}${queryString(searchParams)}`);
-  }
+export default function MovieCountry({ params }: { params: { locale: string; slug: string } }) {
+  setRequestLocale(params.locale);
   if (!isKnownCountry(params.slug)) notFound();
 
-  return <MovieCountryPage slug={params.slug} />;
+  return (
+    <Suspense fallback={<MovieGridSkeleton />}>
+      <MovieCountryPage slug={params.slug} />
+    </Suspense>
+  );
 }
