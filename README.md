@@ -20,6 +20,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> **The live demo is offline until December 18.** It used up this month's free hosting allowance, mostly on crawler traffic, and keeping it up would mean paying for it. It comes back when the allowance resets on December 18, with changes that stop bots from burning through it again. Until then the demo link shows a hosting error page. The code still runs locally: see [Getting Started](#-getting-started).
+
 ---
 
 <!-- HERO SCREENSHOT / DEMO GIF -->
