@@ -4,12 +4,14 @@ name: Update cinema schedule (cron)
 # Runs daily at 00:30 UTC (07:30 Vietnam time) — release dates change slowly,
 # once a day is plenty.
 #
-# NOTE: the commit here deliberately does NOT carry `[skip ci]` (unlike
-# trending-cron). The maintenance page is statically generated from this file,
-# so it only picks up new data when the commit triggers a Vercel deploy.
+# The script publishes the schedule to Redis, which the maintenance page reads
+# (hourly ISR), so no deploy is needed. The commit carries `[skip ci]` and only
+# refreshes the bundled fallback for the next deploy.
 #
 # Required repository secrets:
-#   TMDB_ACCESS_TOKEN — TMDB v4 read access token (Bearer)
+#   TMDB_ACCESS_TOKEN        — TMDB v4 read access token (Bearer)
+#   UPSTASH_REDIS_REST_URL   — Redis REST URL (same store as the Vercel project)
+#   UPSTASH_REDIS_REST_TOKEN — Redis REST token
 
 on:
   schedule:
@@ -50,6 +52,8 @@ jobs:
           TMDB_ACCESS_TOKEN:        ${{ secrets.TMDB_ACCESS_TOKEN }}
           CINEMA_UPCOMING_LIMIT:    ${{ github.event.inputs.upcoming_limit || '12' }}
           CINEMA_NOW_PLAYING_LIMIT: ${{ github.event.inputs.now_playing_limit || '10' }}
+          UPSTASH_REDIS_REST_URL:   ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
         run: node scripts/fetch-cinema.mjs
 
       - name: Commit & push cinema.json
@@ -60,6 +64,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes — cinema schedule is up to date."
           else
-            git commit -m "chore: update cinema schedule"
+            git commit -m "chore: update cinema schedule [skip ci]"
             git push
           fi
