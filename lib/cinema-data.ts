@@ -1,5 +1,4 @@
-import { readFile } from 'fs/promises';
-import { join } from 'path';
+import { readSharedData } from 'lib/shared-data';
 import type { CinemaData, CinemaMovie, CinemaRegion } from 'types/cinema';
 
 /**
@@ -22,33 +21,26 @@ const EMPTY: CinemaRegion = {
 };
 
 /**
- * Read the schedule that `scripts/fetch-cinema.mjs` bakes into
- * `public/data/cinema.json` (refreshed daily by `.github/workflows/cinema-cron.yml`).
+ * Read the schedule that `scripts/fetch-cinema.mjs` publishes daily.
  *
- * Deliberately a plain file read: the maintenance page must render with zero
- * network calls, so a dead or rate-limited TMDB can never take down the page
- * whose whole job is to say the site is down. A missing/corrupt file degrades
- * to empty lists and the schedule sections simply don't render.
+ * Never calls TMDB: the page that says the site is down must not depend on
+ * it. A slow or missing Redis falls back to the bundled file, and no data at
+ * all just hides the schedule sections.
  */
 export async function readCinemaSchedule(locale: string): Promise<CinemaRegion> {
   const region = REGION_BY_LOCALE[locale];
   if (!region) return EMPTY;
 
-  try {
-    const raw = await readFile(join(process.cwd(), 'public', 'data', 'cinema.json'), 'utf-8');
-    const parsed = JSON.parse(raw) as Partial<CinemaData>;
-    const data = parsed.regions?.[region];
-    if (!data) return EMPTY;
+  const parsed = await readSharedData<Partial<CinemaData>>('cinema');
+  const data = parsed?.regions?.[region];
+  if (!data) return EMPTY;
 
-    return {
-      region: data.region ?? region,
-      language: data.language ?? '',
-      upcoming: sane(data.upcoming),
-      now_playing: sane(data.now_playing),
-    };
-  } catch {
-    return EMPTY;
-  }
+  return {
+    region: data.region ?? region,
+    language: data.language ?? '',
+    upcoming: sane(data.upcoming),
+    now_playing: sane(data.now_playing),
+  };
 }
 
 /** Drop anything that can't be rendered (no poster / no date / no title). */

@@ -35,20 +35,14 @@ function GlobalEffects() {
   return null;
 }
 
-export default function Providers({
-  children,
-  initialDisclaimerAccepted,
-}: {
-  children: React.ReactNode;
-  initialDisclaimerAccepted: boolean;
-}) {
+export default function Providers({ children }: { children: React.ReactNode }) {
   return (
     <Provider store={store}>
       <PersistGate persistor={persistor}></PersistGate>
       <PostHogProvider>
         <AuthProvider>
           <AuthModalProvider>
-            <DisclaimerModalProvider initialAccepted={initialDisclaimerAccepted}>
+            <DisclaimerModalProvider>
               <IntroGate>
                 <DisclaimerGuard>
                   <HomePageLoadingProvider>

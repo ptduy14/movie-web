@@ -10,12 +10,11 @@ import styles from '@/components/maintenance/maintenance.module.css';
  * when `MAINTENANCE_MODE=true`; when it's off, middleware redirects this path
  * back to the home page.
  *
- * Fully static: the cinema schedule comes from `public/data/cinema.json`
- * (baked daily by `.github/workflows/cinema-cron.yml`), so rendering this page
- * makes zero network calls — a page that announces an outage must not be able
- * to have one of its own.
+ * Cached and refreshed hourly. The schedule comes from the cron's published
+ * copy (see `lib/cinema-data.ts`), never from TMDB directly, so a page that
+ * announces an outage can't have one of its own.
  */
-export const dynamic = 'force-static';
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

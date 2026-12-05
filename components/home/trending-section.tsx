@@ -1,6 +1,5 @@
 import { getLocale, getTranslations } from 'next-intl/server';
-import { readFile } from 'fs/promises';
-import { join } from 'path';
+import { readSharedData } from 'lib/shared-data';
 import TrendingSlider, { type TrendingItem } from './trending-slider';
 import type { Locale } from 'i18n/routing';
 
@@ -23,13 +22,8 @@ interface TrendingData {
 }
 
 async function getTrendingMovies(): Promise<TrendingMovie[]> {
-  try {
-    const file = await readFile(join(process.cwd(), 'public', 'data', 'trending.json'), 'utf-8');
-    const data: TrendingData = JSON.parse(file);
-    return data.movies;
-  } catch {
-    return [];
-  }
+  const data = await readSharedData<TrendingData>('trending');
+  return Array.isArray(data?.movies) ? data.movies : [];
 }
 
 // Locale-aware title picker. EN locale prefers TMDB English; falls back to

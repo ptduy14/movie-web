@@ -9,19 +9,20 @@ import sharp from 'sharp';
  */
 
 const ALLOWED_HOSTS = new Set([
-  'image.tmdb.org',          // TMDB artwork (hero logos, stills, cast)
-  'phimimg.com',             // catalog posters and stills — originals up to ~1 MB
+  'image.tmdb.org', // TMDB artwork (hero logos, stills, cast)
+  'phimimg.com', // catalog posters and stills — originals up to ~1 MB
   'lh3.googleusercontent.com', // Google account avatars
 ]);
 
-// Next.js default imageSizes + deviceSizes — keep in sync with next.config.mjs.
+// imageSizes + deviceSizes from next.config.mjs — keep the two in sync.
 const ALLOWED_WIDTHS = new Set([
   16, 32, 48, 64, 96, 128, 256, 384, 640, 750, 828, 1080, 1200, 1920, 2048,
-  3840,
 ]);
 
 const FETCH_TIMEOUT_MS = 8000;
-const CACHE_CONTROL = 'public, max-age=7776000, immutable'; // 90 days
+// s-maxage lets Vercel's CDN keep the resized image, so sharp runs once per
+// region instead of once per visitor.
+const CACHE_CONTROL = 'public, max-age=7776000, s-maxage=31536000, immutable';
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);

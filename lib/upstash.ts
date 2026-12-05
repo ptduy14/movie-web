@@ -1,9 +1,9 @@
 import { Redis } from '@upstash/redis';
 
 /**
- * Singleton Upstash Redis client, used as a low-cost cache in front of TMDB
- * image lookups (title logos). Optional: everything works without it, only
- * slower.
+ * Singleton Upstash Redis client: caches TMDB image lookups (title logos) and
+ * holds the cron-published data (lib/shared-data.ts). Optional: everything
+ * works without it, only slower or with the data bundled at build.
  *
  * Credential env vars come in two flavours depending on how the store was
  * attached:
@@ -31,12 +31,17 @@ const token = process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.KV_REST_API_TO
  * cost one failed request, not the client's default retry ladder — with a
  * dead host (DNS ENOTFOUND) that ladder took ~9.5 s per lookup and stalled
  * the home hero behind it.
+ *
+ * `cache: 'default'`: the client's own default ('no-store') pulls every page
+ * that reads Redis out of ISR. Next then keeps each read for the calling
+ * page's `revalidate`, so a page that reads Redis must export one.
  */
-const redis: Redis | null = url && token ? new Redis({ url, token, retry: { retries: 0 } }) : null;
+const redis: Redis | null =
+  url && token ? new Redis({ url, token, retry: { retries: 0 }, cache: 'default' }) : null;
 
 if (!redis && process.env.NODE_ENV !== 'production') {
   console.warn(
-    '[upstash] no Redis credentials found (checked UPSTASH_REDIS_REST_* and KV_REST_API_*) — TMDB logo caching is disabled'
+    '[upstash] no Redis credentials found (checked UPSTASH_REDIS_REST_* and KV_REST_API_*) — logo caching is off and cron data comes from the bundled files'
   );
 }
 

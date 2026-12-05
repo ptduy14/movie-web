@@ -1,8 +1,7 @@
 import SearchMoviePage from '@/components/search';
 import { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
-import { readFile } from 'fs/promises';
-import { join } from 'path';
+import { readSharedData } from 'lib/shared-data';
 import type { SearchSuggestion } from '@/components/search/search-discovery';
 
 export async function generateMetadata({
@@ -18,27 +17,25 @@ export async function generateMetadata({
   };
 }
 
+// Still rendered per request (it reads ?name=), but this bounds how long
+// Next keeps the trending read below.
+export const revalidate = 600;
+
 /**
- * Trending titles surfaced as search suggestions. Read from the same
- * build-time `trending.json` the home page uses (no runtime API call).
- * Best-effort: any failure yields an empty list (the suggestion row hides).
+ * Trending titles surfaced as search suggestions, from the same data the home
+ * page uses. Best-effort: no data yields an empty list (the row hides).
  */
 async function getSearchSuggestions(locale: string, limit = 6): Promise<SearchSuggestion[]> {
-  try {
-    const file = await readFile(join(process.cwd(), 'public', 'data', 'trending.json'), 'utf-8');
-    const data = JSON.parse(file);
-    const movies: any[] = Array.isArray(data?.movies) ? data.movies : [];
-    return movies
-      .filter((m) => Boolean(m?.poster_url))
-      .slice(0, limit)
-      .map((m) => ({
-        slug: m.slug,
-        title: locale === 'en' && m.title?.en ? m.title.en : m.title?.vi ?? m.title?.en ?? '',
-        poster_url: m.poster_url,
-      }));
-  } catch {
-    return [];
-  }
+  const data = await readSharedData<{ movies?: any[] }>('trending');
+  const movies = Array.isArray(data?.movies) ? data.movies : [];
+  return movies
+    .filter((m) => Boolean(m?.poster_url))
+    .slice(0, limit)
+    .map((m) => ({
+      slug: m.slug,
+      title: locale === 'en' && m.title?.en ? m.title.en : (m.title?.vi ?? m.title?.en ?? ''),
+      poster_url: m.poster_url,
+    }));
 }
 
 export default async function SearchMovie({

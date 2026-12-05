@@ -9,6 +9,7 @@
 import { writeFileSync, mkdirSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
+import { publishSharedData } from './publish-shared-data.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
@@ -200,6 +201,7 @@ async function main() {
   writeFileSync(outFile, JSON.stringify(payload, null, 2))
 
   console.log(`Saved ${movies.length} movies → public/data/trending.json`)
+  await publishSharedData('trending', payload)
   movies.forEach((m, i) => {
     const posterStatus = m.poster_url
       ? (m.poster_url.includes('image.tmdb.org') ? 'tmdb' : 'fallback')
