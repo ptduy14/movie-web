@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:22:52.936Z",
+  "updated_at": "2026-12-05T08:16:59.755Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -22,10 +22,18 @@
           "trailer": "Ld6vfl_49co"
         },
         {
+          "id": 665669,
+          "title": "Người Một Nhà!",
+          "release_date": "2026-12-11",
+          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
+          "rating": 6.5,
+          "trailer": "xhuc8DG3Krk"
+        },
+        {
           "id": 1830881,
           "title": "Phi Vụ Bông Tuyết Vàng",
           "release_date": "2026-12-11",
-          "poster_path": "/dMR1oh8J5hXSBmpJvhC90Iy5Rs4.jpg",
+          "poster_path": "/w0EYWbPKomPLxVKtq15tSgGVgD3.jpg",
           "rating": null,
           "trailer": "NmTPCfCEOBg"
         },
@@ -68,7 +76,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.8,
+          "rating": 7.2,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -84,7 +92,7 @@
           "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
           "release_date": "2026-12-04",
           "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.2,
+          "rating": 8.3,
           "trailer": "DeIUm7m_4q4"
         },
         {
@@ -162,7 +170,7 @@
           "title": "The Debut",
           "release_date": "2026-12-11",
           "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": null,
+          "rating": 6.5,
           "trailer": "lF9n06SMDPU"
         },
         {
@@ -190,6 +198,14 @@
           "trailer": "t-yPlxz2i3Y"
         },
         {
+          "id": 1649403,
+          "title": "George Michael: The Faith Tour",
+          "release_date": "2026-12-11",
+          "poster_path": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+          "rating": 8.5,
+          "trailer": "H_NwyHRY9yk"
+        },
+        {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
@@ -201,7 +217,7 @@
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+          "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
           "rating": null,
           "trailer": "uJqaGLmZpGo"
         },
@@ -222,14 +238,6 @@
           "trailer": "FjYzudbOzlY"
         },
         {
-          "id": 1145110,
-          "title": "King",
-          "release_date": "2026-12-24",
-          "poster_path": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
-          "rating": null,
-          "trailer": "Uu2QK9Z9X5E"
-        },
-        {
           "id": 1260649,
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
@@ -248,11 +256,19 @@
       ],
       "now_playing": [
         {
+          "id": 1379537,
+          "title": "The Gallerist",
+          "release_date": "2026-12-04",
+          "poster_path": "/lIrmYVx85Xq2AeGZkZyqcMvO5Pv.jpg",
+          "rating": 6.6,
+          "trailer": "2ZW9QDB_PHA"
+        },
+        {
           "id": 1078446,
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-          "rating": 6.7,
+          "rating": 7.1,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -276,7 +292,7 @@
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
           "poster_path": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
-          "rating": 7.7,
+          "rating": 7.8,
           "trailer": "fJH-wfSXnWg"
         },
         {
@@ -299,7 +315,7 @@
           "id": 1567605,
           "title": "Ebenezer",
           "release_date": "2026-11-13",
-          "poster_path": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+          "poster_path": "/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
           "rating": 7.5,
           "trailer": "D-n-lqKVr78"
         },
@@ -308,7 +324,7 @@
           "title": "Ghost Soldier",
           "release_date": "2026-11-11",
           "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.5,
+          "rating": 8.6,
           "trailer": "UKaWzMf9Ybc"
         },
         {
@@ -318,14 +334,6 @@
           "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
           "rating": 7.4,
           "trailer": "tkZpcypT8Z4"
-        },
-        {
-          "id": 1286656,
-          "title": "I Play Rocky",
-          "release_date": "2026-11-06",
-          "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
-          "rating": 8.3,
-          "trailer": "jq5oCjhQtIc"
         }
       ]
     }
