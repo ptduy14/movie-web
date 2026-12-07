@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:01:16.551Z",
+  "updated_at": "2026-12-07T08:49:13.402Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 10,
+          "rating": 9.3,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -72,11 +72,19 @@
       ],
       "now_playing": [
         {
+          "id": 1459612,
+          "title": "Mavka: Thần Thoại Chưa Kể",
+          "release_date": "2026-12-05",
+          "poster_path": "/3fCkTGO8g6d5HQvOx0CKhvRDROe.jpg",
+          "rating": 7.2,
+          "trailer": null
+        },
+        {
           "id": 1078446,
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 7,
+          "rating": 6.9,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -84,7 +92,7 @@
           "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
           "release_date": "2026-12-04",
           "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
-          "rating": 8.5,
+          "rating": 8.4,
           "trailer": "bJQGtSeLPII"
         },
         {
@@ -100,7 +108,7 @@
           "title": "Điểm Mù",
           "release_date": "2026-11-27",
           "poster_path": "/fbN5s2RnsPbUVOol8XbPuAeClc3.jpg",
-          "rating": 8.4,
+          "rating": 8.3,
           "trailer": "IEx8D1Wb__U"
         },
         {
@@ -116,7 +124,7 @@
           "title": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
           "release_date": "2026-11-27",
           "poster_path": "/rOvmiVH0PtqHv0YGUKRnrTZIlY0.jpg",
-          "rating": 7.1,
+          "rating": 7,
           "trailer": "9CKu3WoMYCg"
         },
         {
@@ -124,7 +132,7 @@
           "title": "Người, Tựa Một Vì Sao",
           "release_date": "2026-11-27",
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
-          "rating": 8,
+          "rating": 5.7,
           "trailer": null
         },
         {
@@ -142,14 +150,6 @@
           "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
           "rating": 6.5,
           "trailer": null
-        },
-        {
-          "id": 11489,
-          "title": "Rosetta",
-          "release_date": "2026-11-21",
-          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
-          "rating": 7.1,
-          "trailer": "woN2P4r65oA"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "title": "The Debut",
           "release_date": "2026-12-11",
           "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 6.5,
+          "rating": 6,
           "trailer": "lF9n06SMDPU"
         },
         {
@@ -170,23 +170,23 @@
           "title": "Zero A.D.: The Birth of Christ",
           "release_date": "2026-12-11",
           "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 10,
+          "rating": 9.3,
           "trailer": "lRF1Etsd4wo"
         },
         {
-          "id": 1649403,
-          "title": "George Michael: The Faith Tour",
+          "id": 1532610,
+          "title": "Ink",
           "release_date": "2026-12-11",
-          "poster_path": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-          "rating": 8.5,
-          "trailer": "H_NwyHRY9yk"
+          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+          "rating": 2,
+          "trailer": "-IK_cCkRqfU"
         },
         {
           "id": 1630464,
           "title": "Clarissa",
           "release_date": "2026-12-11",
           "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-          "rating": null,
+          "rating": 9,
           "trailer": "sJAqmdXaM8U"
         },
         {
@@ -194,16 +194,16 @@
           "title": "Rose",
           "release_date": "2026-12-11",
           "poster_path": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-          "rating": 7.7,
+          "rating": 7.6,
           "trailer": "KrmkNoxS6t4"
         },
         {
-          "id": 1532610,
-          "title": "Ink",
+          "id": 1649403,
+          "title": "George Michael: The Faith Tour",
           "release_date": "2026-12-11",
-          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-          "rating": null,
-          "trailer": "-IK_cCkRqfU"
+          "poster_path": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+          "rating": 7.6,
+          "trailer": "H_NwyHRY9yk"
         },
         {
           "id": 1003596,
@@ -217,7 +217,7 @@
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg",
+          "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
           "rating": null,
           "trailer": "uJqaGLmZpGo"
         },
@@ -226,7 +226,7 @@
           "title": "La Gradiva",
           "release_date": "2026-12-18",
           "poster_path": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-          "rating": 7.3,
+          "rating": 7.2,
           "trailer": "5yY6V9MbEoE"
         },
         {
@@ -260,16 +260,24 @@
           "title": "The Gallerist",
           "release_date": "2026-12-04",
           "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "rating": 6.5,
+          "rating": 6.4,
           "trailer": "2ZW9QDB_PHA"
         },
         {
           "id": 1078446,
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
-          "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-          "rating": 7,
+          "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+          "rating": 6.9,
           "trailer": "FmM2giDwLAE"
+        },
+        {
+          "id": 940009,
+          "title": "Ray Gunn",
+          "release_date": "2026-12-04",
+          "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+          "rating": 9.2,
+          "trailer": "oAmCTknTA6I"
         },
         {
           "id": 1538497,
@@ -284,14 +292,14 @@
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
           "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-          "rating": 7.1,
+          "rating": 7,
           "trailer": "9CKu3WoMYCg"
         },
         {
           "id": 1457866,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
-          "poster_path": "/1IbNzY948HqujIr2D3GXnygzU0P.jpg",
+          "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
           "rating": 7.8,
           "trailer": "fJH-wfSXnWg"
         },
@@ -324,16 +332,8 @@
           "title": "Ghost Soldier",
           "release_date": "2026-11-11",
           "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.6,
+          "rating": 8.5,
           "trailer": "UKaWzMf9Ybc"
-        },
-        {
-          "id": 1381071,
-          "title": "Godzilla Minus Zero",
-          "release_date": "2026-11-06",
-          "poster_path": "/hfknNV3aZAtr1GPo5Ih5U3G91BL.jpg",
-          "rating": 7.6,
-          "trailer": "XbWoyfA44qA"
         }
       ]
     }
