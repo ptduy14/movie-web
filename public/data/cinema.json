@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:49:13.402Z",
+  "updated_at": "2026-12-08T11:10:33.050Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -41,7 +41,7 @@
           "id": 1003596,
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
-          "poster_path": "/2NRUUSow5XBcmFXJta7W5JrfWk7.jpg",
+          "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
           "rating": null,
           "trailer": "msxsRECi7F8"
         },
@@ -72,19 +72,11 @@
       ],
       "now_playing": [
         {
-          "id": 1459612,
-          "title": "Mavka: Thần Thoại Chưa Kể",
-          "release_date": "2026-12-05",
-          "poster_path": "/3fCkTGO8g6d5HQvOx0CKhvRDROe.jpg",
-          "rating": 7.2,
-          "trailer": null
-        },
-        {
           "id": 1078446,
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.9,
+          "rating": 6.7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -150,6 +142,14 @@
           "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
           "rating": 6.5,
           "trailer": null
+        },
+        {
+          "id": 11489,
+          "title": "Rosetta",
+          "release_date": "2026-11-21",
+          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
+          "rating": 7.1,
+          "trailer": "woN2P4r65oA"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "title": "The Debut",
           "release_date": "2026-12-11",
           "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 6,
+          "rating": 7,
           "trailer": "lF9n06SMDPU"
         },
         {
@@ -174,20 +174,20 @@
           "trailer": "lRF1Etsd4wo"
         },
         {
-          "id": 1532610,
-          "title": "Ink",
-          "release_date": "2026-12-11",
-          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-          "rating": 2,
-          "trailer": "-IK_cCkRqfU"
-        },
-        {
           "id": 1630464,
           "title": "Clarissa",
           "release_date": "2026-12-11",
           "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
           "rating": 9,
           "trailer": "sJAqmdXaM8U"
+        },
+        {
+          "id": 1532610,
+          "title": "INK",
+          "release_date": "2026-12-11",
+          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+          "rating": 3,
+          "trailer": "-IK_cCkRqfU"
         },
         {
           "id": 1176962,
@@ -260,7 +260,7 @@
           "title": "The Gallerist",
           "release_date": "2026-12-04",
           "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "rating": 6.4,
+          "rating": 6.1,
           "trailer": "2ZW9QDB_PHA"
         },
         {
@@ -268,7 +268,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 6.9,
+          "rating": 6.7,
           "trailer": "FmM2giDwLAE"
         },
         {
