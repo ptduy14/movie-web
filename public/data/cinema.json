@@ -1,42 +1,10 @@
 {
-  "updated_at": "2026-12-08T11:10:33.050Z",
+  "updated_at": "2026-12-09T11:53:13.946Z",
   "regions": {
     "VN": {
       "region": "VN",
       "language": "vi-VN",
       "upcoming": [
-        {
-          "id": 1408207,
-          "title": "Khởi Nguyên Giáng Sinh",
-          "release_date": "2026-12-11",
-          "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 9.3,
-          "trailer": "lRF1Etsd4wo"
-        },
-        {
-          "id": 1455670,
-          "title": "Bà Chúa Tuyết",
-          "release_date": "2026-12-11",
-          "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
-          "rating": 6,
-          "trailer": "Ld6vfl_49co"
-        },
-        {
-          "id": 665669,
-          "title": "Người Một Nhà!",
-          "release_date": "2026-12-11",
-          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
-          "rating": 6.5,
-          "trailer": "xhuc8DG3Krk"
-        },
-        {
-          "id": 1830881,
-          "title": "Phi Vụ Bông Tuyết Vàng",
-          "release_date": "2026-12-11",
-          "poster_path": "/w0EYWbPKomPLxVKtq15tSgGVgD3.jpg",
-          "rating": null,
-          "trailer": "NmTPCfCEOBg"
-        },
         {
           "id": 1003596,
           "title": "Avengers: Ngày Tận Thế",
@@ -68,16 +36,64 @@
           "poster_path": "/vLcjAkH2AfHpzt82x4dxjfqEtlW.jpg",
           "rating": null,
           "trailer": "WvqzUX5plYU"
+        },
+        {
+          "id": 1713003,
+          "title": "Người Mẹ Xấu",
+          "release_date": "2026-12-31",
+          "poster_path": "/pyGbw3grAH5xIR5pEiX06dSu9pP.jpg",
+          "rating": null,
+          "trailer": "51QMPD3Qsls"
+        },
+        {
+          "id": 1300926,
+          "title": "Phim Angry Birds 3",
+          "release_date": "2027-01-01",
+          "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
+          "rating": null,
+          "trailer": "FjYzudbOzlY"
+        },
+        {
+          "id": 1480276,
+          "title": "คุณยายวรนาฏ",
+          "release_date": "2027-01-01",
+          "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+          "rating": 6,
+          "trailer": "Iho_Pe9VqkM"
+        },
+        {
+          "id": 1790732,
+          "title": "Trên Con Đường Mới",
+          "release_date": "2027-01-01",
+          "poster_path": "/iHpgpyMq4WLmtG73eIIK7YxnwSb.jpg",
+          "rating": null,
+          "trailer": "FXrzM2SzN0o"
         }
       ],
       "now_playing": [
         {
-          "id": 1078446,
-          "title": "Đêm Hung Tàn 2",
-          "release_date": "2026-12-04",
-          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.7,
-          "trailer": "FmM2giDwLAE"
+          "id": 1408207,
+          "title": "Khởi Nguyên Giáng Sinh",
+          "release_date": "2026-12-11",
+          "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
+          "rating": 9.2,
+          "trailer": "lRF1Etsd4wo"
+        },
+        {
+          "id": 1455670,
+          "title": "Bà Chúa Tuyết",
+          "release_date": "2026-12-11",
+          "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
+          "rating": 6,
+          "trailer": "Ld6vfl_49co"
+        },
+        {
+          "id": 665669,
+          "title": "Người Một Nhà!",
+          "release_date": "2026-12-11",
+          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
+          "rating": 6.5,
+          "trailer": "xhuc8DG3Krk"
         },
         {
           "id": 791523,
@@ -86,6 +102,14 @@
           "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
           "rating": 8.4,
           "trailer": "bJQGtSeLPII"
+        },
+        {
+          "id": 1078446,
+          "title": "Đêm Hung Tàn 2",
+          "release_date": "2026-12-04",
+          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
+          "rating": 6.8,
+          "trailer": "FmM2giDwLAE"
         },
         {
           "id": 1591675,
@@ -108,7 +132,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 6.5,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -124,32 +148,8 @@
           "title": "Người, Tựa Một Vì Sao",
           "release_date": "2026-11-27",
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
-          "rating": 5.7,
+          "rating": 7.7,
           "trailer": null
-        },
-        {
-          "id": 1269644,
-          "title": "Amrum",
-          "release_date": "2026-11-24",
-          "poster_path": "/yrFHlsSa5bK2LrV0oN6xpdodyBI.jpg",
-          "rating": 7.2,
-          "trailer": "-izT0MKkvZY"
-        },
-        {
-          "id": 1318864,
-          "title": "Người Gặp Thời",
-          "release_date": "2026-11-21",
-          "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
-          "rating": 6.5,
-          "trailer": null
-        },
-        {
-          "id": 11489,
-          "title": "Rosetta",
-          "release_date": "2026-11-21",
-          "poster_path": "/zdWX3mNm9rzEU9f363y0NPehFrS.jpg",
-          "rating": 7.1,
-          "trailer": "woN2P4r65oA"
         }
       ]
     },
@@ -158,52 +158,28 @@
       "language": "en-US",
       "upcoming": [
         {
-          "id": 1391239,
-          "title": "The Debut",
+          "id": 1370191,
+          "title": "Tender Loving Care",
           "release_date": "2026-12-11",
-          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 7,
-          "trailer": "lF9n06SMDPU"
+          "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+          "rating": 6,
+          "trailer": "t-yPlxz2i3Y"
         },
         {
-          "id": 1408207,
-          "title": "Zero A.D.: The Birth of Christ",
-          "release_date": "2026-12-11",
-          "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 9.3,
-          "trailer": "lRF1Etsd4wo"
+          "id": 1826761,
+          "title": "Bad Medicine",
+          "release_date": "2026-12-16",
+          "poster_path": "/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg",
+          "rating": null,
+          "trailer": "IS6kvDygiDE"
         },
         {
-          "id": 1630464,
-          "title": "Clarissa",
-          "release_date": "2026-12-11",
-          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-          "rating": 9,
-          "trailer": "sJAqmdXaM8U"
-        },
-        {
-          "id": 1532610,
-          "title": "INK",
-          "release_date": "2026-12-11",
-          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-          "rating": 3,
-          "trailer": "-IK_cCkRqfU"
-        },
-        {
-          "id": 1176962,
-          "title": "Rose",
-          "release_date": "2026-12-11",
-          "poster_path": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-          "rating": 7.6,
-          "trailer": "KrmkNoxS6t4"
-        },
-        {
-          "id": 1649403,
-          "title": "George Michael: The Faith Tour",
-          "release_date": "2026-12-11",
-          "poster_path": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-          "rating": 7.6,
-          "trailer": "H_NwyHRY9yk"
+          "id": 1596276,
+          "title": "To Hold a Mountain",
+          "release_date": "2026-12-16",
+          "poster_path": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+          "rating": null,
+          "trailer": null
         },
         {
           "id": 1003596,
@@ -230,12 +206,28 @@
           "trailer": "5yY6V9MbEoE"
         },
         {
+          "id": 1726370,
+          "title": "The Greatest Showdown",
+          "release_date": "2026-12-22",
+          "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+          "rating": null,
+          "trailer": "uosbfIfX704"
+        },
+        {
           "id": 1300926,
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
           "rating": null,
           "trailer": "FjYzudbOzlY"
+        },
+        {
+          "id": 1494621,
+          "title": "Dada",
+          "release_date": "2026-12-24",
+          "poster_path": "/5q5oQB4j0pXAzI9fPTS75HoXn1L.jpg",
+          "rating": null,
+          "trailer": null
         },
         {
           "id": 1260649,
@@ -252,6 +244,14 @@
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "rating": null,
           "trailer": "CL1EFACsWag"
+        },
+        {
+          "id": 1492198,
+          "title": "Artificial",
+          "release_date": "2026-12-25",
+          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "rating": null,
+          "trailer": "kHU6xA3l_Fw"
         }
       ],
       "now_playing": [
@@ -268,7 +268,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 6.7,
+          "rating": 6.8,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -276,7 +276,7 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 9.2,
+          "rating": 8.7,
           "trailer": "oAmCTknTA6I"
         },
         {
@@ -284,7 +284,7 @@
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.5,
+          "rating": 6.4,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -316,8 +316,16 @@
           "title": "Steps",
           "release_date": "2026-11-20",
           "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-          "rating": 7.2,
+          "rating": 7.3,
           "trailer": "tNV4i3BqUGY"
+        },
+        {
+          "id": 1437511,
+          "title": "How to Rob a Bank",
+          "release_date": "2026-11-13",
+          "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "rating": 6.3,
+          "trailer": "MVvWKh336m4"
         },
         {
           "id": 1567605,
@@ -326,14 +334,6 @@
           "poster_path": "/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
           "rating": 7.5,
           "trailer": "D-n-lqKVr78"
-        },
-        {
-          "id": 1562642,
-          "title": "Ghost Soldier",
-          "release_date": "2026-11-11",
-          "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-          "rating": 8.5,
-          "trailer": "UKaWzMf9Ybc"
         }
       ]
     }
