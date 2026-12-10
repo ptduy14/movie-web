@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:53:13.946Z",
+  "updated_at": "2026-12-10T14:46:54.780Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -18,7 +18,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-18",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": null,
+          "rating": 4.5,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -76,7 +76,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 9.2,
+          "rating": 9.3,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -100,7 +100,7 @@
           "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
           "release_date": "2026-12-04",
           "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
-          "rating": 8.4,
+          "rating": 8.3,
           "trailer": "bJQGtSeLPII"
         },
         {
@@ -108,7 +108,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.8,
+          "rating": 6.6,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -148,7 +148,7 @@
           "title": "Người, Tựa Một Vì Sao",
           "release_date": "2026-11-27",
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
-          "rating": 7.7,
+          "rating": 7.3,
           "trailer": null
         }
       ]
@@ -162,7 +162,7 @@
           "title": "Tender Loving Care",
           "release_date": "2026-12-11",
           "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-          "rating": 6,
+          "rating": 5,
           "trailer": "t-yPlxz2i3Y"
         },
         {
@@ -193,8 +193,8 @@
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-          "rating": null,
+          "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+          "rating": 4.5,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -225,7 +225,7 @@
           "id": 1494621,
           "title": "Dada",
           "release_date": "2026-12-24",
-          "poster_path": "/5q5oQB4j0pXAzI9fPTS75HoXn1L.jpg",
+          "poster_path": "/qrxrHMOzgaHHVUYyT3jYCYHBwwz.jpg",
           "rating": null,
           "trailer": null
         },
@@ -268,7 +268,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 6.8,
+          "rating": 6.6,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -276,7 +276,7 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 8.7,
+          "rating": 8.8,
           "trailer": "oAmCTknTA6I"
         },
         {
@@ -316,7 +316,7 @@
           "title": "Steps",
           "release_date": "2026-11-20",
           "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-          "rating": 7.3,
+          "rating": 7.4,
           "trailer": "tNV4i3BqUGY"
         },
         {
@@ -324,7 +324,7 @@
           "title": "How to Rob a Bank",
           "release_date": "2026-11-13",
           "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-          "rating": 6.3,
+          "rating": 6.4,
           "trailer": "MVvWKh336m4"
         },
         {
