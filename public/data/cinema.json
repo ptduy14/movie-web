@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:46:54.780Z",
+  "updated_at": "2026-12-11T15:38:06.424Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": null,
+          "rating": 7.9,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -18,7 +18,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-18",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 4.5,
+          "rating": 5.2,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -33,7 +33,7 @@
           "id": 1773490,
           "title": "Huyết Thống",
           "release_date": "2026-12-25",
-          "poster_path": "/vLcjAkH2AfHpzt82x4dxjfqEtlW.jpg",
+          "poster_path": "/hloOohUxHlB75ZLYUtfqnGWbBCj.jpg",
           "rating": null,
           "trailer": "WvqzUX5plYU"
         },
@@ -41,7 +41,7 @@
           "id": 1713003,
           "title": "Người Mẹ Xấu",
           "release_date": "2026-12-31",
-          "poster_path": "/pyGbw3grAH5xIR5pEiX06dSu9pP.jpg",
+          "poster_path": "/hrbhtsxcAikJc7zqdlOZF08JbMJ.jpg",
           "rating": null,
           "trailer": "51QMPD3Qsls"
         },
@@ -76,7 +76,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 9.3,
+          "rating": 8.8,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -108,7 +108,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.6,
+          "rating": 6.7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -116,7 +116,7 @@
           "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
           "release_date": "2026-12-04",
           "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.3,
+          "rating": 8.4,
           "trailer": "DeIUm7m_4q4"
         },
         {
@@ -158,6 +158,14 @@
       "language": "en-US",
       "upcoming": [
         {
+          "id": 1391239,
+          "title": "The Debut",
+          "release_date": "2026-12-11",
+          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+          "rating": 6.2,
+          "trailer": "lF9n06SMDPU"
+        },
+        {
           "id": 1370191,
           "title": "Tender Loving Care",
           "release_date": "2026-12-11",
@@ -186,15 +194,15 @@
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-          "rating": null,
+          "rating": 7.4,
           "trailer": "Wb8Tq_HD4E8"
         },
         {
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
-          "rating": 4.5,
+          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+          "rating": 5.5,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -244,14 +252,6 @@
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "rating": null,
           "trailer": "CL1EFACsWag"
-        },
-        {
-          "id": 1492198,
-          "title": "Artificial",
-          "release_date": "2026-12-25",
-          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-          "rating": null,
-          "trailer": "kHU6xA3l_Fw"
         }
       ],
       "now_playing": [
@@ -268,7 +268,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 6.6,
+          "rating": 6.7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -276,7 +276,7 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 8.8,
+          "rating": 8.7,
           "trailer": "oAmCTknTA6I"
         },
         {
