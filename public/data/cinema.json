@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:38:06.424Z",
+  "updated_at": "2026-12-12T15:00:24.252Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 7.9,
+          "rating": 7.2,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -18,7 +18,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-18",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 5.2,
+          "rating": 5.1,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -46,20 +46,20 @@
           "trailer": "51QMPD3Qsls"
         },
         {
-          "id": 1300926,
-          "title": "Phim Angry Birds 3",
-          "release_date": "2027-01-01",
-          "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": null,
-          "trailer": "FjYzudbOzlY"
-        },
-        {
           "id": 1480276,
           "title": "คุณยายวรนาฏ",
           "release_date": "2027-01-01",
           "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
           "rating": 6,
           "trailer": "Iho_Pe9VqkM"
+        },
+        {
+          "id": 1300926,
+          "title": "Phim Angry Birds 3",
+          "release_date": "2027-01-01",
+          "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
+          "rating": null,
+          "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1790732,
@@ -76,7 +76,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 8.8,
+          "rating": 8.2,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -158,22 +158,6 @@
       "language": "en-US",
       "upcoming": [
         {
-          "id": 1391239,
-          "title": "The Debut",
-          "release_date": "2026-12-11",
-          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 6.2,
-          "trailer": "lF9n06SMDPU"
-        },
-        {
-          "id": 1370191,
-          "title": "Tender Loving Care",
-          "release_date": "2026-12-11",
-          "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-          "rating": 5,
-          "trailer": "t-yPlxz2i3Y"
-        },
-        {
           "id": 1826761,
           "title": "Bad Medicine",
           "release_date": "2026-12-16",
@@ -194,7 +178,7 @@
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-          "rating": 7.4,
+          "rating": 7.2,
           "trailer": "Wb8Tq_HD4E8"
         },
         {
@@ -202,7 +186,7 @@
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
           "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.5,
+          "rating": 5.1,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -230,6 +214,14 @@
           "trailer": "FjYzudbOzlY"
         },
         {
+          "id": 1145110,
+          "title": "King",
+          "release_date": "2026-12-24",
+          "poster_path": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+          "rating": null,
+          "trailer": "VAlNpeuoo4w"
+        },
+        {
           "id": 1494621,
           "title": "Dada",
           "release_date": "2026-12-24",
@@ -252,6 +244,14 @@
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "rating": null,
           "trailer": "CL1EFACsWag"
+        },
+        {
+          "id": 1492198,
+          "title": "Artificial",
+          "release_date": "2026-12-25",
+          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "rating": null,
+          "trailer": "kHU6xA3l_Fw"
         }
       ],
       "now_playing": [
@@ -260,7 +260,7 @@
           "title": "The Gallerist",
           "release_date": "2026-12-04",
           "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "rating": 6.1,
+          "rating": 6.2,
           "trailer": "2ZW9QDB_PHA"
         },
         {
@@ -276,7 +276,7 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 8.7,
+          "rating": 8.6,
           "trailer": "oAmCTknTA6I"
         },
         {
@@ -291,7 +291,7 @@
           "id": 1400336,
           "title": "Focker In-Law",
           "release_date": "2026-11-25",
-          "poster_path": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+          "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
           "rating": 7,
           "trailer": "9CKu3WoMYCg"
         },
