@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:00:24.252Z",
+  "updated_at": "2026-12-13T13:45:52.375Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 7.2,
+          "rating": 7.5,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -18,7 +18,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-18",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 5.1,
+          "rating": 5.3,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -76,16 +76,8 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 8.2,
+          "rating": 8.4,
           "trailer": "lRF1Etsd4wo"
-        },
-        {
-          "id": 1455670,
-          "title": "Bà Chúa Tuyết",
-          "release_date": "2026-12-11",
-          "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
-          "rating": 6,
-          "trailer": "Ld6vfl_49co"
         },
         {
           "id": 665669,
@@ -94,6 +86,14 @@
           "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
           "rating": 6.5,
           "trailer": "xhuc8DG3Krk"
+        },
+        {
+          "id": 1455670,
+          "title": "Bà Chúa Tuyết",
+          "release_date": "2026-12-11",
+          "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
+          "rating": 6,
+          "trailer": "Ld6vfl_49co"
         },
         {
           "id": 791523,
@@ -108,7 +108,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.7,
+          "rating": 6.8,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -158,6 +158,14 @@
       "language": "en-US",
       "upcoming": [
         {
+          "id": 1170608,
+          "title": "Dune: Part Three",
+          "release_date": "2026-12-15",
+          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+          "rating": 5.2,
+          "trailer": "uJqaGLmZpGo"
+        },
+        {
           "id": 1826761,
           "title": "Bad Medicine",
           "release_date": "2026-12-16",
@@ -178,16 +186,16 @@
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-          "rating": 7.2,
+          "rating": 8,
           "trailer": "Wb8Tq_HD4E8"
         },
         {
-          "id": 1170608,
-          "title": "Dune: Part Three",
+          "id": 1630464,
+          "title": "Clarissa",
           "release_date": "2026-12-18",
-          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.1,
-          "trailer": "uJqaGLmZpGo"
+          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+          "rating": null,
+          "trailer": "sJAqmdXaM8U"
         },
         {
           "id": 1154730,
@@ -204,14 +212,6 @@
           "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
           "rating": null,
           "trailer": "uosbfIfX704"
-        },
-        {
-          "id": 1300926,
-          "title": "The Angry Birds Movie 3",
-          "release_date": "2026-12-23",
-          "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": null,
-          "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1145110,
@@ -256,11 +256,27 @@
       ],
       "now_playing": [
         {
+          "id": 1170608,
+          "title": "Dune: Part Three",
+          "release_date": "2026-12-15",
+          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+          "rating": 5.2,
+          "trailer": "uJqaGLmZpGo"
+        },
+        {
+          "id": 1408207,
+          "title": "Zero A.D.: The Birth of Christ",
+          "release_date": "2026-12-11",
+          "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+          "rating": 8.1,
+          "trailer": "lRF1Etsd4wo"
+        },
+        {
           "id": 1379537,
           "title": "The Gallerist",
           "release_date": "2026-12-04",
           "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "rating": 6.2,
+          "rating": 6.1,
           "trailer": "2ZW9QDB_PHA"
         },
         {
@@ -268,16 +284,8 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-          "rating": 6.7,
+          "rating": 6.8,
           "trailer": "FmM2giDwLAE"
-        },
-        {
-          "id": 940009,
-          "title": "Ray Gunn",
-          "release_date": "2026-12-04",
-          "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 8.6,
-          "trailer": "oAmCTknTA6I"
         },
         {
           "id": 1538497,
@@ -294,14 +302,6 @@
           "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
           "rating": 7,
           "trailer": "9CKu3WoMYCg"
-        },
-        {
-          "id": 1457866,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "release_date": "2026-11-25",
-          "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-          "rating": 7.8,
-          "trailer": "fJH-wfSXnWg"
         },
         {
           "id": 1300968,
@@ -324,7 +324,7 @@
           "title": "How to Rob a Bank",
           "release_date": "2026-11-13",
           "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-          "rating": 6.4,
+          "rating": 6.6,
           "trailer": "MVvWKh336m4"
         },
         {
