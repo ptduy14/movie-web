@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:45:52.375Z",
+  "updated_at": "2026-12-14T14:46:42.856Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 7.5,
+          "rating": 7.7,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -18,7 +18,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-18",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 5.3,
+          "rating": 5.5,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -47,7 +47,7 @@
         },
         {
           "id": 1480276,
-          "title": "คุณยายวรนาฏ",
+          "title": "Độc Phụ",
           "release_date": "2027-01-01",
           "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
           "rating": 6,
@@ -76,16 +76,8 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 8.4,
+          "rating": 7.6,
           "trailer": "lRF1Etsd4wo"
-        },
-        {
-          "id": 665669,
-          "title": "Người Một Nhà!",
-          "release_date": "2026-12-11",
-          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
-          "rating": 6.5,
-          "trailer": "xhuc8DG3Krk"
         },
         {
           "id": 1455670,
@@ -150,6 +142,14 @@
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
           "rating": 7.3,
           "trailer": null
+        },
+        {
+          "id": 1269644,
+          "title": "Amrum",
+          "release_date": "2026-11-24",
+          "poster_path": "/yrFHlsSa5bK2LrV0oN6xpdodyBI.jpg",
+          "rating": 7.2,
+          "trailer": "-izT0MKkvZY"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "title": "Dune: Part Three",
           "release_date": "2026-12-15",
           "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.2,
+          "rating": 5.6,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -174,28 +174,12 @@
           "trailer": "IS6kvDygiDE"
         },
         {
-          "id": 1596276,
-          "title": "To Hold a Mountain",
-          "release_date": "2026-12-16",
-          "poster_path": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
           "rating": 8,
           "trailer": "Wb8Tq_HD4E8"
-        },
-        {
-          "id": 1630464,
-          "title": "Clarissa",
-          "release_date": "2026-12-18",
-          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-          "rating": null,
-          "trailer": "sJAqmdXaM8U"
         },
         {
           "id": 1154730,
@@ -206,12 +190,28 @@
           "trailer": "5yY6V9MbEoE"
         },
         {
+          "id": 1630464,
+          "title": "Clarissa",
+          "release_date": "2026-12-18",
+          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+          "rating": null,
+          "trailer": "sJAqmdXaM8U"
+        },
+        {
           "id": 1726370,
           "title": "The Greatest Showdown",
           "release_date": "2026-12-22",
           "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
           "rating": null,
           "trailer": "uosbfIfX704"
+        },
+        {
+          "id": 1300926,
+          "title": "The Angry Birds Movie 3",
+          "release_date": "2026-12-23",
+          "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+          "rating": null,
+          "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1145110,
@@ -246,12 +246,12 @@
           "trailer": "CL1EFACsWag"
         },
         {
-          "id": 1492198,
-          "title": "Artificial",
+          "id": 1437981,
+          "title": "Coward",
           "release_date": "2026-12-25",
-          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-          "rating": null,
-          "trailer": "kHU6xA3l_Fw"
+          "poster_path": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
+          "rating": 7.5,
+          "trailer": "T1SAZTIZnrQ"
         }
       ],
       "now_playing": [
@@ -260,7 +260,7 @@
           "title": "Dune: Part Three",
           "release_date": "2026-12-15",
           "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.2,
+          "rating": 5.6,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -268,7 +268,7 @@
           "title": "Zero A.D.: The Birth of Christ",
           "release_date": "2026-12-11",
           "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 8.1,
+          "rating": 7.6,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -276,7 +276,7 @@
           "title": "The Gallerist",
           "release_date": "2026-12-04",
           "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "rating": 6.1,
+          "rating": 6.2,
           "trailer": "2ZW9QDB_PHA"
         },
         {
