@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:46:42.856Z",
+  "updated_at": "2026-12-15T19:46:20.281Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,16 +10,8 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 7.7,
+          "rating": 7.5,
           "trailer": "msxsRECi7F8"
-        },
-        {
-          "id": 1170608,
-          "title": "Dune: Hành Tinh Cát - Phần Ba",
-          "release_date": "2026-12-18",
-          "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 5.5,
-          "trailer": "mWjLTxrXsxk"
         },
         {
           "id": 1260649,
@@ -72,11 +64,19 @@
       ],
       "now_playing": [
         {
+          "id": 1170608,
+          "title": "Dune: Hành Tinh Cát - Phần Ba",
+          "release_date": "2026-12-15",
+          "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
+          "rating": 5.8,
+          "trailer": "mWjLTxrXsxk"
+        },
+        {
           "id": 1408207,
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -124,7 +124,7 @@
           "title": "Hexed: Thế Giới Phép Thuật",
           "release_date": "2026-11-27",
           "poster_path": "/kaujVsr4qhsVyQurU1TDG4y477I.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -142,14 +142,6 @@
           "poster_path": "/sM4P60sNzycnJMZRrpGiN4KYGAy.jpg",
           "rating": 7.3,
           "trailer": null
-        },
-        {
-          "id": 1269644,
-          "title": "Amrum",
-          "release_date": "2026-11-24",
-          "poster_path": "/yrFHlsSa5bK2LrV0oN6xpdodyBI.jpg",
-          "rating": 7.2,
-          "trailer": "-izT0MKkvZY"
         }
       ]
     },
@@ -158,12 +150,12 @@
       "language": "en-US",
       "upcoming": [
         {
-          "id": 1170608,
-          "title": "Dune: Part Three",
+          "id": 1492198,
+          "title": "Artificial",
           "release_date": "2026-12-15",
-          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.6,
-          "trailer": "uJqaGLmZpGo"
+          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "rating": 5,
+          "trailer": "kHU6xA3l_Fw"
         },
         {
           "id": 1826761,
@@ -174,12 +166,28 @@
           "trailer": "IS6kvDygiDE"
         },
         {
+          "id": 1861859,
+          "title": "Pistachios' Iris",
+          "release_date": "2026-12-17",
+          "poster_path": "/3iKKkFsRKphKwGHmZuZr7DPASi0.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-          "rating": 8,
+          "poster_path": "/eLMAAmzA7koQTGreHmnVayDIBBC.jpg",
+          "rating": 7.4,
           "trailer": "Wb8Tq_HD4E8"
+        },
+        {
+          "id": 1170608,
+          "title": "Dune: Part Three",
+          "release_date": "2026-12-18",
+          "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+          "rating": 5.9,
+          "trailer": "uJqaGLmZpGo"
         },
         {
           "id": 1154730,
@@ -193,7 +201,7 @@
           "id": 1630464,
           "title": "Clarissa",
           "release_date": "2026-12-18",
-          "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+          "poster_path": "/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
           "rating": null,
           "trailer": "sJAqmdXaM8U"
         },
@@ -217,9 +225,9 @@
           "id": 1145110,
           "title": "King",
           "release_date": "2026-12-24",
-          "poster_path": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+          "poster_path": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
           "rating": null,
-          "trailer": "VAlNpeuoo4w"
+          "trailer": "Uu2QK9Z9X5E"
         },
         {
           "id": 1494621,
@@ -236,39 +244,15 @@
           "poster_path": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
           "rating": null,
           "trailer": "nIw1O3zvOfE"
-        },
-        {
-          "id": 1421903,
-          "title": "Werwulf",
-          "release_date": "2026-12-25",
-          "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": null,
-          "trailer": "CL1EFACsWag"
-        },
-        {
-          "id": 1437981,
-          "title": "Coward",
-          "release_date": "2026-12-25",
-          "poster_path": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
-          "rating": 7.5,
-          "trailer": "T1SAZTIZnrQ"
         }
       ],
       "now_playing": [
-        {
-          "id": 1170608,
-          "title": "Dune: Part Three",
-          "release_date": "2026-12-15",
-          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 5.6,
-          "trailer": "uJqaGLmZpGo"
-        },
         {
           "id": 1408207,
           "title": "Zero A.D.: The Birth of Christ",
           "release_date": "2026-12-11",
           "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -292,7 +276,7 @@
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.4,
+          "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
         },
         {
@@ -324,7 +308,7 @@
           "title": "How to Rob a Bank",
           "release_date": "2026-11-13",
           "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-          "rating": 6.6,
+          "rating": 6.7,
           "trailer": "MVvWKh336m4"
         },
         {
@@ -334,6 +318,14 @@
           "poster_path": "/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
           "rating": 7.5,
           "trailer": "D-n-lqKVr78"
+        },
+        {
+          "id": 1562642,
+          "title": "Ghost Soldier",
+          "release_date": "2026-11-11",
+          "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+          "rating": 8.3,
+          "trailer": "UKaWzMf9Ybc"
         }
       ]
     }
