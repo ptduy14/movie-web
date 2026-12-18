@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:26:03.094Z",
+  "updated_at": "2026-12-18T05:48:00.000Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,8 +10,8 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": null,
-          "trailer": "nIw1O3zvOfE"
+          "rating": 6,
+          "trailer": "SLiWA0DIMQw"
         },
         {
           "id": 1773490,
@@ -59,21 +59,21 @@
           "release_date": "2027-01-08",
           "poster_path": "/wTZlDfAImNLb1j2DYTvCwqEb6LZ.jpg",
           "rating": null,
-          "trailer": "TJ0tx6XqO-8"
-        },
-        {
-          "id": 1824051,
-          "title": "Lái Chị Vào Tim Em",
-          "release_date": "2027-01-08",
-          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
-          "rating": null,
-          "trailer": null
+          "trailer": "3VOiAbhd4LA"
         },
         {
           "id": 1751673,
           "title": "Cộng Trừ Nhân Chia",
           "release_date": "2027-01-08",
           "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
+          "id": 1824051,
+          "title": "Lái Chị Vào Tim Em",
+          "release_date": "2027-01-08",
+          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
           "rating": null,
           "trailer": null
         }
@@ -84,7 +84,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 6.9,
+          "rating": 6.8,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -92,7 +92,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-15",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 7.1,
+          "rating": 7.2,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -100,7 +100,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 7.7,
+          "rating": 7.5,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -185,9 +185,9 @@
           "id": 1145110,
           "title": "King",
           "release_date": "2026-12-24",
-          "poster_path": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
+          "poster_path": "/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
           "rating": null,
-          "trailer": "Uu2QK9Z9X5E"
+          "trailer": "6AEju7_sZxg"
         },
         {
           "id": 1494621,
@@ -202,8 +202,8 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-          "rating": null,
-          "trailer": "nIw1O3zvOfE"
+          "rating": 6,
+          "trailer": "SLiWA0DIMQw"
         },
         {
           "id": 1421903,
@@ -217,7 +217,7 @@
           "id": 1437981,
           "title": "Coward",
           "release_date": "2026-12-25",
-          "poster_path": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
+          "poster_path": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
           "rating": 7.5,
           "trailer": "T1SAZTIZnrQ"
         },
@@ -268,15 +268,15 @@
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
           "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-          "rating": 6.9,
+          "rating": 6.7,
           "trailer": "Wb8Tq_HD4E8"
         },
         {
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-          "rating": 7.1,
+          "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+          "rating": 7.2,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -284,14 +284,14 @@
           "title": "Zero A.D.: The Birth of Christ",
           "release_date": "2026-12-11",
           "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 7.7,
+          "rating": 7.5,
           "trailer": "lRF1Etsd4wo"
         },
         {
           "id": 1078446,
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
-          "poster_path": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+          "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
           "rating": 6.9,
           "trailer": "FmM2giDwLAE"
         },
@@ -340,7 +340,7 @@
           "title": "Paper Tiger",
           "release_date": "2026-11-13",
           "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-          "rating": 7,
+          "rating": 7.1,
           "trailer": "dUxQ3ltEEwU"
         }
       ]
