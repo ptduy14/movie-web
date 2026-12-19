@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:48:00.000Z",
+  "updated_at": "2026-12-19T05:39:18.986Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -10,7 +10,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 6,
+          "rating": 8,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -54,20 +54,20 @@
           "trailer": "FXrzM2SzN0o"
         },
         {
-          "id": 1752240,
-          "title": "Viên Đạn Cuối Cùng",
-          "release_date": "2027-01-08",
-          "poster_path": "/wTZlDfAImNLb1j2DYTvCwqEb6LZ.jpg",
-          "rating": null,
-          "trailer": "3VOiAbhd4LA"
-        },
-        {
           "id": 1751673,
           "title": "Cộng Trừ Nhân Chia",
           "release_date": "2027-01-08",
           "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
           "rating": null,
           "trailer": null
+        },
+        {
+          "id": 1752240,
+          "title": "Viên Đạn Cuối Cùng",
+          "release_date": "2027-01-08",
+          "poster_path": "/wTZlDfAImNLb1j2DYTvCwqEb6LZ.jpg",
+          "rating": null,
+          "trailer": "3VOiAbhd4LA"
         },
         {
           "id": 1824051,
@@ -84,7 +84,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 6.8,
+          "rating": 6.7,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -92,7 +92,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-15",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 7.2,
+          "rating": 7.3,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -140,7 +140,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 6.9,
+          "rating": 7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -166,14 +166,6 @@
       "language": "en-US",
       "upcoming": [
         {
-          "id": 1154730,
-          "title": "La Gradiva",
-          "release_date": "2026-12-18",
-          "poster_path": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-          "rating": 7.2,
-          "trailer": "5yY6V9MbEoE"
-        },
-        {
           "id": 1300926,
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
@@ -185,7 +177,7 @@
           "id": 1145110,
           "title": "King",
           "release_date": "2026-12-24",
-          "poster_path": "/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
+          "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
           "rating": null,
           "trailer": "6AEju7_sZxg"
         },
@@ -201,8 +193,8 @@
           "id": 1260649,
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
-          "poster_path": "/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-          "rating": 6,
+          "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+          "rating": 8,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -210,7 +202,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": null,
+          "rating": 8,
           "trailer": "CL1EFACsWag"
         },
         {
@@ -238,6 +230,14 @@
           "trailer": "DeIUm7m_4q4"
         },
         {
+          "id": 1286030,
+          "title": "Apophis 2029",
+          "release_date": "2026-12-30",
+          "poster_path": "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
           "id": 1380163,
           "title": "Pendulum",
           "release_date": "2027-01-01",
@@ -246,20 +246,20 @@
           "trailer": "0z9o6EP6wvw"
         },
         {
-          "id": 1214368,
-          "title": "Golmaal 5",
-          "release_date": "2027-01-08",
-          "poster_path": "/c6AME5gEwnEyEaoz7rwuMs6N7aN.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1151265,
           "title": "Cloud Girl",
           "release_date": "2027-01-08",
           "poster_path": "/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
           "rating": 8,
           "trailer": "UdLKENyhjKM"
+        },
+        {
+          "id": 1214368,
+          "title": "Golmaal 5",
+          "release_date": "2027-01-08",
+          "poster_path": "/zOrhIxX3sCENZLuLiHZIXruYZ0v.jpg",
+          "rating": null,
+          "trailer": null
         }
       ],
       "now_playing": [
@@ -275,8 +275,8 @@
           "id": 1170608,
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
-          "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-          "rating": 7.2,
+          "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+          "rating": 7.3,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -292,7 +292,7 @@
           "title": "Violent Night 2",
           "release_date": "2026-12-04",
           "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-          "rating": 6.9,
+          "rating": 7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -328,20 +328,20 @@
           "trailer": "tNV4i3BqUGY"
         },
         {
+          "id": 1381273,
+          "title": "Paper Tiger",
+          "release_date": "2026-11-13",
+          "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+          "rating": 7,
+          "trailer": "dUxQ3ltEEwU"
+        },
+        {
           "id": 1437511,
           "title": "How to Rob a Bank",
           "release_date": "2026-11-13",
           "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
           "rating": 6.7,
           "trailer": "MVvWKh336m4"
-        },
-        {
-          "id": 1381273,
-          "title": "Paper Tiger",
-          "release_date": "2026-11-13",
-          "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-          "rating": 7.1,
-          "trailer": "dUxQ3ltEEwU"
         }
       ]
     }
