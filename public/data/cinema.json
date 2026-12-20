@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:39:18.986Z",
+  "updated_at": "2026-12-20T05:31:16.628Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -92,7 +92,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-15",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 7.3,
+          "rating": 7.4,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -110,14 +110,6 @@
           "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
           "rating": 6,
           "trailer": "Ld6vfl_49co"
-        },
-        {
-          "id": 665669,
-          "title": "Người Một Nhà!",
-          "release_date": "2026-12-11",
-          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
-          "rating": 6.5,
-          "trailer": "xhuc8DG3Krk"
         },
         {
           "id": 1459612,
@@ -148,8 +140,16 @@
           "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
           "release_date": "2026-12-04",
           "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.4,
+          "rating": 8.5,
           "trailer": "DeIUm7m_4q4"
+        },
+        {
+          "id": 1689157,
+          "title": "Mẹ Mìn",
+          "release_date": "2026-12-02",
+          "poster_path": "/b6xpkBQ1hKWtm7P0JcjSMg5HMyn.jpg",
+          "rating": null,
+          "trailer": "XBKp2AWzqNY"
         },
         {
           "id": 1765072,
@@ -193,7 +193,7 @@
           "id": 1260649,
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
-          "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+          "poster_path": "/qv0X60rC2SUWVvOkbgixpRoOSoq.jpg",
           "rating": 8,
           "trailer": "SLiWA0DIMQw"
         },
@@ -204,6 +204,14 @@
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
           "rating": 8,
           "trailer": "CL1EFACsWag"
+        },
+        {
+          "id": 1492198,
+          "title": "Artificial",
+          "release_date": "2026-12-25",
+          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "rating": null,
+          "trailer": "kHU6xA3l_Fw"
         },
         {
           "id": 1437981,
@@ -226,7 +234,7 @@
           "title": "Look Back",
           "release_date": "2026-12-30",
           "poster_path": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-          "rating": 8.4,
+          "rating": 8.5,
           "trailer": "DeIUm7m_4q4"
         },
         {
@@ -246,20 +254,12 @@
           "trailer": "0z9o6EP6wvw"
         },
         {
-          "id": 1151265,
-          "title": "Cloud Girl",
-          "release_date": "2027-01-08",
-          "poster_path": "/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
-          "rating": 8,
-          "trailer": "UdLKENyhjKM"
-        },
-        {
           "id": 1214368,
           "title": "Golmaal 5",
           "release_date": "2027-01-08",
           "poster_path": "/zOrhIxX3sCENZLuLiHZIXruYZ0v.jpg",
           "rating": null,
-          "trailer": null
+          "trailer": "lb8FebGKTIg"
         }
       ],
       "now_playing": [
@@ -276,7 +276,7 @@
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
           "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-          "rating": 7.3,
+          "rating": 7.4,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -288,12 +288,20 @@
           "trailer": "lRF1Etsd4wo"
         },
         {
-          "id": 1078446,
-          "title": "Violent Night 2",
+          "id": 940009,
+          "title": "Ray Gunn",
           "release_date": "2026-12-04",
-          "poster_path": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-          "rating": 7,
-          "trailer": "FmM2giDwLAE"
+          "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+          "rating": 7.8,
+          "trailer": "oAmCTknTA6I"
+        },
+        {
+          "id": 1884240,
+          "title": "Doomsday Avengers",
+          "release_date": "2026-12-04",
+          "poster_path": "/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+          "rating": null,
+          "trailer": "BGKY_HvDdpI"
         },
         {
           "id": 1538497,
@@ -304,14 +312,6 @@
           "trailer": "9ke5KSOUl-U"
         },
         {
-          "id": 1400336,
-          "title": "Focker In-Law",
-          "release_date": "2026-11-25",
-          "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-          "rating": 7,
-          "trailer": "9CKu3WoMYCg"
-        },
-        {
           "id": 1300968,
           "title": "The Hunger Games: Sunrise on the Reaping",
           "release_date": "2026-11-20",
@@ -320,12 +320,12 @@
           "trailer": "Dr060OLTodE"
         },
         {
-          "id": 1595124,
-          "title": "Steps",
-          "release_date": "2026-11-20",
-          "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-          "rating": 7.4,
-          "trailer": "tNV4i3BqUGY"
+          "id": 1384528,
+          "title": "O.M: Operation Mole",
+          "release_date": "2026-11-19",
+          "poster_path": "/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg",
+          "rating": 7.7,
+          "trailer": null
         },
         {
           "id": 1381273,
@@ -339,7 +339,7 @@
           "id": 1437511,
           "title": "How to Rob a Bank",
           "release_date": "2026-11-13",
-          "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "poster_path": "/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
           "rating": 6.7,
           "trailer": "MVvWKh336m4"
         }
