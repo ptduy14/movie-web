@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:36:05.541Z",
+  "updated_at": "2026-12-25T06:49:50.866Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -26,7 +26,7 @@
           "title": "Phim Angry Birds 3",
           "release_date": "2027-01-01",
           "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": 6.4,
+          "rating": 7,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -100,7 +100,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -124,7 +124,7 @@
           "title": "Dune: Hành Tinh Cát - Phần Ba",
           "release_date": "2026-12-15",
           "poster_path": "/dsxmCGa2gxxtHO20G3T6W5OgcXE.jpg",
-          "rating": 7.5,
+          "rating": 7.4,
           "trailer": "mWjLTxrXsxk"
         },
         {
@@ -142,6 +142,14 @@
           "poster_path": "/fiW3eVCpKCdHNQnxgvHCosh9zn4.jpg",
           "rating": 8,
           "trailer": "Ld6vfl_49co"
+        },
+        {
+          "id": 665669,
+          "title": "Người Một Nhà!",
+          "release_date": "2026-12-11",
+          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
+          "rating": 6.5,
+          "trailer": "xhuc8DG3Krk"
         },
         {
           "id": 1459612,
@@ -166,14 +174,6 @@
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
           "rating": 7.1,
           "trailer": "FmM2giDwLAE"
-        },
-        {
-          "id": 1591675,
-          "title": "Look Back: Liệu Ta Có Dám Nhìn Lại",
-          "release_date": "2026-12-04",
-          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.5,
-          "trailer": "DeIUm7m_4q4"
         }
       ]
     },
@@ -222,14 +222,6 @@
           "trailer": "UdLKENyhjKM"
         },
         {
-          "id": 1029639,
-          "title": "Billy Knight",
-          "release_date": "2027-01-08",
-          "poster_path": "/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
-          "rating": null,
-          "trailer": "u7LPjmId2ZM"
-        },
-        {
           "id": 1440769,
           "title": "The Beekeeper 2",
           "release_date": "2027-01-15",
@@ -254,14 +246,6 @@
           "trailer": "KsIH4VIRoB4"
         },
         {
-          "id": 701244,
-          "title": "The Take",
-          "release_date": "2027-01-15",
-          "poster_path": "/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-          "rating": null,
-          "trailer": "XR0zx5NUu-I"
-        },
-        {
           "id": 1804914,
           "title": "Sending Spree",
           "release_date": "2027-01-15",
@@ -270,10 +254,26 @@
           "trailer": "KJ345dGPHJk"
         },
         {
+          "id": 701244,
+          "title": "The Take",
+          "release_date": "2027-01-15",
+          "poster_path": "/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+          "rating": null,
+          "trailer": "XR0zx5NUu-I"
+        },
+        {
           "id": 1805774,
           "title": "Hold On, Pain Ends",
           "release_date": "2027-01-15",
           "poster_path": "/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+          "rating": null,
+          "trailer": "KJ345dGPHJk"
+        },
+        {
+          "id": 1804909,
+          "title": "Alone on the Torre",
+          "release_date": "2027-01-15",
+          "poster_path": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
           "rating": null,
           "trailer": "KJ345dGPHJk"
         }
@@ -284,7 +284,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -292,22 +292,30 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": 7.8,
+          "rating": 7.6,
           "trailer": "CL1EFACsWag"
+        },
+        {
+          "id": 1145110,
+          "title": "King",
+          "release_date": "2026-12-23",
+          "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+          "rating": 7.3,
+          "trailer": "6AEju7_sZxg"
         },
         {
           "id": 1300926,
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 6.4,
+          "rating": 7,
           "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
           "rating": 6.6,
           "trailer": "Wb8Tq_HD4E8"
         },
@@ -316,7 +324,7 @@
           "title": "Dune: Part Three",
           "release_date": "2026-12-18",
           "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-          "rating": 7.5,
+          "rating": 7.4,
           "trailer": "uJqaGLmZpGo"
         },
         {
@@ -336,28 +344,20 @@
           "trailer": "oAmCTknTA6I"
         },
         {
+          "id": 1457866,
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "release_date": "2026-11-25",
+          "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+          "rating": 7.4,
+          "trailer": "fJH-wfSXnWg"
+        },
+        {
           "id": 1538497,
           "title": "Hexed",
           "release_date": "2026-11-25",
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
           "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
-        },
-        {
-          "id": 1400336,
-          "title": "Focker In-Law",
-          "release_date": "2026-11-25",
-          "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-          "rating": 7,
-          "trailer": "9CKu3WoMYCg"
-        },
-        {
-          "id": 1457866,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "release_date": "2026-11-25",
-          "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-          "rating": 7.6,
-          "trailer": "fJH-wfSXnWg"
         }
       ]
     }
