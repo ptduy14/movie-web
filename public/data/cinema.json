@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:30:34.517Z",
+  "updated_at": "2026-12-26T15:42:27.510Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -18,7 +18,7 @@
           "title": "Độc Phụ",
           "release_date": "2027-01-01",
           "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
-          "rating": 7.3,
+          "rating": 8,
           "trailer": "Iho_Pe9VqkM"
         },
         {
@@ -100,7 +100,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 7.5,
+          "rating": 7.6,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -238,20 +238,20 @@
           "trailer": "KJ345dGPHJk"
         },
         {
-          "id": 1520592,
-          "title": "River",
-          "release_date": "2027-01-15",
-          "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-          "rating": null,
-          "trailer": "KsIH4VIRoB4"
-        },
-        {
           "id": 701244,
           "title": "The Take",
           "release_date": "2027-01-15",
           "poster_path": "/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
           "rating": null,
           "trailer": "XR0zx5NUu-I"
+        },
+        {
+          "id": 1520592,
+          "title": "River",
+          "release_date": "2027-01-15",
+          "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+          "rating": null,
+          "trailer": "KsIH4VIRoB4"
         },
         {
           "id": 1805774,
@@ -284,7 +284,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 7.5,
+          "rating": 7.6,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -299,8 +299,8 @@
           "id": 1145110,
           "title": "King",
           "release_date": "2026-12-23",
-          "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-          "rating": 7,
+          "poster_path": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+          "rating": 6.6,
           "trailer": "6AEju7_sZxg"
         },
         {
@@ -315,7 +315,7 @@
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+          "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
           "rating": 6.6,
           "trailer": "Wb8Tq_HD4E8"
         },
