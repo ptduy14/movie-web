@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:49:50.866Z",
+  "updated_at": "2026-12-26T06:30:34.517Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -26,7 +26,7 @@
           "title": "Phim Angry Birds 3",
           "release_date": "2027-01-01",
           "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": 7,
+          "rating": 7.5,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -38,20 +38,20 @@
           "trailer": "FXrzM2SzN0o"
         },
         {
-          "id": 1751673,
-          "title": "Cộng Trừ Nhân Chia",
-          "release_date": "2027-01-08",
-          "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1752240,
           "title": "Viên Đạn Cuối Cùng",
           "release_date": "2027-01-08",
           "poster_path": "/wTZlDfAImNLb1j2DYTvCwqEb6LZ.jpg",
           "rating": null,
           "trailer": "3VOiAbhd4LA"
+        },
+        {
+          "id": 1751673,
+          "title": "Cộng Trừ Nhân Chia",
+          "release_date": "2027-01-08",
+          "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
+          "rating": null,
+          "trailer": null
         },
         {
           "id": 1824051,
@@ -100,7 +100,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 7.7,
+          "rating": 7.5,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -144,14 +144,6 @@
           "trailer": "Ld6vfl_49co"
         },
         {
-          "id": 665669,
-          "title": "Người Một Nhà!",
-          "release_date": "2026-12-11",
-          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
-          "rating": 6.5,
-          "trailer": "xhuc8DG3Krk"
-        },
-        {
           "id": 1459612,
           "title": "Mavka: Thần Thoại Chưa Kể",
           "release_date": "2026-12-05",
@@ -174,6 +166,14 @@
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
           "rating": 7.1,
           "trailer": "FmM2giDwLAE"
+        },
+        {
+          "id": 1591675,
+          "title": "Look Back: Liệu ta có dám nhìn lại",
+          "release_date": "2026-12-04",
+          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
+          "rating": 8.5,
+          "trailer": "DeIUm7m_4q4"
         }
       ]
     },
@@ -181,14 +181,6 @@
       "region": "US",
       "language": "en-US",
       "upcoming": [
-        {
-          "id": 1492198,
-          "title": "Artificial",
-          "release_date": "2026-12-25",
-          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-          "rating": 6.3,
-          "trailer": "kHU6xA3l_Fw"
-        },
         {
           "id": 1591675,
           "title": "Look Back",
@@ -238,20 +230,20 @@
           "trailer": "a20LtkPALYM"
         },
         {
-          "id": 1520592,
-          "title": "River",
-          "release_date": "2027-01-15",
-          "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-          "rating": null,
-          "trailer": "KsIH4VIRoB4"
-        },
-        {
           "id": 1804914,
           "title": "Sending Spree",
           "release_date": "2027-01-15",
           "poster_path": "/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
           "rating": null,
           "trailer": "KJ345dGPHJk"
+        },
+        {
+          "id": 1520592,
+          "title": "River",
+          "release_date": "2027-01-15",
+          "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+          "rating": null,
+          "trailer": "KsIH4VIRoB4"
         },
         {
           "id": 701244,
@@ -270,6 +262,14 @@
           "trailer": "KJ345dGPHJk"
         },
         {
+          "id": 1806775,
+          "title": "Janja Garnbret vs Bibliographie",
+          "release_date": "2027-01-15",
+          "poster_path": "/31KJiIHaaz3eJptHvd9n9eJBQFQ.jpg",
+          "rating": null,
+          "trailer": "KJ345dGPHJk"
+        },
+        {
           "id": 1804909,
           "title": "Alone on the Torre",
           "release_date": "2027-01-15",
@@ -284,7 +284,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 7.7,
+          "rating": 7.5,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -292,7 +292,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "CL1EFACsWag"
         },
         {
@@ -300,7 +300,7 @@
           "title": "King",
           "release_date": "2026-12-23",
           "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-          "rating": 7.3,
+          "rating": 7,
           "trailer": "6AEju7_sZxg"
         },
         {
@@ -308,14 +308,14 @@
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 7,
+          "rating": 7.5,
           "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+          "poster_path": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
           "rating": 6.6,
           "trailer": "Wb8Tq_HD4E8"
         },
@@ -326,14 +326,6 @@
           "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
           "rating": 7.4,
           "trailer": "uJqaGLmZpGo"
-        },
-        {
-          "id": 1408207,
-          "title": "Zero A.D.: The Birth of Christ",
-          "release_date": "2026-12-11",
-          "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 7.8,
-          "trailer": "lRF1Etsd4wo"
         },
         {
           "id": 940009,
@@ -358,6 +350,14 @@
           "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
           "rating": 6.5,
           "trailer": "9ke5KSOUl-U"
+        },
+        {
+          "id": 1400336,
+          "title": "Focker In-Law",
+          "release_date": "2026-11-25",
+          "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+          "rating": 7,
+          "trailer": "9CKu3WoMYCg"
         }
       ]
     }
