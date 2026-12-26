@@ -12,8 +12,8 @@ const KEYS = {
 };
 
 export async function publishSharedData(name, payload) {
-  const url = process.env.UPSTASH_REDIS_REST_URL ?? process.env.KV_REST_API_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.KV_REST_API_TOKEN;
+  const url = process.env.MOVIEIX_REDIS_KV_REST_API_URL;
+  const token = process.env.MOVIEIX_REDIS_KV_REST_API_TOKEN;
   const key = KEYS[name];
   if (!key) throw new Error(`Unknown shared data name: ${name}`);
 

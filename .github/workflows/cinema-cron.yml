@@ -10,8 +10,8 @@ name: Update cinema schedule (cron)
 #
 # Required repository secrets:
 #   TMDB_ACCESS_TOKEN        — TMDB v4 read access token (Bearer)
-#   UPSTASH_REDIS_REST_URL   — Redis REST URL (same store as the Vercel project)
-#   UPSTASH_REDIS_REST_TOKEN — Redis REST token
+#   MOVIEIX_REDIS_KV_REST_API_URL   — Redis REST URL (same store as the Vercel project)
+#   MOVIEIX_REDIS_KV_REST_API_TOKEN — Redis REST token
 
 on:
   schedule:
@@ -52,8 +52,8 @@ jobs:
           TMDB_ACCESS_TOKEN:        ${{ secrets.TMDB_ACCESS_TOKEN }}
           CINEMA_UPCOMING_LIMIT:    ${{ github.event.inputs.upcoming_limit || '12' }}
           CINEMA_NOW_PLAYING_LIMIT: ${{ github.event.inputs.now_playing_limit || '10' }}
-          UPSTASH_REDIS_REST_URL:   ${{ secrets.UPSTASH_REDIS_REST_URL }}
-          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          MOVIEIX_REDIS_KV_REST_API_URL:   ${{ secrets.MOVIEIX_REDIS_KV_REST_API_URL }}
+          MOVIEIX_REDIS_KV_REST_API_TOKEN: ${{ secrets.MOVIEIX_REDIS_KV_REST_API_TOKEN }}
         run: node scripts/fetch-cinema.mjs
 
       - name: Commit & push cinema.json
