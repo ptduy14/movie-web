@@ -1,5 +1,6 @@
 import 'server-only';
 import admin from 'firebase-admin';
+import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
 import { getApps, initializeApp } from 'firebase-admin/app';
 
@@ -27,3 +28,12 @@ const appAdmin = !getApps().length
 
 // Xuất Firestore admin để sử dụng
 export const db = getFirestore(appAdmin);
+
+/** The uid a Firebase ID token was issued to, or null when it isn't valid. */
+export async function getVerifiedUid(idToken: string): Promise<string | null> {
+  try {
+    return (await getAuth(appAdmin).verifyIdToken(idToken)).uid;
+  } catch {
+    return null;
+  }
+}

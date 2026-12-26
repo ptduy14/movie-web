@@ -1,42 +1,74 @@
-import { db } from 'lib/firebase-admin';
+import { getVerifiedUid, db } from 'lib/firebase-admin';
 import { NextRequest, NextResponse } from 'next/server';
-import type { IRecentMovie } from 'types/recent-movie';
+import { z } from 'zod';
+
+const MAX_BODY_CHARS = 16_000;
+
+const text = z.string().max(1000).nullish();
+const link = z.string().max(4000).nullish();
+const amount = z.number().finite().nonnegative().optional();
+
+// Mirrors IRecentMovie. Unknown keys are dropped, so nothing else gets stored.
+const movieSchema = z.object({
+  id: z.string().regex(/^[\w-]{1,128}$/),
+  slug: text,
+  thumb_url: link,
+  name: text,
+  origin_name: text,
+  lang: text,
+  quality: text,
+  progressTime: amount,
+  progressEpIndex: amount,
+  progressEpLink: link,
+  progressDuration: amount,
+});
 
 /**
- * sendBeacon target for last-gasp progress saves during `pagehide` (tab/browser
- * close). After the 2026-05-16 storage consolidation this writes to
- * `recentMovies/{userId}/movies/{movieId}` — the single source of truth for
- * both resume prompt and Continue Watching reads.
+ * sendBeacon target for last-gasp progress saves during `pagehide`. Writes the
+ * full entry to `recentMovies/{uid}/movies/{movieId}`.
  *
- * Payload shape:
- *   { userId: string, movie: IRecentMovie }
- *
- * The full `IRecentMovie` (metadata + progress) is sent so the merged doc
- * has everything it needs on FIRST save, in case the user closes the tab
- * before any periodic save has fired.
+ * The Admin SDK bypasses Firestore rules, so the uid must come from the
+ * verified ID token, never from the body. A beacon can't set headers, which is
+ * why the token travels in the payload.
  */
 export async function POST(request: NextRequest) {
   try {
-    const text = await request.text();
-    const { userId, movie } = JSON.parse(text) as {
-      userId?: string;
-      movie?: IRecentMovie;
-    };
-
-    if (!userId || !movie?.id) {
-      return NextResponse.json({ message: 'missing fields' }, { status: 400 });
+    const body = await request.text();
+    if (body.length > MAX_BODY_CHARS) {
+      return NextResponse.json({ message: 'payload too large' }, { status: 413 });
     }
+
+    const json = parseJson(body);
+    const idToken = typeof json?.idToken === 'string' ? json.idToken : '';
+    const uid = idToken ? await getVerifiedUid(idToken) : null;
+    if (!uid) {
+      return NextResponse.json({ message: 'unauthorized' }, { status: 401 });
+    }
+
+    const parsed = movieSchema.safeParse(json.movie);
+    if (!parsed.success) {
+      return NextResponse.json({ message: 'invalid payload' }, { status: 400 });
+    }
+    const movie = parsed.data;
 
     await db
       .collection('recentMovies')
-      .doc(userId)
+      .doc(uid)
       .collection('movies')
       .doc(movie.id)
-      .set({ ...movie, userId, updatedAt: Date.now() }, { merge: true });
+      .set({ ...movie, userId: uid, updatedAt: Date.now() }, { merge: true });
 
     return NextResponse.json({ ok: true });
   } catch (error: any) {
     console.error('progress sync error:', error.message);
     return NextResponse.json({ message: 'error' }, { status: 500 });
+  }
+}
+
+function parseJson(body: string): any {
+  try {
+    return JSON.parse(body);
+  } catch {
+    return null;
   }
 }

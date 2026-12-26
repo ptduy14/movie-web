@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { useSelector } from 'react-redux';
+import { getFirebaseAuth } from 'lib/firebase';
 import firebaseServices from 'services/firebase-services';
 import { saveRecentMovie, getRecentMovie } from 'lib/recent-movies-storage';
 import { analytics } from 'lib/posthog/events';
@@ -48,6 +49,16 @@ function toRestoredProgress(entry: IRecentMovie | null): {
 const LS_INTERVAL_MS = 20_000;
 const FS_INTERVAL_MS = 60_000;
 const MIN_PROGRESS_TO_SHOW = 60;
+
+/**
+ * Firebase Auth loads lazily, so after a page reload Firestore treats a
+ * signed-in user as a guest until this resolves.
+ */
+async function loadSignedInUser(userId: string) {
+  const auth = await getFirebaseAuth();
+  await auth.authStateReady();
+  return auth.currentUser?.uid === userId ? auth.currentUser : null;
+}
 
 export interface RestoredProgress {
   position: number;
@@ -106,6 +117,9 @@ export function useVideoProgress({
 
   const userRef = useRef(user);
   userRef.current = user;
+
+  // Kept ready because `pagehide` can't wait for an async token lookup.
+  const idTokenRef = useRef<string | null>(null);
 
   const hasRestoredRef = useRef(false);
 
@@ -175,6 +189,31 @@ export function useVideoProgress({
     if (userRef.current) syncToFirestore(time);
   };
 
+  // Keep a valid ID token at hand. `getIdToken` only hits the network when the
+  // cached token is about to expire (they last an hour).
+  useEffect(() => {
+    idTokenRef.current = null;
+    if (!user?.id) return;
+    let cancelled = false;
+
+    const refreshToken = async () => {
+      try {
+        const signedInUser = await loadSignedInUser(user.id);
+        const token = signedInUser ? await signedInUser.getIdToken() : null;
+        if (!cancelled) idTokenRef.current = token;
+      } catch {
+        // Offline or auth failed to load: keep what we have, retry next tick.
+      }
+    };
+
+    refreshToken();
+    const timer = setInterval(refreshToken, FS_INTERVAL_MS);
+    return () => {
+      cancelled = true;
+      clearInterval(timer);
+    };
+  }, [user?.id]);
+
   // Logged users: Firestore first, localStorage as fallback (handles sync
   // lag or a transient FS read failure).
   useEffect(() => {
@@ -182,6 +221,11 @@ export function useVideoProgress({
     let cancelled = false;
 
     (async () => {
+      // Reading before auth is ready looks like "no entry", and the local copy
+      // would then overwrite fresher progress from another device.
+      await loadSignedInUser(user.id).catch(() => null);
+      if (cancelled) return;
+
       const fsEntry = await firebaseServices.getRecentMovie(user.id, movieId);
       let progress = toRestoredProgress(fsEntry);
 
@@ -269,15 +313,15 @@ export function useVideoProgress({
       if (document.visibilityState === 'hidden') debouncedForceSync();
     };
 
-    // pagehide: auth → sendBeacon (survives tab close), guest → sync localStorage.
+    // pagehide: auth → sendBeacon (survives tab close), else → sync localStorage.
     const handlePageHide = () => {
-      const currentUser = userRef.current;
+      const idToken = idTokenRef.current;
       const time = playbackRef.current?.currentTime ?? 0;
       if (time <= 0) return;
 
-      if (currentUser) {
+      if (userRef.current && idToken) {
         const payload = JSON.stringify({
-          userId: currentUser.id,
+          idToken,
           movie: buildRecentMovieEntry(time),
         });
         navigator.sendBeacon(
