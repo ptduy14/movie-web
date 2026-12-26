@@ -4,7 +4,7 @@
 
 ### A modern Next.js streaming platform with AI-powered translation, watch progress sync & personalized collections
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-000?style=for-the-badge&logo=vercel&logoColor=white)](https://movie-web-seven-beta.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-000?style=for-the-badge&logo=vercel&logoColor=white)](https://movieix.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-14-000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -16,12 +16,9 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/ptduy14/movie-web)](https://github.com/ptduy14/movie-web/commits/main)
 [![GitHub issues](https://img.shields.io/github/issues/ptduy14/movie-web)](https://github.com/ptduy14/movie-web/issues)
 
-[**🌐 Live Demo**](https://movie-web-seven-beta.vercel.app/) · [**🐛 Report Bug**](https://github.com/ptduy14/movie-web/issues) · [**✨ Request Feature**](https://github.com/ptduy14/movie-web/issues)
+[**🌐 Live Demo**](https://movieix.vercel.app/) · [**🐛 Report Bug**](https://github.com/ptduy14/movie-web/issues) · [**✨ Request Feature**](https://github.com/ptduy14/movie-web/issues)
 
 </div>
-
-> [!IMPORTANT]
-> **The live demo is offline until December 18.** It used up this month's free hosting allowance, mostly on crawler traffic, and keeping it up would mean paying for it. It comes back when the allowance resets on December 18, with changes that stop bots from burning through it again. Until then the demo link shows a hosting error page. The code still runs locally: see [Getting Started](#-getting-started).
 
 ---
 
@@ -362,7 +359,7 @@ Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more infor
 
 Project Link: [https://github.com/ptduy14/movie-web](https://github.com/ptduy14/movie-web)
 
-Live Demo: [https://movie-web-seven-beta.vercel.app/](https://movie-web-seven-beta.vercel.app/)
+Live Demo: [https://movieix.vercel.app/](https://movieix.vercel.app/)
 
 ---
 
