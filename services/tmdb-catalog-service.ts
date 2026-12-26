@@ -23,7 +23,7 @@ import type { MediaType } from 'constants/tmdb-taxonomy';
  */
 
 const TMDB_BASE = 'https://api.themoviedb.org/3';
-const ACCESS_TOKEN = process.env.NEXT_PUBLIC_TMDB_ACCESS_TOKEN;
+const ACCESS_TOKEN = process.env.TMDB_ACCESS_TOKEN;
 const TIMEOUT_MS = 8000;
 
 /** Cache windows. The catalog moves slowly; ratings and discover order don't
@@ -63,7 +63,7 @@ async function tmdbFetch<T>(
   revalidate: number = REVALIDATE.list
 ): Promise<T> {
   if (!ACCESS_TOKEN) {
-    throw new TmdbError('NEXT_PUBLIC_TMDB_ACCESS_TOKEN is not set', 0, path);
+    throw new TmdbError('TMDB_ACCESS_TOKEN is not set', 0, path);
   }
 
   const search = new URLSearchParams();

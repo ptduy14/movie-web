@@ -9,7 +9,7 @@ const TMDBServices = {
         headers: {
           accept: 'application/json',
           Authorization:
-            `Bearer ${process.env.NEXT_PUBLIC_TMDB_ACCESS_TOKEN}`,
+            `Bearer ${process.env.TMDB_ACCESS_TOKEN}`,
         },
       }
     );
@@ -35,7 +35,7 @@ const TMDBServices = {
         method: 'GET',
         headers: {
           accept: 'application/json',
-          Authorization: `Bearer ${process.env.NEXT_PUBLIC_TMDB_ACCESS_TOKEN}`,
+          Authorization: `Bearer ${process.env.TMDB_ACCESS_TOKEN}`,
         },
         next: { revalidate: 60 * 60 * 24 * 7 },
       }

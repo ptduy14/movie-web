@@ -183,7 +183,7 @@ npm install
 
 ### Environment Variables
 
-Create a `.env` file in the project root and fill in the following keys:
+Copy `.env.example` to `.env` in the project root and fill in the following keys:
 
 ```bash
 # ── Firebase (client) ─────────────────────────────────────────
@@ -199,7 +199,7 @@ NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
 FIREBASE_CREDENTIALS_BASE64=your_base64_service_account
 
 # ── TMDB ──────────────────────────────────────────────────────
-NEXT_PUBLIC_TMDB_ACCESS_TOKEN=your_tmdb_v4_access_token
+TMDB_ACCESS_TOKEN=your_tmdb_v4_access_token
 NEXT_PUBLIC_TMDB_IMG_DOMAIN=https://image.tmdb.org
 
 # ── Movie content source ──────────────────────────────────────
@@ -217,6 +217,24 @@ GROQ_MODEL=llama-3.3-70b-versatile
 
 # ── Cron security ─────────────────────────────────────────────
 CRON_SECRET=any_random_long_string
+
+# ── Redis (optional, Upstash) ─────────────────────────────────
+# Caches TMDB artwork and serves the data the cron jobs publish
+MOVIEIX_REDIS_KV_REST_API_URL=https://your-store.upstash.io
+MOVIEIX_REDIS_KV_REST_API_TOKEN=your_read_write_token
+
+# ── Analytics (optional, PostHog) ─────────────────────────────
+NEXT_PUBLIC_POSTHOG_KEY=phc_your_project_key
+NEXT_PUBLIC_POSTHOG_HOST=/api/__relay
+NEXT_PUBLIC_POSTHOG_UI_HOST=https://us.posthog.com
+# Local only: send events from `next dev`
+NEXT_PUBLIC_POSTHOG_ENABLE_DEV=false
+# Trending cron script only (GitHub Actions secrets, not needed on Vercel)
+POSTHOG_PROJECT_ID=your_project_id
+POSTHOG_PERSONAL_API_KEY=phx_your_personal_key
+
+# ── First-visit disclaimer ────────────────────────────────────
+NEXT_PUBLIC_DISCLAIMER_MODAL_ENABLED=true
 
 # ── Maintenance mode ──────────────────────────────────────────
 # "true" gates every user-facing route to the maintenance page and pauses
