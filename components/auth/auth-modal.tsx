@@ -6,11 +6,12 @@ import { IoClose } from 'react-icons/io5';
 import { useAuthModel } from '../context/auth-modal-context';
 import LoginForm from './login-form';
 import SignUpForm from './signup-form';
+import ForgotPasswordForm from './forgot-password-form';
 
 export default function AuthModal() {
   const { isAuthModalOpen, closeAuthModal } = useAuthModel();
   const [showAnimation, setShowAnimation] = useState<boolean>(false);
-  const [renderSignUpForm, setRenderSignUpForm] = useState<boolean>(false);
+  const [view, setView] = useState<'login' | 'signup' | 'forgot'>('login');
   const dialogRef = useRef<HTMLDivElement>(null);
 
   // Lock body scroll while open.
@@ -21,7 +22,7 @@ export default function AuthModal() {
     } else {
       document.body.style.overflow = 'unset';
       setShowAnimation(false);
-      setRenderSignUpForm(false);
+      setView('login');
     }
     return () => {
       document.body.style.overflow = 'unset';
@@ -65,10 +66,9 @@ export default function AuthModal() {
   }, [isAuthModalOpen, closeAuthModal]);
 
   const renderForm = () => {
-    if (renderSignUpForm) {
-      return <SignUpForm setRenderSignUpForm={setRenderSignUpForm} />;
-    }
-    return <LoginForm setRenderSignUpForm={setRenderSignUpForm} />;
+    if (view === 'signup') return <SignUpForm onLogin={() => setView('login')} />;
+    if (view === 'forgot') return <ForgotPasswordForm onBack={() => setView('login')} />;
+    return <LoginForm onSignUp={() => setView('signup')} onForgot={() => setView('forgot')} />;
   };
 
   if (!isAuthModalOpen) return null;

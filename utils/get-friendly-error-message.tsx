@@ -20,6 +20,10 @@ export default function getFriendlyErrorMessage(errorCode: string): string {
       return 'emailInUse';
     case 'auth/invalid-email':
       return 'invalidEmail';
+    case 'auth/too-many-requests':
+      return 'tooManyRequests';
+    case 'auth/network-request-failed':
+      return 'network';
     default:
       return 'default';
   }

@@ -228,9 +228,10 @@
   },
   "auth": {
     "login": {
-      "title": "Đăng nhập khoản MovieX",
+      "title": "Đăng nhập tài khoản MovieX",
       "email": "Email:",
       "password": "Mật khẩu:",
+      "forgot": "Quên mật khẩu?",
       "submit": "Đăng nhập",
       "google": "Đăng nhập bằng Google",
       "noAccount": "Bạn chưa có tài khoản?",
@@ -239,7 +240,7 @@
       "failedToast": "Đăng nhập thất bại"
     },
     "signup": {
-      "title": "Đăng ký khoản MovieX",
+      "title": "Đăng ký tài khoản MovieX",
       "username": "Tên tài khoản:",
       "email": "Email:",
       "password": "Mật khẩu:",
@@ -247,6 +248,14 @@
       "haveAccount": "Bạn đã có tài khoản?",
       "loginLink": "Đăng Nhập",
       "successToast": "Đăng ký tài khoản thành công"
+    },
+    "forgot": {
+      "title": "Quên mật khẩu",
+      "intro": "Nhập địa chỉ email đã đăng ký. MovieX sẽ gửi cho bạn đường dẫn để đặt lại mật khẩu.",
+      "email": "Email:",
+      "submit": "Gửi email",
+      "sent": "Nếu {email} đã đăng ký tài khoản MovieX, bạn sẽ nhận được email hướng dẫn đặt lại mật khẩu trong vài phút. Vui lòng kiểm tra cả thư mục thư rác.",
+      "back": "Quay lại đăng nhập"
     }
   },
   "accountMenu": {
@@ -360,7 +369,7 @@
         "q1": "Làm thế nào để đổi mật khẩu?",
         "a1": "Chọn mục \"Bảo mật\" trong trang hồ sơ, sau đó chọn \"Đổi mật khẩu\". Tính năng này áp dụng cho tài khoản đăng ký bằng email. Mật khẩu của tài khoản Google do Google quản lý.",
         "q2": "Tôi quên mật khẩu thì phải làm gì?",
-        "a2": "MovieX hiện chưa hỗ trợ tự đặt lại mật khẩu. Vui lòng gửi yêu cầu từ địa chỉ email đã đăng ký đến {email}.",
+        "a2": "Chọn \"Quên mật khẩu?\" trong cửa sổ đăng nhập và nhập địa chỉ email đã đăng ký. Đường dẫn đặt lại mật khẩu sẽ được gửi đến địa chỉ này.",
         "q3": "Làm thế nào để xóa tài khoản?",
         "a3": "Vui lòng gửi yêu cầu từ địa chỉ email đã đăng ký đến {email}. Tài khoản và dữ liệu liên quan sẽ được xóa sau khi xác nhận."
       }
@@ -428,6 +437,8 @@
     "wrongPassword": "Mật khẩu không chính xác.",
     "emailInUse": "Email này đã được sử dụng.",
     "invalidEmail": "Địa chỉ email không hợp lệ",
+    "tooManyRequests": "Bạn đã gửi quá nhiều yêu cầu. Vui lòng thử lại sau ít phút.",
+    "network": "Không thể kết nối. Vui lòng kiểm tra mạng và thử lại.",
     "default": "Đã xảy ra lỗi. Vui lòng thử lại sau."
   },
   "toasts": {

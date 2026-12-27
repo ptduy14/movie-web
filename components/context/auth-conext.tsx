@@ -18,6 +18,7 @@ const AuthContext = createContext<undefined | AuthContextValueType>(undefined);
 interface AuthContextValueType {
   login: (data: LoginValidationSchemaType) => Promise<boolean>;
   loginWithGoogle: () => Promise<boolean>;
+  sendPasswordReset: (email: string, locale: string) => Promise<void>;
 }
 
 export default function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -96,9 +97,24 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
     return true;
   }
 
+  /** Resolves for unknown addresses too, so nobody can probe who has an account. */
+  const sendPasswordReset = async (email: string, locale: string) => {
+    const [{ sendPasswordResetEmail }, auth] = await Promise.all([
+      import('firebase/auth'),
+      getFirebaseAuth(),
+    ]);
+    auth.languageCode = locale;
+    try {
+      await sendPasswordResetEmail(auth, email, { url: `${window.location.origin}/${locale}` });
+    } catch (error: any) {
+      if (error.code !== 'auth/user-not-found') throw error;
+    }
+  };
+
   const AuthContextValue: AuthContextValueType = {
     login,
-    loginWithGoogle
+    loginWithGoogle,
+    sendPasswordReset,
   };
 
   return <AuthContext.Provider value={AuthContextValue}>{children}</AuthContext.Provider>;

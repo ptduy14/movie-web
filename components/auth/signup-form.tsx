@@ -1,4 +1,4 @@
-import React, { SetStateAction, useState } from 'react';
+import { useState } from 'react';
 import { useForm, SubmitHandler } from 'react-hook-form';
 import {
   signUpValidationSchema,
@@ -12,11 +12,7 @@ import LoadingSpinerBtn from '../loading/loading-spiner-btn';
 import { useTranslations } from 'next-intl';
 import { analytics } from 'lib/posthog/events';
 
-export default function SignUpForm({
-  setRenderSignUpForm,
-}: {
-  setRenderSignUpForm: React.Dispatch<SetStateAction<boolean>>;
-}) {
+export default function SignUpForm({ onLogin }: { onLogin: () => void }) {
   const t = useTranslations('auth.signup');
   const tLogin = useTranslations('auth.login');
   const tErr = useTranslations('errors');
@@ -41,7 +37,7 @@ export default function SignUpForm({
       toast.success(t('successToast'));
       analytics.authSignup('email');
       reset();
-      setRenderSignUpForm(false);
+      onLogin();
     } catch (error: any) {
       toast.error(tErr(getFriendlyErrorMessage(error.message)));
     } finally {
@@ -118,7 +114,7 @@ export default function SignUpForm({
         {t('haveAccount')}{' '}
         <span
           className="underline text-[#e20913] font-bold cursor-pointer"
-          onClick={() => setRenderSignUpForm(false)}
+          onClick={onLogin}
         >
           {t('loginLink')}
         </span>

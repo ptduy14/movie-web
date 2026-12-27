@@ -231,6 +231,7 @@
       "title": "Sign in to MovieX",
       "email": "Email:",
       "password": "Password:",
+      "forgot": "Forgot password?",
       "submit": "Sign in",
       "google": "Sign in with Google",
       "noAccount": "Don't have an account?",
@@ -247,6 +248,14 @@
       "haveAccount": "Already have an account?",
       "loginLink": "Sign in",
       "successToast": "Account created successfully"
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "intro": "Enter the email address you registered with. MovieX will send you a link to reset your password.",
+      "email": "Email:",
+      "submit": "Send email",
+      "sent": "If {email} is registered with MovieX, you will receive an email with instructions to reset your password within a few minutes. Please check your spam folder as well.",
+      "back": "Back to sign in"
     }
   },
   "accountMenu": {
@@ -360,7 +369,7 @@
         "q1": "How do I change my password?",
         "a1": "Open \"Security\" on your profile page and select \"Change password\". This applies to accounts registered with an email address. Passwords for Google accounts are managed by Google.",
         "q2": "What should I do if I forget my password?",
-        "a2": "MovieX does not offer self-service password reset yet. Please send a request to {email} from the address you registered with.",
+        "a2": "Select \"Forgot password?\" in the sign-in window and enter the email address you registered with. A link to reset your password will be sent to that address.",
         "q3": "How do I delete my account?",
         "a3": "Please send a request to {email} from the address you registered with. Your account and its data will be deleted once the request is confirmed."
       }
@@ -428,6 +437,8 @@
     "wrongPassword": "Incorrect password.",
     "emailInUse": "This email is already in use.",
     "invalidEmail": "Invalid email address",
+    "tooManyRequests": "Too many requests. Please try again in a few minutes.",
+    "network": "Unable to connect. Please check your network and try again.",
     "default": "An error occurred. Please try again later."
   },
   "toasts": {

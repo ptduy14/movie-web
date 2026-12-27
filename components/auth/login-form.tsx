@@ -1,4 +1,4 @@
-import { SetStateAction, useEffect } from 'react';
+import { useEffect } from 'react';
 import { useForm, SubmitHandler } from 'react-hook-form';
 import { loginValidationSchema, LoginValidationSchemaType } from 'schemas/login-validation-schema';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -12,9 +12,11 @@ import AuthServices from 'services/auth-services';
 import { useTranslations } from 'next-intl';
 
 export default function LoginForm({
-  setRenderSignUpForm,
+  onSignUp,
+  onForgot,
 }: {
-  setRenderSignUpForm: React.Dispatch<SetStateAction<boolean>>;
+  onSignUp: () => void;
+  onForgot: () => void;
 }) {
   const t = useTranslations('auth.login');
   const {
@@ -85,6 +87,15 @@ export default function LoginForm({
           {errors.password && (
             <p className="text-red-500 text-sm mt-1">{errors.password.message}</p>
           )}
+          <div className="mt-2 text-right">
+            <button
+              type="button"
+              className="text-sm text-gray-300 underline hover:text-white"
+              onClick={onForgot}
+            >
+              {t('forgot')}
+            </button>
+          </div>
         </div>
         {/* Submit Button */}
         <div className="flex justify-center mb-2">
@@ -110,7 +121,7 @@ export default function LoginForm({
         {t('noAccount')}{' '}
         <span
           className="underline text-[#e20913] font-bold cursor-pointer"
-          onClick={() => setRenderSignUpForm(true)}
+          onClick={onSignUp}
         >
           {t('signupLink')}
         </span>
