@@ -402,6 +402,7 @@
       "heading": "Thông tin",
       "about": "Giới thiệu",
       "copyright": "Bản quyền",
+      "privacy": "Quyền riêng tư",
       "issues": "Báo lỗi"
     },
     "categories": {
@@ -517,6 +518,31 @@
       "terms": {
         "heading": "Điều kiện sử dụng",
         "body": "MovieX được cung cấp cho mục đích học tập và tham khảo. Người dùng không được sao chép, phân phối lại hoặc sử dụng nội dung trên website cho mục đích thương mại."
+      }
+    },
+    "privacy": {
+      "title": "Quyền riêng tư",
+      "intro": "Trang này giải thích những dữ liệu MovieX thu thập, mục đích sử dụng và cách yêu cầu xóa dữ liệu.",
+      "account": {
+        "heading": "Dữ liệu tài khoản",
+        "body": "Khi bạn đăng ký hoặc đăng nhập bằng Google, MovieX lưu tên, địa chỉ email và ảnh đại diện (nếu có). Bộ sưu tập, lịch sử xem và bình luận được lưu cùng tài khoản. Bình luận hiển thị công khai kèm tên và ảnh đại diện của bạn."
+      },
+      "device": {
+        "heading": "Dữ liệu trên thiết bị",
+        "body": "Tiến độ xem và tùy chọn trình phát được lưu trong trình duyệt của bạn. MovieX cũng sử dụng cookie để duy trì đăng nhập và ghi nhớ ngôn ngữ. Bạn có thể xóa các dữ liệu này trong phần cài đặt của trình duyệt."
+      },
+      "analytics": {
+        "heading": "Dữ liệu thống kê",
+        "body": "MovieX sử dụng PostHog để ghi nhận các trang được truy cập, thao tác trên trang và bản ghi phiên sử dụng nhằm phát hiện lỗi và cải thiện trải nghiệm. Nội dung nhập vào các ô văn bản được che trong bản ghi. Khi bạn đăng nhập, dữ liệu này được liên kết với tên và email của tài khoản. Nếu trình duyệt bật \"Do Not Track\", dữ liệu thống kê sẽ không được thu thập."
+      },
+      "thirdParty": {
+        "heading": "Dịch vụ bên thứ ba",
+        "body": "MovieX sử dụng Google Firebase để quản lý tài khoản và lưu trữ dữ liệu, Vercel để vận hành website. Trình phát của bên thứ ba có thể áp dụng chính sách riêng và hiển thị quảng cáo nằm ngoài sự kiểm soát của MovieX."
+      },
+      "deletion": {
+        "heading": "Yêu cầu xóa dữ liệu",
+        "body": "Để xóa tài khoản và dữ liệu liên quan, vui lòng gửi yêu cầu từ chính địa chỉ email đã đăng ký đến <email>{address}</email>.",
+        "subject": "Yêu cầu xóa dữ liệu trên MovieX"
       }
     }
   }

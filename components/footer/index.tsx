@@ -13,6 +13,7 @@ export default function Footer() {
   const infoLinks = [
     { label: t('info.about'), href: '/about' },
     { label: t('info.copyright'), href: '/copyright' },
+    { label: t('info.privacy'), href: '/privacy' },
   ];
 
   // Category links point at the browse routes. "Anime" is animation from

@@ -402,6 +402,7 @@
       "heading": "Information",
       "about": "About",
       "copyright": "Copyright",
+      "privacy": "Privacy",
       "issues": "Report a bug"
     },
     "categories": {
@@ -517,6 +518,31 @@
       "terms": {
         "heading": "Conditions of use",
         "body": "MovieX is provided for learning and reference. Content on this website may not be copied, redistributed or used for commercial purposes."
+      }
+    },
+    "privacy": {
+      "title": "Privacy",
+      "intro": "This page explains what data MovieX collects, how it is used and how to request its deletion.",
+      "account": {
+        "heading": "Account data",
+        "body": "When you register or sign in with Google, MovieX stores your name, email address and profile picture, if you have one. Your collection, watch history and comments are stored with your account. Comments are public and appear with your name and profile picture."
+      },
+      "device": {
+        "heading": "Data on your device",
+        "body": "Watch progress and player preferences are stored in your browser. MovieX also uses cookies to keep you signed in and remember your language. You can delete this data in your browser settings."
+      },
+      "analytics": {
+        "heading": "Analytics",
+        "body": "MovieX uses PostHog to record the pages visited, interactions on the page and session recordings in order to find errors and improve the experience. Anything typed into a text field is masked in recordings. When you are signed in, this data is linked to the name and email address of your account. If your browser has \"Do Not Track\" enabled, analytics data is not collected."
+      },
+      "thirdParty": {
+        "heading": "Third-party services",
+        "body": "MovieX uses Google Firebase to manage accounts and store data, and Vercel to run the website. Third-party players may apply their own policies and show advertisements that MovieX does not control."
+      },
+      "deletion": {
+        "heading": "Requesting deletion",
+        "body": "To delete your account and its data, please send a request from the address you registered with to <email>{address}</email>.",
+        "subject": "Data deletion request for MovieX"
       }
     }
   }
