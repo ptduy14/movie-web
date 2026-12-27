@@ -216,15 +216,16 @@
   "disclaimer": {
     "eyebrow": "Notice",
     "title": "Disclaimer",
-    "intro": "MovieX is a non-commercial project created for educational purposes.",
+    "intro": "MovieX is a personal, non-commercial project built for educational purposes.",
     "points": {
-      "purpose": "Educational and research purposes only",
-      "thirdParty": "Content provided by third-party sources",
-      "noHosting": "No media hosted directly on our servers",
-      "contact": "Contact us for any copyright concerns"
+      "purpose": "This website is intended for learning and reference only.",
+      "thirdParty": "Film content is collected from third-party sources on the internet.",
+      "noHosting": "MovieX does not store films on its own servers.",
+      "contact": "We will suspend the website as soon as we receive a copyright report."
     },
     "agree": "Accept & Continue",
-    "learnMore": "Learn more"
+    "learnMore": "Submit a copyright report",
+    "reportSubject": "Copyright report for MovieX"
   },
   "auth": {
     "login": {
@@ -343,61 +344,26 @@
     },
     "support": {
       "heading": "Support",
-      "intro": "We're here to help. Choose the contact method that works best for you.",
-      "methods": {
-        "emailTitle": "Email support",
-        "emailDesc": "Send us an email",
-        "emailAction": "Send email",
-        "chatTitle": "Live chat",
-        "chatDesc": "Chat with our support team",
-        "chatAvail": "Available 24/7",
-        "chatAction": "Start chat",
-        "phoneTitle": "Phone",
-        "phoneDesc": "Call us directly",
-        "phoneAction": "Call now"
+      "intro": "MovieX is a personal project and provides support through the two channels below.",
+      "issues": {
+        "title": "Bugs and suggestions",
+        "description": "Submit a report on the project's GitHub page. Please include the title, the episode and a description of the problem so it can be investigated quickly.",
+        "action": "Open GitHub"
       },
-      "form": {
-        "heading": "Send a support message",
-        "name": "Full name",
-        "nameRequired": "Full name is required",
-        "email": "Email",
-        "emailRequired": "Email is required",
-        "emailInvalid": "Invalid email",
-        "category": "Issue type",
-        "categoryRequired": "Please select an issue type",
-        "categoryPlaceholder": "Select issue type",
-        "subject": "Subject",
-        "subjectRequired": "Subject is required",
-        "content": "Content",
-        "contentRequired": "Content is required",
-        "contentMinLength": "Content must be at least 10 characters",
-        "contentPlaceholder": "Describe your issue in detail...",
-        "submit": "Send message"
-      },
-      "categories": {
-        "tech": "Technical issue",
-        "account": "Account",
-        "payment": "Payment",
-        "feature": "Feature request",
-        "bugReport": "Bug report",
-        "other": "Other"
+      "email": {
+        "title": "Accounts and copyright",
+        "description": "Send an email if you need your account deleted or want to report a copyright concern.",
+        "action": "Send an email",
+        "subject": "MovieX support request"
       },
       "faq": {
         "heading": "Frequently asked questions",
         "q1": "How do I change my password?",
-        "a1": "Go to \"Security\" in the left menu and select \"Change password\". You'll need to enter your current and new password.",
-        "q2": "I forgot my password, what should I do?",
-        "a2": "Use the \"Forgot password\" feature on the sign-in page. We'll send a reset link to your email.",
+        "a1": "Open \"Security\" on your profile page and select \"Change password\". This applies to accounts registered with an email address. Passwords for Google accounts are managed by Google.",
+        "q2": "What should I do if I forget my password?",
+        "a2": "MovieX does not offer self-service password reset yet. Please send a request to {email} from the address you registered with.",
         "q3": "How do I delete my account?",
-        "a3": "Contact us at support@moviex.com for help with account deletion."
-      },
-      "hours": {
-        "heading": "Support hours",
-        "schedule": "Mon - Fri: 8:00 - 18:00 (GMT+7)\nSat - Sun: 9:00 - 17:00 (GMT+7)"
-      },
-      "toasts": {
-        "sent": "Your message has been sent successfully! We'll respond within 24 hours.",
-        "error": "Failed to send message. Please try again."
+        "a3": "Please send a request to {email} from the address you registered with. Your account and its data will be deleted once the request is confirmed."
       }
     }
   },
@@ -432,14 +398,11 @@
     }
   },
   "footer": {
-    "description": "MovieX - Free high-quality online movie streaming with Vietsub, dubbing, voiceover Full HD. Vast library of new releases, theater hits, TV series, and movies from Vietnam, Korea, China, Thailand, Japan, US/Europe and more across many genres. Discover the best 4K streaming platform of 2024!",
+    "description": "MovieX is a non-commercial movie streaming project built for educational purposes.",
     "info": {
       "heading": "Information",
-      "faq": "FAQ",
-      "privacy": "Privacy policy",
-      "terms": "Terms of use",
-      "about": "About",
-      "contact": "Contact"
+      "copyright": "Report copyright",
+      "issues": "Report a bug"
     },
     "categories": {
       "heading": "Movie categories",
@@ -454,9 +417,8 @@
       "sciFi": "Sci-Fi",
       "newest": "New Releases"
     },
-    "copyright": "© 2024 MOVIEX. All rights reserved.",
-    "disclaimer": "MOVIEX does not host any content on this site. All content is sourced from third parties.",
-    "seo": "High-quality online movie streaming at MOVIEX — the leading streaming platform in Vietnam",
+    "copyright": "© {year} MovieX",
+    "disclaimer": "MovieX does not store any films on its own servers. All film content is provided by third-party sources.",
     "tmdbAttribution": "This product uses the TMDB API but is not endorsed or certified by TMDB."
   },
   "errors": {

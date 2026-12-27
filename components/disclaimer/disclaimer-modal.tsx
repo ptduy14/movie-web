@@ -6,6 +6,7 @@ import { FiBookOpen, FiGlobe, FiServer, FiMail } from 'react-icons/fi';
 import Logo from '../../public/mini-logo.png';
 import PosterCollection from '../../public/movie-poster-collection.png';
 import { useDisclaimerModal } from '../context/disclaimer-modal-context';
+import { contactMailto } from 'constants/links';
 
 export default function DisclaimerModal() {
   const t = useTranslations('disclaimer');
@@ -108,7 +109,7 @@ export default function DisclaimerModal() {
             </button>
 
             <a
-              href="mailto:support@moviex.com?subject=Copyright%20concern"
+              href={contactMailto(t('reportSubject'))}
               className="block w-full text-center text-white/40 hover:text-white/80 text-xs tracking-wide py-3 mt-1.5 transition-colors"
             >
               {t('learnMore')}

@@ -216,15 +216,16 @@
   "disclaimer": {
     "eyebrow": "Lưu ý",
     "title": "Tuyên bố miễn trừ trách nhiệm",
-    "intro": "MovieX là một dự án phi thương mại được tạo ra cho mục đích học tập.",
+    "intro": "MovieX là một dự án cá nhân phi thương mại, được xây dựng nhằm mục đích học tập.",
     "points": {
-      "purpose": "Chỉ phục vụ mục đích học tập và nghiên cứu",
-      "thirdParty": "Nội dung được cung cấp bởi các nguồn bên thứ ba",
-      "noHosting": "Không trực tiếp lưu trữ phim trên máy chủ của chúng tôi",
-      "contact": "Liên hệ với chúng tôi nếu có vấn đề về bản quyền"
+      "purpose": "Website chỉ phục vụ mục đích học tập và tham khảo.",
+      "thirdParty": "Nội dung phim được thu thập từ các nguồn bên thứ ba trên internet.",
+      "noHosting": "MovieX không lưu trữ phim trên máy chủ của mình.",
+      "contact": "Chúng tôi sẽ tạm dừng website ngay khi tiếp nhận báo cáo vi phạm bản quyền."
     },
     "agree": "Đồng ý & Tiếp tục",
-    "learnMore": "Tìm hiểu thêm"
+    "learnMore": "Gửi báo cáo bản quyền",
+    "reportSubject": "Báo cáo bản quyền trên MovieX"
   },
   "auth": {
     "login": {
@@ -343,61 +344,26 @@
     },
     "support": {
       "heading": "Hỗ trợ",
-      "intro": "Chúng tôi luôn sẵn sàng hỗ trợ bạn. Chọn phương thức liên hệ phù hợp nhất với bạn.",
-      "methods": {
-        "emailTitle": "Email hỗ trợ",
-        "emailDesc": "Gửi email cho chúng tôi",
-        "emailAction": "Gửi email",
-        "chatTitle": "Chat trực tuyến",
-        "chatDesc": "Trò chuyện với nhân viên hỗ trợ",
-        "chatAvail": "Có sẵn 24/7",
-        "chatAction": "Bắt đầu chat",
-        "phoneTitle": "Điện thoại",
-        "phoneDesc": "Gọi điện trực tiếp",
-        "phoneAction": "Gọi ngay"
+      "intro": "MovieX là dự án cá nhân và tiếp nhận hỗ trợ qua hai kênh dưới đây.",
+      "issues": {
+        "title": "Báo lỗi và góp ý",
+        "description": "Gửi báo cáo trên trang GitHub của dự án. Vui lòng kèm tên phim, tập phim và mô tả lỗi để việc kiểm tra được nhanh hơn.",
+        "action": "Mở GitHub"
       },
-      "form": {
-        "heading": "Gửi tin nhắn hỗ trợ",
-        "name": "Họ và tên",
-        "nameRequired": "Họ và tên là bắt buộc",
-        "email": "Email",
-        "emailRequired": "Email là bắt buộc",
-        "emailInvalid": "Email không hợp lệ",
-        "category": "Loại vấn đề",
-        "categoryRequired": "Vui lòng chọn loại vấn đề",
-        "categoryPlaceholder": "Chọn loại vấn đề",
-        "subject": "Tiêu đề",
-        "subjectRequired": "Tiêu đề là bắt buộc",
-        "content": "Nội dung",
-        "contentRequired": "Nội dung là bắt buộc",
-        "contentMinLength": "Nội dung phải có ít nhất 10 ký tự",
-        "contentPlaceholder": "Mô tả chi tiết vấn đề của bạn...",
-        "submit": "Gửi tin nhắn"
-      },
-      "categories": {
-        "tech": "Vấn đề kỹ thuật",
-        "account": "Tài khoản",
-        "payment": "Thanh toán",
-        "feature": "Tính năng",
-        "bugReport": "Báo lỗi",
-        "other": "Khác"
+      "email": {
+        "title": "Tài khoản và bản quyền",
+        "description": "Gửi email khi bạn cần xóa tài khoản hoặc báo cáo vấn đề bản quyền.",
+        "action": "Gửi email",
+        "subject": "Yêu cầu hỗ trợ MovieX"
       },
       "faq": {
         "heading": "Câu hỏi thường gặp",
         "q1": "Làm thế nào để đổi mật khẩu?",
-        "a1": "Vào phần \"Bảo mật\" trong menu bên trái và chọn \"Đổi mật khẩu\". Bạn cần nhập mật khẩu hiện tại và mật khẩu mới.",
-        "q2": "Tôi quên mật khẩu, phải làm sao?",
-        "a2": "Sử dụng tính năng \"Quên mật khẩu\" trên trang đăng nhập. Chúng tôi sẽ gửi link đặt lại mật khẩu qua email của bạn.",
-        "q3": "Làm sao để xóa tài khoản?",
-        "a3": "Liên hệ với chúng tôi qua email support@moviex.com để được hỗ trợ xóa tài khoản."
-      },
-      "hours": {
-        "heading": "Giờ hỗ trợ",
-        "schedule": "Thứ 2 - Thứ 6: 8:00 - 18:00 (GMT+7)\nThứ 7 - Chủ nhật: 9:00 - 17:00 (GMT+7)"
-      },
-      "toasts": {
-        "sent": "Tin nhắn của bạn đã được gửi thành công! Chúng tôi sẽ phản hồi trong vòng 24 giờ.",
-        "error": "Có lỗi xảy ra khi gửi tin nhắn. Vui lòng thử lại."
+        "a1": "Chọn mục \"Bảo mật\" trong trang hồ sơ, sau đó chọn \"Đổi mật khẩu\". Tính năng này áp dụng cho tài khoản đăng ký bằng email. Mật khẩu của tài khoản Google do Google quản lý.",
+        "q2": "Tôi quên mật khẩu thì phải làm gì?",
+        "a2": "MovieX hiện chưa hỗ trợ tự đặt lại mật khẩu. Vui lòng gửi yêu cầu từ địa chỉ email đã đăng ký đến {email}.",
+        "q3": "Làm thế nào để xóa tài khoản?",
+        "a3": "Vui lòng gửi yêu cầu từ địa chỉ email đã đăng ký đến {email}. Tài khoản và dữ liệu liên quan sẽ được xóa sau khi xác nhận."
       }
     }
   },
@@ -432,14 +398,11 @@
     }
   },
   "footer": {
-    "description": "MovieX - Trang xem phim online chất lượng cao miễn phí Vietsub, thuyết minh, lồng tiếng Full HD. Kho phim mới không lỗ, phim chiếu rạp, phim bộ, phim lẻ từ nhiều quốc gia như Việt Nam, Hàn Quốc, Trung Quốc, Thái Lan, Nhật Bản, Âu Mỹ... đã đang thể loại. Khám phá nền tảng phim trực tuyến hay nhất 2024 chất lượng 4K!",
+    "description": "MovieX là dự án xem phim trực tuyến phi thương mại, được xây dựng cho mục đích học tập.",
     "info": {
       "heading": "Thông tin",
-      "faq": "Hỏi đáp",
-      "privacy": "Chính sách bảo mật",
-      "terms": "Điều khoản sử dụng",
-      "about": "Giới thiệu",
-      "contact": "Liên hệ"
+      "copyright": "Báo cáo bản quyền",
+      "issues": "Báo lỗi"
     },
     "categories": {
       "heading": "Danh mục phim",
@@ -454,9 +417,8 @@
       "sciFi": "Phim Viễn Tưởng",
       "newest": "Phim Mới"
     },
-    "copyright": "© 2024 MOVIEX. Tất cả các quyền được bảo lưu.",
-    "disclaimer": "MOVIEX không lưu trữ bất kỳ nội dung nào trên trang web này. Tất cả nội dung đều được lấy từ các nguồn bên thứ ba.",
-    "seo": "Xem phim online chất lượng cao tại MOVIEX - Trang web xem phim trực tuyến hàng đầu Việt Nam",
+    "copyright": "© {year} MovieX",
+    "disclaimer": "MovieX không lưu trữ phim trên máy chủ của mình. Toàn bộ nội dung phim được cung cấp bởi các nguồn bên thứ ba.",
     "tmdbAttribution": "This product uses the TMDB API but is not endorsed or certified by TMDB."
   },
   "errors": {

@@ -4,16 +4,16 @@ import { Link } from 'i18n/routing';
 import { FaGithub } from "react-icons/fa";
 import { useTranslations } from 'next-intl';
 import TMDBLogo from '../logos/TMDB-Logo';
+import { contactMailto, ISSUES_URL, REPO_URL } from 'constants/links';
 
 export default function Footer() {
   const t = useTranslations('footer');
+  const tDisclaimer = useTranslations('disclaimer');
+  const year = new Date().getFullYear();
 
   const infoLinks = [
-    t('info.faq'),
-    t('info.privacy'),
-    t('info.terms'),
-    t('info.about'),
-    t('info.contact'),
+    { label: t('info.copyright'), href: contactMailto(tDisclaimer('reportSubject')) },
+    { label: t('info.issues'), href: ISSUES_URL },
   ];
 
   // Category links point at the browse routes. "Anime" is animation from
@@ -32,7 +32,7 @@ export default function Footer() {
     { label: t('categories.romance'), href: '/movies/type/tinh-cam' },
     { label: t('categories.horror'), href: '/movies/type/kinh-di' },
     { label: t('categories.sciFi'), href: '/movies/type/vien-tuong' },
-    { label: t('categories.newest'), href: `/movies/format/phim-le?year=${new Date().getFullYear()}` },
+    { label: t('categories.newest'), href: `/movies/format/phim-le?year=${year}` },
   ];
 
   return (
@@ -50,13 +50,15 @@ export default function Footer() {
             <p className="text-sm text-gray-400 leading-relaxed">{t('description')}</p>
 
             <div className="flex items-center space-x-4 pt-2">
-              <Link
-                href="/"
+              <a
+                href={REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-gray-900 hover:bg-red-600 text-white p-2 rounded-full transition-colors duration-300"
                 aria-label="GitHub"
               >
                 <FaGithub size={24} />
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -66,15 +68,17 @@ export default function Footer() {
               {t('info.heading')}
             </h3>
             <ul className="space-y-3 grid grid-cols-1 gap-2">
-              {infoLinks.map((item, index) => (
-                <li key={index}>
-                  <Link
-                    href="/"
+              {infoLinks.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-sm text-gray-400 hover:text-red-500 transition-colors duration-300 flex items-center group"
                   >
                     <span className="w-1 h-1 bg-red-600 rounded-full mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></span>
-                    {item}
-                  </Link>
+                    {item.label}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -122,9 +126,8 @@ export default function Footer() {
 
         {/* Bottom Copyright Section with gradient border */}
         <div className="mt-12 pt-8 border-t border-gray-800 text-center">
-          <p className="text-sm text-gray-500">{t('copyright')}</p>
+          <p className="text-sm text-gray-500">{t('copyright', { year })}</p>
           <p className="mt-2 text-xs text-gray-600">{t('disclaimer')}</p>
-          <p className="mt-2 text-xs text-gray-600">{t('seo')}</p>
 
           {/* Required by TMDB's API terms: their logo plus this exact notice,
               less prominent than our own branding. Kept in English on both
