@@ -400,6 +400,7 @@
     "description": "MovieX is a non-commercial movie streaming project built for educational purposes.",
     "info": {
       "heading": "Information",
+      "about": "About",
       "copyright": "Copyright",
       "issues": "Report a bug"
     },
@@ -478,6 +479,25 @@
     }
   },
   "infoPages": {
+    "about": {
+      "title": "About",
+      "intro": "MovieX is a personal, non-commercial project built to learn and practise web development. It does not charge its users and is not run for profit.",
+      "source": {
+        "heading": "Where the content comes from",
+        "body": "MovieX does not store films on its own servers. Streaming links are collected from third-party sources available on the internet. Some film information and images are provided by TMDB."
+      },
+      "faq": {
+        "heading": "Frequently asked questions",
+        "q1": "Why do some films not play?",
+        "a1": "The main source only accepts connections from Vietnam, so a film may not load if you are abroad or using a VPN. In that case, you can turn off the VPN or switch to the backup source where one is available.",
+        "q2": "Do I need an account to watch?",
+        "a2": "No. An account is only needed to save films to your collection, post comments or keep your watch history in sync across devices."
+      },
+      "contact": {
+        "heading": "Contact",
+        "body": "If something is not working, you can submit a report on the <issues>project's GitHub page</issues>. Copyright concerns are handled on the <copyright>Copyright page</copyright>."
+      }
+    },
     "copyright": {
       "title": "Copyright",
       "intro": "MovieX respects intellectual property rights. If you own or are authorised to represent a work that appears on MovieX and believe your rights have been infringed, please send us a report.",

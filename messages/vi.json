@@ -400,6 +400,7 @@
     "description": "MovieX là dự án xem phim trực tuyến phi thương mại, được xây dựng cho mục đích học tập.",
     "info": {
       "heading": "Thông tin",
+      "about": "Giới thiệu",
       "copyright": "Bản quyền",
       "issues": "Báo lỗi"
     },
@@ -478,6 +479,25 @@
     }
   },
   "infoPages": {
+    "about": {
+      "title": "Giới thiệu",
+      "intro": "MovieX là một dự án cá nhân phi thương mại, được xây dựng nhằm mục đích học tập và thực hành phát triển web. Dự án không thu phí người dùng và không nhằm tạo ra lợi nhuận.",
+      "source": {
+        "heading": "Nguồn nội dung",
+        "body": "MovieX không lưu trữ phim trên máy chủ của mình. Các liên kết phát được thu thập từ những nguồn bên thứ ba có sẵn trên internet. Một phần thông tin và hình ảnh phim được cung cấp bởi TMDB."
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "q1": "Vì sao một số phim không phát được?",
+        "a1": "Nguồn phát chính chỉ nhận kết nối từ Việt Nam, vì vậy phim có thể không tải được khi bạn ở nước ngoài hoặc đang bật VPN. Trong trường hợp này, bạn có thể tắt VPN hoặc chuyển sang nguồn dự phòng nếu phim có hỗ trợ.",
+        "q2": "Có cần tạo tài khoản để xem phim không?",
+        "a2": "Không. Tài khoản chỉ cần thiết khi bạn muốn lưu phim vào bộ sưu tập, bình luận hoặc đồng bộ lịch sử xem giữa các thiết bị."
+      },
+      "contact": {
+        "heading": "Liên hệ",
+        "body": "Nếu gặp lỗi khi sử dụng, bạn có thể gửi báo cáo tại <issues>trang GitHub của dự án</issues>. Các vấn đề liên quan đến bản quyền được tiếp nhận tại <copyright>trang Bản quyền</copyright>."
+      }
+    },
     "copyright": {
       "title": "Bản quyền",
       "intro": "MovieX tôn trọng quyền sở hữu trí tuệ. Nếu bạn là chủ sở hữu hoặc đại diện hợp pháp của một tác phẩm xuất hiện trên MovieX và cho rằng quyền của mình bị xâm phạm, vui lòng gửi báo cáo cho chúng tôi.",

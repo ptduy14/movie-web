@@ -10,7 +10,10 @@ export default function Footer() {
   const t = useTranslations('footer');
   const year = new Date().getFullYear();
 
-  const infoLinks = [{ label: t('info.copyright'), href: '/copyright' }];
+  const infoLinks = [
+    { label: t('info.about'), href: '/about' },
+    { label: t('info.copyright'), href: '/copyright' },
+  ];
 
   // Category links point at the browse routes. "Anime" is animation from
   // Japan (a filter on the animation list) and "New releases" is this
