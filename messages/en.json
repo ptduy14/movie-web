@@ -224,8 +224,7 @@
       "contact": "We will suspend the website as soon as we receive a copyright report."
     },
     "agree": "Accept & Continue",
-    "learnMore": "Submit a copyright report",
-    "reportSubject": "Copyright report for MovieX"
+    "learnMore": "Submit a copyright report"
   },
   "auth": {
     "login": {
@@ -401,7 +400,7 @@
     "description": "MovieX is a non-commercial movie streaming project built for educational purposes.",
     "info": {
       "heading": "Information",
-      "copyright": "Report copyright",
+      "copyright": "Copyright",
       "issues": "Report a bug"
     },
     "categories": {
@@ -476,6 +475,29 @@
       ],
       "watchTrailer": "Watch trailer",
       "close": "Close"
+    }
+  },
+  "infoPages": {
+    "copyright": {
+      "title": "Copyright",
+      "intro": "MovieX respects intellectual property rights. If you own or are authorised to represent a work that appears on MovieX and believe your rights have been infringed, please send us a report.",
+      "report": {
+        "heading": "What to include",
+        "item1": "The title of the work and the address of its page on MovieX.",
+        "item2": "Your name and your relationship to the work.",
+        "item3": "An email address where we can reply to you.",
+        "send": "Reports are received at {email}.",
+        "action": "Submit a copyright report",
+        "subject": "Copyright report for MovieX"
+      },
+      "process": {
+        "heading": "How reports are handled",
+        "body": "We will suspend the website as soon as we receive a report so that the content in question can be reviewed. The outcome will be sent to the email address you provide."
+      },
+      "terms": {
+        "heading": "Conditions of use",
+        "body": "MovieX is provided for learning and reference. Content on this website may not be copied, redistributed or used for commercial purposes."
+      }
     }
   }
 }

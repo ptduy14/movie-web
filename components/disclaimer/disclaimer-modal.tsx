@@ -6,7 +6,7 @@ import { FiBookOpen, FiGlobe, FiServer, FiMail } from 'react-icons/fi';
 import Logo from '../../public/mini-logo.png';
 import PosterCollection from '../../public/movie-poster-collection.png';
 import { useDisclaimerModal } from '../context/disclaimer-modal-context';
-import { contactMailto } from 'constants/links';
+import { Link } from 'i18n/routing';
 
 export default function DisclaimerModal() {
   const t = useTranslations('disclaimer');
@@ -108,12 +108,12 @@ export default function DisclaimerModal() {
               {t('agree')}
             </button>
 
-            <a
-              href={contactMailto(t('reportSubject'))}
+            <Link
+              href="/copyright"
               className="block w-full text-center text-white/40 hover:text-white/80 text-xs tracking-wide py-3 mt-1.5 transition-colors"
             >
               {t('learnMore')}
-            </a>
+            </Link>
           </div>
         </div>
       </div>

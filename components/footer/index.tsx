@@ -4,17 +4,13 @@ import { Link } from 'i18n/routing';
 import { FaGithub } from "react-icons/fa";
 import { useTranslations } from 'next-intl';
 import TMDBLogo from '../logos/TMDB-Logo';
-import { contactMailto, ISSUES_URL, REPO_URL } from 'constants/links';
+import { ISSUES_URL, REPO_URL } from 'constants/links';
 
 export default function Footer() {
   const t = useTranslations('footer');
-  const tDisclaimer = useTranslations('disclaimer');
   const year = new Date().getFullYear();
 
-  const infoLinks = [
-    { label: t('info.copyright'), href: contactMailto(tDisclaimer('reportSubject')) },
-    { label: t('info.issues'), href: ISSUES_URL },
-  ];
+  const infoLinks = [{ label: t('info.copyright'), href: '/copyright' }];
 
   // Category links point at the browse routes. "Anime" is animation from
   // Japan (a filter on the animation list) and "New releases" is this
@@ -70,17 +66,26 @@ export default function Footer() {
             <ul className="space-y-3 grid grid-cols-1 gap-2">
               {infoLinks.map((item) => (
                 <li key={item.href}>
-                  <a
+                  <Link
                     href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
                     className="text-sm text-gray-400 hover:text-red-500 transition-colors duration-300 flex items-center group"
                   >
                     <span className="w-1 h-1 bg-red-600 rounded-full mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></span>
                     {item.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
+              <li>
+                <a
+                  href={ISSUES_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-gray-400 hover:text-red-500 transition-colors duration-300 flex items-center group"
+                >
+                  <span className="w-1 h-1 bg-red-600 rounded-full mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                  {t('info.issues')}
+                </a>
+              </li>
             </ul>
           </div>
 

@@ -3,9 +3,12 @@ import { useEffect, useState } from 'react';
 import { useDisclaimerModal } from '../context/disclaimer-modal-context';
 import { DISCLAIMER_EXIT_DURATION_MS } from './disclaimer-constants';
 import DisclaimerModal from './disclaimer-modal';
+import { usePathname } from 'i18n/routing';
+import { INFO_PATHS } from 'constants/links';
 
 export default function DisclaimerGuard({ children }: { children: React.ReactNode }) {
   const { isDisclaimerOpen } = useDisclaimerModal();
+  const isInfoPage = INFO_PATHS.includes(usePathname());
   const [renderModal, setRenderModal] = useState<boolean>(isDisclaimerOpen);
 
   useEffect(() => {
@@ -27,7 +30,7 @@ export default function DisclaimerGuard({ children }: { children: React.ReactNod
   return (
     <>
       {children}
-      {renderModal && <DisclaimerModal />}
+      {renderModal && !isInfoPage && <DisclaimerModal />}
     </>
   );
 }

@@ -39,7 +39,8 @@ export default async function LocaleLayout({
   }
 
   setRequestLocale(locale);
-  const messages = await getMessages();
+  // Only server components read `infoPages`, so keep it out of the client payload.
+  const { infoPages, ...messages } = await getMessages();
 
   return (
     <html lang={locale}>

@@ -224,8 +224,7 @@
       "contact": "Chúng tôi sẽ tạm dừng website ngay khi tiếp nhận báo cáo vi phạm bản quyền."
     },
     "agree": "Đồng ý & Tiếp tục",
-    "learnMore": "Gửi báo cáo bản quyền",
-    "reportSubject": "Báo cáo bản quyền trên MovieX"
+    "learnMore": "Gửi báo cáo bản quyền"
   },
   "auth": {
     "login": {
@@ -401,7 +400,7 @@
     "description": "MovieX là dự án xem phim trực tuyến phi thương mại, được xây dựng cho mục đích học tập.",
     "info": {
       "heading": "Thông tin",
-      "copyright": "Báo cáo bản quyền",
+      "copyright": "Bản quyền",
       "issues": "Báo lỗi"
     },
     "categories": {
@@ -476,6 +475,29 @@
       ],
       "watchTrailer": "Xem trailer",
       "close": "Đóng"
+    }
+  },
+  "infoPages": {
+    "copyright": {
+      "title": "Bản quyền",
+      "intro": "MovieX tôn trọng quyền sở hữu trí tuệ. Nếu bạn là chủ sở hữu hoặc đại diện hợp pháp của một tác phẩm xuất hiện trên MovieX và cho rằng quyền của mình bị xâm phạm, vui lòng gửi báo cáo cho chúng tôi.",
+      "report": {
+        "heading": "Nội dung báo cáo",
+        "item1": "Tên tác phẩm và đường dẫn đến trang tương ứng trên MovieX.",
+        "item2": "Tên của bạn và tư cách đại diện đối với tác phẩm.",
+        "item3": "Địa chỉ email để chúng tôi phản hồi.",
+        "send": "Báo cáo được tiếp nhận qua địa chỉ {email}.",
+        "action": "Gửi báo cáo bản quyền",
+        "subject": "Báo cáo bản quyền trên MovieX"
+      },
+      "process": {
+        "heading": "Quy trình xử lý",
+        "body": "Ngay khi tiếp nhận báo cáo, chúng tôi sẽ tạm dừng website để kiểm tra nội dung liên quan. Kết quả xử lý sẽ được phản hồi qua địa chỉ email bạn cung cấp."
+      },
+      "terms": {
+        "heading": "Điều kiện sử dụng",
+        "body": "MovieX được cung cấp cho mục đích học tập và tham khảo. Người dùng không được sao chép, phân phối lại hoặc sử dụng nội dung trên website cho mục đích thương mại."
+      }
     }
   }
 }
