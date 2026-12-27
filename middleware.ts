@@ -3,7 +3,13 @@ import { NextFetchEvent, NextRequest, NextResponse } from 'next/server';
 import { routing } from './i18n/routing';
 import { isMaintenanceMode } from './lib/maintenance';
 import { recordTraffic } from './lib/bot-stats';
-import { LEGACY_COUNTRY_REDIRECTS, LEGACY_GENRE_REDIRECTS } from './constants/catalog-taxonomy';
+import {
+  isBrowsableGenre,
+  isKnownCountry,
+  isKnownFormat,
+  LEGACY_COUNTRY_REDIRECTS,
+  LEGACY_GENRE_REDIRECTS,
+} from './constants/catalog-taxonomy';
 
 const intlMiddleware = createIntlMiddleware(routing);
 
@@ -12,10 +18,16 @@ const LOCALE_PREFIX_REGEX = new RegExp(`^/(${routing.locales.join('|')})(?=/|$)`
 const LOCALE_COOKIE = 'NEXT_LOCALE';
 const LOCALE_COOKIE_MAX_AGE_SEC = 60 * 60 * 24 * 365;
 const MAINTENANCE_PREFIX = '/maintenance';
-const LEGACY_BROWSE_REGEX = /^\/movies\/(type|country)\/([^/]+)$/;
+const BROWSE_REGEX = /^\/movies\/(type|country|format)\/([^/]+)$/;
 const LEGACY_BROWSE_REDIRECTS: Record<string, Record<string, string>> = {
   type: LEGACY_GENRE_REDIRECTS,
   country: LEGACY_COUNTRY_REDIRECTS,
+  format: {},
+};
+const BROWSE_SLUG_CHECKS: Record<string, (slug: string) => boolean> = {
+  type: isBrowsableGenre,
+  country: isKnownCountry,
+  format: isKnownFormat,
 };
 
 /**
@@ -83,12 +95,19 @@ export default function middleware(request: NextRequest, event: NextFetchEvent) 
 
   // v2.0.0 browse slugs → their catalog equivalent, keeping any filters. Done
   // here so the browse pages never read searchParams and stay cacheable.
-  const legacyMatch = pathWithoutLocale.match(LEGACY_BROWSE_REGEX);
-  const legacyTarget = legacyMatch && LEGACY_BROWSE_REDIRECTS[legacyMatch[1]][legacyMatch[2]];
+  const browseMatch = pathWithoutLocale.match(BROWSE_REGEX);
+  const legacyTarget = browseMatch && LEGACY_BROWSE_REDIRECTS[browseMatch[1]][browseMatch[2]];
   if (legacyTarget) {
     const url = request.nextUrl.clone();
     url.pathname = pathname.replace(/[^/]+$/, legacyTarget);
     return NextResponse.redirect(url, 308);
+  }
+
+  // Unknown browse slug → the catch-all route, which answers with a real 404.
+  // (The browse page itself sits behind loading.tsx and would stream a 200.)
+  const locale = pathname.match(LOCALE_PREFIX_REGEX)?.[1];
+  if (locale && browseMatch && !BROWSE_SLUG_CHECKS[browseMatch[1]](browseMatch[2])) {
+    return NextResponse.rewrite(new URL(`/${locale}/not-found`, request.url));
   }
 
   // Geo auto-detect — only for first-time bare-URL visitors. Manual choice

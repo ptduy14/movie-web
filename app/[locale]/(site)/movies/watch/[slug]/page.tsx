@@ -1,7 +1,7 @@
 import MovieWatchPage from '@/components/watch';
 import { Metadata } from 'next';
-import { permanentRedirect, redirect } from 'next/navigation';
-import { setRequestLocale } from 'next-intl/server';
+import { notFound, permanentRedirect, redirect } from 'next/navigation';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getTitleDetail } from 'services/catalog-service';
 import { getLocalizedMovieContent } from 'services/movie-content-localizer';
 import { preferredTitle } from 'constants/i18n-mappings';
@@ -28,7 +28,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: WatchPageParams): Promise<Metadata> {
   try {
     const detail = await getTitleDetail(params.slug, params.locale);
-    if (!detail) return { title: 'Movie not found' };
+    if (!detail) {
+      const t = await getTranslations({ locale: params.locale, namespace: 'notFound' });
+      return { title: t('title') };
+    }
 
     const description = detail.movie.content
       ? await getLocalizedMovieContent(
@@ -53,9 +56,7 @@ export default async function MovieWatch({ params }: WatchPageParams) {
 
   const movie = await getTitleDetail(params.slug, params.locale);
 
-  if (!movie) {
-    redirect(`/${params.locale}`);
-  }
+  if (!movie) notFound();
 
   if (movie.movie.slug !== params.slug) {
     permanentRedirect(`/${params.locale}/movies/watch/${movie.movie.slug}`);

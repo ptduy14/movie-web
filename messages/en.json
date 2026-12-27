@@ -545,5 +545,11 @@
         "subject": "Data deletion request for MovieX"
       }
     }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The address is incorrect or the content has been removed from MovieX. You can search for a film by title or return to the home page.",
+    "search": "Search films",
+    "home": "Back to home"
   }
 }

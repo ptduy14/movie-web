@@ -545,5 +545,11 @@
         "subject": "Yêu cầu xóa dữ liệu trên MovieX"
       }
     }
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "body": "Đường dẫn không chính xác hoặc nội dung đã được gỡ khỏi MovieX. Bạn có thể tìm phim theo tên hoặc quay lại trang chủ.",
+    "search": "Tìm kiếm phim",
+    "home": "Về trang chủ"
   }
 }

@@ -1,7 +1,7 @@
 import MoviePage from '@/components/movie';
-import { permanentRedirect, redirect } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { Metadata } from 'next';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getLocalizedMovieContent } from 'services/movie-content-localizer';
 import { preferredTitle } from 'constants/i18n-mappings';
 import { fetchMovieLogoUrl } from 'utils/tmdb-logo';
@@ -39,7 +39,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: MoviePageParams): Promise<Metadata> {
   try {
     const detail = await getTitleDetail(params.slug, params.locale);
-    if (!detail) return { title: 'Movie not found' };
+    if (!detail) {
+      const t = await getTranslations({ locale: params.locale, namespace: 'notFound' });
+      return { title: t('title') };
+    }
 
     const description = detail.movie.content
       ? await getLocalizedMovieContent(
@@ -67,9 +70,7 @@ export default async function Movie({ params }: MoviePageParams) {
   // A slug that resolves to nothing. Anything else (a timeout, a 5xx) throws
   // out of `getTitleDetail` and reaches the error boundary instead of
   // silently pretending the title doesn't exist.
-  if (!movie) {
-    redirect(`/${params.locale}`);
-  }
+  if (!movie) notFound();
 
   // A v2.0.0 slug (`…-tv-1399`) resolved through its TMDB id. Send the
   // visitor — and search engines — to the canonical catalog URL.
