@@ -1,5 +1,42 @@
 {
-  "updated_at": "2026-12-26T15:44:09.808Z",
+  "updated_at": "2026-12-28T08:13:08.222Z",
   "interval_days": 7,
-  "movies": []
+  "movies": [
+    {
+      "slug": "yandere-dark-elf-co-ay-duoi-theo-toi-tu-di-gioi",
+      "thumb_url": "https://phimimg.com/upload/vod/20250421-1/52a3bed2060582971c2a07ca6e0598bd.jpg",
+      "year": 2025,
+      "tmdb_id": "271003",
+      "tmdb_type": "tv",
+      "movie_id": "208983b70b0fc2f3844880698af78a6f",
+      "views": 3,
+      "plays": 13,
+      "completions": 0,
+      "trending_score": 0.6,
+      "title": {
+        "vi": "Yandere Dark Elf: Cô ấy đuổi theo tôi từ dị giới!",
+        "en": "Yandere Dark Elf: She Chased Me All the Way from Another World!"
+      },
+      "tmdb_rating": 6.185,
+      "poster_url": "https://image.tmdb.org/t/p/w500/eCWtp80MCEBPMuRmAjm2zNMgOSW.jpg"
+    },
+    {
+      "slug": "biet-doi-sieu-anh-hung-5-ngay-tan-the",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261217/biet-doi-sieu-anh-hung-5-ngay-tan-the-poster.webp",
+      "year": 2026,
+      "tmdb_id": "1003596",
+      "tmdb_type": "movie",
+      "movie_id": "c1d9387471d716b7cd580c86f058828a",
+      "views": 2,
+      "plays": 1,
+      "completions": 0,
+      "trending_score": 0.164,
+      "title": {
+        "vi": "Avengers: Ngày Tận Thế",
+        "en": "Avengers: Doomsday"
+      },
+      "tmdb_rating": 6.556,
+      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
+    }
+  ]
 }
