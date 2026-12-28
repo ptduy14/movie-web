@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:21:27.772Z",
+  "updated_at": "2026-12-28T07:16:00.012Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -26,7 +26,7 @@
           "title": "Phim Angry Birds 3",
           "release_date": "2027-01-01",
           "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": 7.1,
+          "rating": 6.9,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -100,7 +100,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 7.3,
+          "rating": 6.9,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -254,14 +254,6 @@
           "trailer": "XR0zx5NUu-I"
         },
         {
-          "id": 1450980,
-          "title": "FING!",
-          "release_date": "2027-01-15",
-          "poster_path": "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
-          "rating": null,
-          "trailer": "_WJ7rBaAC_Y"
-        },
-        {
           "id": 1804909,
           "title": "Alone on the Torre",
           "release_date": "2027-01-15",
@@ -270,12 +262,20 @@
           "trailer": "KJ345dGPHJk"
         },
         {
-          "id": 1805774,
-          "title": "Hold On, Pain Ends",
+          "id": 1450980,
+          "title": "FING!",
           "release_date": "2027-01-15",
-          "poster_path": "/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+          "poster_path": "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
           "rating": null,
-          "trailer": "KJ345dGPHJk"
+          "trailer": "_WJ7rBaAC_Y"
+        },
+        {
+          "id": 822653,
+          "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+          "release_date": "2027-01-16",
+          "poster_path": "/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
+          "rating": 7.9,
+          "trailer": "rSe4mqP1Mj0"
         }
       ],
       "now_playing": [
@@ -284,7 +284,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 7.2,
+          "rating": 6.9,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -292,7 +292,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": 7.8,
+          "rating": 7.5,
           "trailer": "CL1EFACsWag"
         },
         {
@@ -300,7 +300,7 @@
           "title": "King",
           "release_date": "2026-12-23",
           "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-          "rating": 5.8,
+          "rating": 5.9,
           "trailer": "6AEju7_sZxg"
         },
         {
@@ -308,7 +308,7 @@
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 7.1,
+          "rating": 6.9,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -328,12 +328,12 @@
           "trailer": "uJqaGLmZpGo"
         },
         {
-          "id": 1408207,
-          "title": "Zero A.D.: The Birth of Christ",
+          "id": 1391239,
+          "title": "The Debut",
           "release_date": "2026-12-11",
-          "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-          "rating": 7.8,
-          "trailer": "lRF1Etsd4wo"
+          "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+          "rating": 7,
+          "trailer": "lF9n06SMDPU"
         },
         {
           "id": 940009,
@@ -348,7 +348,7 @@
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
           "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-          "rating": 7.4,
+          "rating": 7.3,
           "trailer": "fJH-wfSXnWg"
         },
         {
