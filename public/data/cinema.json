@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:16:00.012Z",
+  "updated_at": "2026-12-29T07:35:21.860Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -26,7 +26,7 @@
           "title": "Phim Angry Birds 3",
           "release_date": "2027-01-01",
           "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": 6.9,
+          "rating": 7,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -46,18 +46,18 @@
           "trailer": "3VOiAbhd4LA"
         },
         {
-          "id": 1751673,
-          "title": "Cộng Trừ Nhân Chia",
-          "release_date": "2027-01-08",
-          "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1824051,
           "title": "Lái Chị Vào Tim Em",
           "release_date": "2027-01-08",
           "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
+          "id": 1751673,
+          "title": "Cộng Trừ Nhân Chia",
+          "release_date": "2027-01-08",
+          "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
           "rating": null,
           "trailer": null
         },
@@ -100,7 +100,7 @@
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 6.9,
+          "rating": 6.8,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -116,7 +116,7 @@
           "title": "Avengers: Ngày Tận Thế",
           "release_date": "2026-12-18",
           "poster_path": "/inryWtGNy6AYmZgV8qhMF1F9YUY.jpg",
-          "rating": 6.6,
+          "rating": 6.5,
           "trailer": "msxsRECi7F8"
         },
         {
@@ -164,7 +164,7 @@
           "title": "Đêm Hung Tàn 2",
           "release_date": "2026-12-04",
           "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 7.1,
+          "rating": 7,
           "trailer": "FmM2giDwLAE"
         },
         {
@@ -185,7 +185,7 @@
           "id": 1591675,
           "title": "Look Back",
           "release_date": "2026-12-30",
-          "poster_path": "/plaDyKUe0MwEvwjSD1wD2MWUQQJ.jpg",
+          "poster_path": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
           "rating": 8.5,
           "trailer": "DeIUm7m_4q4"
         },
@@ -194,7 +194,7 @@
           "title": "Pendulum",
           "release_date": "2027-01-01",
           "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
-          "rating": null,
+          "rating": 10,
           "trailer": "0z9o6EP6wvw"
         },
         {
@@ -254,20 +254,20 @@
           "trailer": "XR0zx5NUu-I"
         },
         {
-          "id": 1804909,
-          "title": "Alone on the Torre",
-          "release_date": "2027-01-15",
-          "poster_path": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
-          "rating": null,
-          "trailer": "KJ345dGPHJk"
-        },
-        {
           "id": 1450980,
           "title": "FING!",
           "release_date": "2027-01-15",
           "poster_path": "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
           "rating": null,
           "trailer": "_WJ7rBaAC_Y"
+        },
+        {
+          "id": 1804909,
+          "title": "Alone on the Torre",
+          "release_date": "2027-01-15",
+          "poster_path": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+          "rating": null,
+          "trailer": "KJ345dGPHJk"
         },
         {
           "id": 822653,
@@ -284,7 +284,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 6.9,
+          "rating": 6.8,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -292,7 +292,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": 7.5,
+          "rating": 7.6,
           "trailer": "CL1EFACsWag"
         },
         {
@@ -308,15 +308,15 @@
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 6.9,
+          "rating": 7,
           "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-          "rating": 6.6,
+          "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+          "rating": 6.5,
           "trailer": "Wb8Tq_HD4E8"
         },
         {
@@ -332,7 +332,7 @@
           "title": "The Debut",
           "release_date": "2026-12-11",
           "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 7,
+          "rating": 7.2,
           "trailer": "lF9n06SMDPU"
         },
         {
@@ -344,20 +344,20 @@
           "trailer": "oAmCTknTA6I"
         },
         {
+          "id": 1395627,
+          "title": "Vrushakarma",
+          "release_date": "2026-12-04",
+          "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+          "rating": 7,
+          "trailer": null
+        },
+        {
           "id": 1457866,
           "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
           "release_date": "2026-11-25",
           "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
           "rating": 7.3,
           "trailer": "fJH-wfSXnWg"
-        },
-        {
-          "id": 1538497,
-          "title": "Hexed",
-          "release_date": "2026-11-25",
-          "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-          "rating": 6.5,
-          "trailer": "9ke5KSOUl-U"
         }
       ]
     }
