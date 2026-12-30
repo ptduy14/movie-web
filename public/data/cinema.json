@@ -1,42 +1,10 @@
 {
-  "updated_at": "2026-12-29T07:35:21.860Z",
+  "updated_at": "2026-12-30T07:03:09.390Z",
   "regions": {
     "VN": {
       "region": "VN",
       "language": "vi-VN",
       "upcoming": [
-        {
-          "id": 1713003,
-          "title": "Người Mẹ Xấu",
-          "release_date": "2026-12-31",
-          "poster_path": "/1mIBRf50HB4qAoxvpjmGmZdfDiD.jpg",
-          "rating": null,
-          "trailer": "51QMPD3Qsls"
-        },
-        {
-          "id": 1480276,
-          "title": "Độc Phụ",
-          "release_date": "2027-01-01",
-          "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
-          "rating": 8,
-          "trailer": "Iho_Pe9VqkM"
-        },
-        {
-          "id": 1300926,
-          "title": "Phim Angry Birds 3",
-          "release_date": "2027-01-01",
-          "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
-          "rating": 7,
-          "trailer": "FjYzudbOzlY"
-        },
-        {
-          "id": 1790732,
-          "title": "Trên Con Đường Mới",
-          "release_date": "2027-01-01",
-          "poster_path": "/iHpgpyMq4WLmtG73eIIK7YxnwSb.jpg",
-          "rating": null,
-          "trailer": "FXrzM2SzN0o"
-        },
         {
           "id": 1752240,
           "title": "Viên Đạn Cuối Cùng",
@@ -46,18 +14,18 @@
           "trailer": "3VOiAbhd4LA"
         },
         {
-          "id": 1824051,
-          "title": "Lái Chị Vào Tim Em",
-          "release_date": "2027-01-08",
-          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1751673,
           "title": "Cộng Trừ Nhân Chia",
           "release_date": "2027-01-08",
           "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
+          "id": 1824051,
+          "title": "Lái Chị Vào Tim Em",
+          "release_date": "2027-01-08",
+          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
           "rating": null,
           "trailer": null
         },
@@ -92,15 +60,39 @@
           "poster_path": "/kUDAYxpxh3fDYxVcfKvqJ4rjo6F.jpg",
           "rating": null,
           "trailer": null
+        },
+        {
+          "id": 1716710,
+          "title": "Chuyến Đi Nhớ Đời",
+          "release_date": "2027-01-22",
+          "poster_path": "/xV9qzT5EYQOxlLXHQgdayWrsjG7.jpg",
+          "rating": null,
+          "trailer": "fuExUoaBzX8"
         }
       ],
       "now_playing": [
+        {
+          "id": 1480276,
+          "title": "Độc Phụ",
+          "release_date": "2027-01-01",
+          "poster_path": "/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+          "rating": 7.8,
+          "trailer": "Iho_Pe9VqkM"
+        },
+        {
+          "id": 1300926,
+          "title": "Phim Angry Birds 3",
+          "release_date": "2027-01-01",
+          "poster_path": "/v8U7j1tHZviaZnDRVHpJdppFNtC.jpg",
+          "rating": 6.9,
+          "trailer": "FjYzudbOzlY"
+        },
         {
           "id": 1260649,
           "title": "Jumanji: Thế Giới Đảo Chiều",
           "release_date": "2026-12-25",
           "poster_path": "/w1H9Xcb0VbQK5I0cbNSXcfbJTZI.jpg",
-          "rating": 6.8,
+          "rating": 6.9,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -132,7 +124,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 7.8,
+          "rating": 7.7,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -144,36 +136,20 @@
           "trailer": "Ld6vfl_49co"
         },
         {
+          "id": 665669,
+          "title": "Người Một Nhà!",
+          "release_date": "2026-12-11",
+          "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
+          "rating": 6.5,
+          "trailer": "xhuc8DG3Krk"
+        },
+        {
           "id": 1459612,
           "title": "Mavka: Thần Thoại Chưa Kể",
           "release_date": "2026-12-05",
           "poster_path": "/3fCkTGO8g6d5HQvOx0CKhvRDROe.jpg",
           "rating": 7.2,
           "trailer": null
-        },
-        {
-          "id": 791523,
-          "title": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-          "release_date": "2026-12-04",
-          "poster_path": "/hCdObdCGqpChYQS4XeW1bX36h9v.jpg",
-          "rating": 8.2,
-          "trailer": "bJQGtSeLPII"
-        },
-        {
-          "id": 1078446,
-          "title": "Đêm Hung Tàn 2",
-          "release_date": "2026-12-04",
-          "poster_path": "/m5ZVKQU1bqsH42vkw8TLc1bQzpb.jpg",
-          "rating": 7,
-          "trailer": "FmM2giDwLAE"
-        },
-        {
-          "id": 1591675,
-          "title": "Look Back: Liệu ta có dám nhìn lại",
-          "release_date": "2026-12-04",
-          "poster_path": "/dPw373ge6dm9b579yzIHKLc0LK2.jpg",
-          "rating": 8.5,
-          "trailer": "DeIUm7m_4q4"
         }
       ]
     },
@@ -190,14 +166,6 @@
           "trailer": "DeIUm7m_4q4"
         },
         {
-          "id": 1380163,
-          "title": "Pendulum",
-          "release_date": "2027-01-01",
-          "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
-          "rating": 10,
-          "trailer": "0z9o6EP6wvw"
-        },
-        {
           "id": 1214368,
           "title": "Golmaal 5",
           "release_date": "2027-01-08",
@@ -206,12 +174,12 @@
           "trailer": "lb8FebGKTIg"
         },
         {
-          "id": 1151265,
-          "title": "Cloud Girl",
-          "release_date": "2027-01-08",
-          "poster_path": "/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
-          "rating": 8,
-          "trailer": "UdLKENyhjKM"
+          "id": 1890369,
+          "title": "Gay Guy Straight Guy Situation",
+          "release_date": "2027-01-09",
+          "poster_path": "/tm3CsFvR4oMqTL8GFpEENNlINs9.jpg",
+          "rating": null,
+          "trailer": null
         },
         {
           "id": 1440769,
@@ -249,7 +217,7 @@
           "id": 701244,
           "title": "The Take",
           "release_date": "2027-01-15",
-          "poster_path": "/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+          "poster_path": "/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
           "rating": null,
           "trailer": "XR0zx5NUu-I"
         },
@@ -276,6 +244,14 @@
           "poster_path": "/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
           "rating": 7.9,
           "trailer": "rSe4mqP1Mj0"
+        },
+        {
+          "id": 1124006,
+          "title": "Lords of War",
+          "release_date": "2027-01-22",
+          "poster_path": "/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+          "rating": null,
+          "trailer": "Bk4i7i-HsVk"
         }
       ],
       "now_playing": [
@@ -284,7 +260,7 @@
           "title": "Jumanji: Open World",
           "release_date": "2026-12-25",
           "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-          "rating": 6.8,
+          "rating": 6.9,
           "trailer": "SLiWA0DIMQw"
         },
         {
@@ -296,11 +272,19 @@
           "trailer": "CL1EFACsWag"
         },
         {
+          "id": 1372443,
+          "title": "Mr. Irrelevant",
+          "release_date": "2026-12-25",
+          "poster_path": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+          "rating": 7.6,
+          "trailer": "JekP9UleNaQ"
+        },
+        {
           "id": 1145110,
           "title": "King",
           "release_date": "2026-12-23",
           "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-          "rating": 5.9,
+          "rating": 5.7,
           "trailer": "6AEju7_sZxg"
         },
         {
@@ -308,14 +292,14 @@
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 7,
+          "rating": 6.9,
           "trailer": "FjYzudbOzlY"
         },
         {
           "id": 1003596,
           "title": "Avengers: Doomsday",
           "release_date": "2026-12-18",
-          "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+          "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
           "rating": 6.5,
           "trailer": "Wb8Tq_HD4E8"
         },
@@ -348,16 +332,8 @@
           "title": "Vrushakarma",
           "release_date": "2026-12-04",
           "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-          "rating": 7,
+          "rating": 6.7,
           "trailer": null
-        },
-        {
-          "id": 1457866,
-          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-          "release_date": "2026-11-25",
-          "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-          "rating": 7.3,
-          "trailer": "fJH-wfSXnWg"
         }
       ]
     }
