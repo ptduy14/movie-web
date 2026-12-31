@@ -103,6 +103,7 @@ const VideoPlayer = forwardRef<HTMLVideoElement, VideoPlayerProps>(
         // The catalog splices a video ad into its playlists; the custom playlist
         // loader cuts it out before hls.js parses them (lib/hls-ad-filter).
         hls = new Hls({ pLoader: AdFilteringPlaylistLoader });
+        hls.on(Hls.Events.MANIFEST_PARSED, () => setIsCanPlay(true));
         hls.on(Hls.Events.ERROR, (_event, data) => {
           if (!data.fatal) return;
           if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
@@ -141,43 +142,60 @@ const VideoPlayer = forwardRef<HTMLVideoElement, VideoPlayerProps>(
       const video = getVideo();
       if (!video) return;
 
-      const applyProgress = () => {
+      const seekToProgress = () => {
         video.currentTime = videoProgress;
+      };
+      // Safari can drop a seek made before any media data has loaded.
+      const ensureSeeked = () => {
+        if (video.currentTime < 1) seekToProgress();
+      };
+      const applyProgress = () => {
+        seekToProgress();
         video.play().catch(() => {});
         overlay.current?.classList.add('hidden');
         setHasStarted(true);
       };
 
-      if (video.readyState >= 2) {
+      // Metadata is enough to seek; iOS holds back `canplay` until play().
+      if (video.readyState >= HTMLMediaElement.HAVE_METADATA) {
         applyProgress();
       } else {
-        video.addEventListener('canplay', applyProgress, { once: true });
-        return () => video.removeEventListener('canplay', applyProgress);
+        video.addEventListener('loadedmetadata', applyProgress, { once: true });
       }
+      video.addEventListener('canplay', ensureSeeked, { once: true });
+      return () => {
+        video.removeEventListener('loadedmetadata', applyProgress);
+        video.removeEventListener('canplay', ensureSeeked);
+      };
     }, [videoProgress, getVideo]);
-
-    const handleCanPlayThrough = useCallback(() => {
-      setIsCanPlay(true);
-    }, []);
 
     const handlePlayVideo = () => {
       const video = getVideo();
-      video?.play();
+      video?.play().catch(() => {});
       overlay.current?.classList.add('hidden');
       setHasStarted(true);
       // Mobile: tapping Play enters fullscreen-landscape (this runs inside the
       // tap gesture, so the fullscreen request is allowed). Orientation lock is
       // handled centrally on `fullscreenchange` in usePlayerState.
-      if (isTouchDevice()) requestVideoFullscreen(containerRef.current, video);
+      if (isTouchDevice()) {
+        try {
+          requestVideoFullscreen(containerRef.current, video);
+        } catch {
+          // iOS throws when metadata isn't loaded yet; keep playing inline.
+        }
+      }
     };
 
+    // Don't wait for `canplay`/`canplaythrough`: iOS Safari only fires them
+    // after play(), so the Play button would never appear.
     useEffect(() => {
       const video = getVideo();
       if (!video) return;
 
-      video.addEventListener('canplaythrough', handleCanPlayThrough);
-      return () => video.removeEventListener('canplaythrough', handleCanPlayThrough);
-    }, [handleCanPlayThrough, getVideo]);
+      const markReady = () => setIsCanPlay(true);
+      video.addEventListener('loadedmetadata', markReady);
+      return () => video.removeEventListener('loadedmetadata', markReady);
+    }, [getVideo]);
 
     return (
       // `isolate` creates a new stacking context so the overlay's internal
