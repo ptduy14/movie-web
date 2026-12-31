@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:03:09.390Z",
+  "updated_at": "2026-12-31T07:07:34.769Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -140,7 +140,7 @@
           "title": "Người Một Nhà!",
           "release_date": "2026-12-11",
           "poster_path": "/mcrGMGCa9EXdH3HTYEhNbvx1owt.jpg",
-          "rating": 6.5,
+          "rating": 6.2,
           "trailer": "xhuc8DG3Krk"
         },
         {
@@ -157,14 +157,6 @@
       "region": "US",
       "language": "en-US",
       "upcoming": [
-        {
-          "id": 1591675,
-          "title": "Look Back",
-          "release_date": "2026-12-30",
-          "poster_path": "/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-          "rating": 8.5,
-          "trailer": "DeIUm7m_4q4"
-        },
         {
           "id": 1214368,
           "title": "Golmaal 5",
@@ -190,20 +182,20 @@
           "trailer": "5HK3wimDxBI"
         },
         {
-          "id": 621304,
-          "title": "Children of Blood and Bone",
-          "release_date": "2027-01-15",
-          "poster_path": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
-          "rating": null,
-          "trailer": "a20LtkPALYM"
-        },
-        {
           "id": 1804914,
           "title": "Sending Spree",
           "release_date": "2027-01-15",
           "poster_path": "/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
           "rating": null,
           "trailer": "KJ345dGPHJk"
+        },
+        {
+          "id": 621304,
+          "title": "Children of Blood and Bone",
+          "release_date": "2027-01-15",
+          "poster_path": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+          "rating": null,
+          "trailer": "a20LtkPALYM"
         },
         {
           "id": 1520592,
@@ -230,20 +222,20 @@
           "trailer": "_WJ7rBaAC_Y"
         },
         {
-          "id": 1804909,
-          "title": "Alone on the Torre",
-          "release_date": "2027-01-15",
-          "poster_path": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
-          "rating": null,
-          "trailer": "KJ345dGPHJk"
-        },
-        {
           "id": 822653,
           "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
           "release_date": "2027-01-16",
           "poster_path": "/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
-          "rating": 7.9,
+          "rating": 7.8,
           "trailer": "rSe4mqP1Mj0"
+        },
+        {
+          "id": 1874718,
+          "title": "What Remains",
+          "release_date": "2027-01-16",
+          "poster_path": "/5PjeZ3TawgA6dvqFyutyUlDy1Te.jpg",
+          "rating": null,
+          "trailer": "tJj82cjIauA"
         },
         {
           "id": 1124006,
@@ -252,6 +244,14 @@
           "poster_path": "/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
           "rating": null,
           "trailer": "Bk4i7i-HsVk"
+        },
+        {
+          "id": 1439881,
+          "title": "Imposters",
+          "release_date": "2027-01-22",
+          "poster_path": "/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+          "rating": null,
+          "trailer": "vX5AkAPxO8k"
         }
       ],
       "now_playing": [
@@ -268,7 +268,7 @@
           "title": "Werwulf",
           "release_date": "2026-12-25",
           "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-          "rating": 7.6,
+          "rating": 7.7,
           "trailer": "CL1EFACsWag"
         },
         {
@@ -276,8 +276,16 @@
           "title": "Mr. Irrelevant",
           "release_date": "2026-12-25",
           "poster_path": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-          "rating": 7.6,
+          "rating": 7.9,
           "trailer": "JekP9UleNaQ"
+        },
+        {
+          "id": 1492198,
+          "title": "Artificial",
+          "release_date": "2026-12-25",
+          "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "rating": 7.2,
+          "trailer": "kHU6xA3l_Fw"
         },
         {
           "id": 1145110,
@@ -316,7 +324,7 @@
           "title": "The Debut",
           "release_date": "2026-12-11",
           "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-          "rating": 7.2,
+          "rating": 7.3,
           "trailer": "lF9n06SMDPU"
         },
         {
@@ -324,16 +332,8 @@
           "title": "Ray Gunn",
           "release_date": "2026-12-04",
           "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 7.9,
+          "rating": 7.8,
           "trailer": "oAmCTknTA6I"
-        },
-        {
-          "id": 1395627,
-          "title": "Vrushakarma",
-          "release_date": "2026-12-04",
-          "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-          "rating": 6.7,
-          "trailer": null
         }
       ]
     }
