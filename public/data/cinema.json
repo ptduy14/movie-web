@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:30:08.781Z",
+  "updated_at": "2027-01-02T06:57:31.548Z",
   "regions": {
     "VN": {
       "region": "VN",
@@ -14,18 +14,18 @@
           "trailer": "3VOiAbhd4LA"
         },
         {
-          "id": 1824051,
-          "title": "Lái Chị Vào Tim Em",
-          "release_date": "2027-01-08",
-          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
-          "rating": null,
-          "trailer": null
-        },
-        {
           "id": 1751673,
           "title": "Cộng Trừ Nhân Chia",
           "release_date": "2027-01-08",
           "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
+          "rating": null,
+          "trailer": null
+        },
+        {
+          "id": 1824051,
+          "title": "Lái Chị Vào Tim Em",
+          "release_date": "2027-01-08",
+          "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
           "rating": null,
           "trailer": null
         },
@@ -132,7 +132,7 @@
           "title": "Khởi Nguyên Giáng Sinh",
           "release_date": "2026-12-11",
           "poster_path": "/vgE0JH4MS3NF6IBeXFpskEPlVzu.jpg",
-          "rating": 7.7,
+          "rating": 7.8,
           "trailer": "lRF1Etsd4wo"
         },
         {
@@ -164,14 +164,6 @@
           "poster_path": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
           "rating": null,
           "trailer": "lb8FebGKTIg"
-        },
-        {
-          "id": 1890369,
-          "title": "Gay Guy Straight Guy Situation",
-          "release_date": "2027-01-09",
-          "poster_path": "/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
-          "rating": null,
-          "trailer": null
         },
         {
           "id": 1440769,
@@ -206,6 +198,14 @@
           "trailer": "KsIH4VIRoB4"
         },
         {
+          "id": 1357301,
+          "title": "A Cool Fish 3",
+          "release_date": "2027-01-15",
+          "poster_path": "/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg",
+          "rating": 8,
+          "trailer": "3BCfLiu63ew"
+        },
+        {
           "id": 701244,
           "title": "The Take",
           "release_date": "2027-01-15",
@@ -222,20 +222,20 @@
           "trailer": "rSe4mqP1Mj0"
         },
         {
+          "id": 1874718,
+          "title": "What Remains",
+          "release_date": "2027-01-16",
+          "poster_path": "/5PjeZ3TawgA6dvqFyutyUlDy1Te.jpg",
+          "rating": null,
+          "trailer": "tJj82cjIauA"
+        },
+        {
           "id": 1124006,
           "title": "Lords of War",
           "release_date": "2027-01-22",
           "poster_path": "/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
           "rating": null,
           "trailer": "Bk4i7i-HsVk"
-        },
-        {
-          "id": 1365598,
-          "title": "Arnie & Barney",
-          "release_date": "2027-01-22",
-          "poster_path": "/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
-          "rating": 7.5,
-          "trailer": "vbhTyM5E9QE"
         },
         {
           "id": 1439881,
@@ -246,12 +246,12 @@
           "trailer": "vX5AkAPxO8k"
         },
         {
-          "id": 947493,
-          "title": "Iron Boy",
+          "id": 1365598,
+          "title": "Arnie & Barney",
           "release_date": "2027-01-22",
-          "poster_path": "/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
-          "rating": 8.1,
-          "trailer": "o8C3_DgvKPw"
+          "poster_path": "/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
+          "rating": 7.5,
+          "trailer": "vbhTyM5E9QE"
         }
       ],
       "now_playing": [
@@ -259,8 +259,8 @@
           "id": 1318314,
           "title": "Irandu Vaanam",
           "release_date": "2026-12-30",
-          "poster_path": "/fXf4b9SjouZN3g3IQB4D6teh8Z8.jpg",
-          "rating": 9.5,
+          "poster_path": "/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
+          "rating": 9.4,
           "trailer": null
         },
         {
@@ -300,7 +300,7 @@
           "title": "The Angry Birds Movie 3",
           "release_date": "2026-12-23",
           "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-          "rating": 6.8,
+          "rating": 6.9,
           "trailer": "FjYzudbOzlY"
         },
         {
@@ -328,12 +328,12 @@
           "trailer": "lF9n06SMDPU"
         },
         {
-          "id": 940009,
-          "title": "Ray Gunn",
-          "release_date": "2026-12-04",
-          "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "rating": 7.8,
-          "trailer": "oAmCTknTA6I"
+          "id": 1532610,
+          "title": "INK",
+          "release_date": "2026-12-11",
+          "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+          "rating": 6.3,
+          "trailer": "-IK_cCkRqfU"
         }
       ]
     }
